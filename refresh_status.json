@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-11-28T03:28:47Z",
+  "checkedAt": "2026-11-29T03:23:00Z",
   "files": {
     "bows": {
       "rows": 171,
       "curated": false
     },
     "arrows": {
-      "rows": 169,
+      "rows": 170,
       "curated": false
     },
     "components": {
-      "rows": 1348,
+      "rows": 272,
       "curated": false
     },
     "targets": {
@@ -26,11 +26,11 @@
       "curated": true
     },
     "gear": {
-      "rows": 1170,
+      "rows": 359,
       "curated": false
     },
     "images": {
-      "rows": 173,
+      "rows": 0,
       "curated": false
     },
     "sources": {

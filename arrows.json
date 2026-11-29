@@ -1176,6 +1176,22 @@
   },
   {
     "brand": "Easton",
+    "model": "5mm FMJ Max Mossy Oak Bottomland",
+    "category": "hunting",
+    "diameterIn": 0.264,
+    "gpiBySpine": {
+      "200": 13.3,
+      "250": 11.3,
+      "300": 10.3,
+      "340": 9.8,
+      "400": 9.0
+    },
+    "verified": true,
+    "msrpUsd": null,
+    "url": "https://eastonarchery.com/arrows_/5mm-fmj-max-mossy-oak-bottomland/"
+  },
+  {
+    "brand": "Easton",
     "model": "6.5 Bowhunter",
     "category": "hunting",
     "diameterIn": 0.298,

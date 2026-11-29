@@ -360,6 +360,16 @@
     "externalRef": "nfaa:arrowhead archery|3104 epperly drive del city oklahoma 73115"
   },
   {
+    "name": "Arrowhead Archery Academy",
+    "address": "2201 Oak Hills Trail, Carlton, Minnesota, United States of America, 55718",
+    "phone": "+1 218-330-5412",
+    "email": "jason.burley@arrowheadarcherymn.com",
+    "website": "",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery, Olympic Archery in the Schools",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:arrowhead archery academy|2201 oak hills trail carlton minnesota united states of america 55718"
+  },
+  {
     "name": "Arts Archers",
     "address": "1912 W. Commenwealth ave, Fulleton, California, United States of America, 92833",
     "phone": "+1 562 900 4812",
@@ -2870,6 +2880,16 @@
     "externalRef": "nfaa:gold coast archers club inc|10875 w atlantic ave delray beach florida 33436"
   },
   {
+    "name": "Gold-N-Grain Archery",
+    "address": "75 McCullough Rd, Sharpsville, Pennsylvania, United States of America, 16150",
+    "phone": "724-962-3620",
+    "email": "goldngrain@hotmail.com",
+    "website": "http://www.goldngrain.com",
+    "programs": "Junior Olympic Archery Development (JOAD), 3D Archery",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:gold n grain archery|75 mccullough rd sharpsville pennsylvania united states of america 16150"
+  },
+  {
     "name": "Golden Archers Academy JOAD",
     "address": "15130 Marsh Lane #1076, Addison, Texas, United States of America, 75001",
     "phone": "+1 580-335-4509",
@@ -2878,6 +2898,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
     "reviewStatus": "approved",
     "externalRef": "usarchery:golden archers academy joad|15130 marsh lane 1076 addison texas united states of america 75001"
+  },
+  {
+    "name": "Golden Arrow Archery Club",
+    "address": "Golden Arrow Archery, 11212 N 72nd St, Omaha, Nebraska, United States of America, 68122",
+    "phone": "+1 402 639 0807",
+    "email": "archerybill@gmail.com",
+    "website": "http://www.archery-club.org",
+    "programs": "Junior Olympic Archery Development (JOAD)",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:golden arrow archery club|golden arrow archery 11212 n 72nd st omaha nebraska united states of america 68122"
   },
   {
     "name": "Golden Arrow Archery Club, Inc",
@@ -6000,16 +6030,6 @@
     "externalRef": "nfaa:rapids archery club|1255 133rd ave nw andover minnesota 55304"
   },
   {
-    "name": "Recon Archers",
-    "address": "No Limits Archery, 3050 East 78th Avenue, Denver, Colorado, United States of America, 80229",
-    "phone": "+13033567575",
-    "email": "j.whitson@reconarchers.com",
-    "website": "http://reconarchers.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:recon archers|no limits archery 3050 east 78th avenue denver colorado united states of america 80229"
-  },
-  {
     "name": "Red Cedar Archery",
     "address": "13522 Austin Court, Hartland, Michigan, United States of America, 48353",
     "phone": "(248) 807-4584",
@@ -8585,7 +8605,7 @@
     "phone": "+19515879928",
     "email": "willowcreekarchery@outlook.com",
     "website": "http://WWW.WILLOWCREEKARCHERY.COM",
-    "programs": "indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:willow creek archery|27496 commerce center dr ste c temecula california 92590"
   },
