@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-11-22T03:50:11.736455Z",
+  "updatedAt": "2026-11-29T03:50:11.736575Z",
   "docs": {
     "https://bowtecharchery.com/wp-content/uploads/2026/01/Alliance-Bow-Owners-Manual.pdf": {
       "label": "Alliance owner's manual (DeadLock)",
       "brand": "Bowtech",
       "hash": "-35e721274d19e6c1",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://bowtecharchery.com/bowtech-deadlock-technology/": {
       "label": "DeadLock technology page",
       "brand": "Bowtech",
       "hash": "-4fafcdc7489cbdee",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
       "changedAt": "2026-11-01T03:50:12.182714Z"
     },
     "https://mathewsinc.com/pages/faq": {
       "label": "FAQ (Top Hat, centre shot)",
       "brand": "Mathews",
-      "hash": "-74ae3234a784bf25",
+      "hash": "-2e4a18c3e53f7fd6",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-15T03:50:12.019404Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://mathewsinc.com/pages/lift-x": {
       "label": "Lift X (Limb Shift Technology)",
       "brand": "Mathews",
-      "hash": "468843beb5ebec8a",
+      "hash": "64f42be0bdf759bf",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-15T03:50:12.019404Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://hoyt.com/pages/xts-tuning-system": {
       "label": "XTS tuning system page",
       "brand": "Hoyt",
-      "hash": "11fe74a10311b961",
+      "hash": "4269b4bf07ac7c5a",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://hoyt.com/pages/tune-charts": {
       "label": "Tune charts index",
       "brand": "Hoyt",
-      "hash": "781ad746c9e5161b",
+      "hash": "145b3fd8ea0c4880",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://hoyt.com/pages/manuals": {
       "label": "Owner's manuals index",
       "brand": "Hoyt",
-      "hash": "-a213cf5dbb3ab45",
+      "hash": "7d3fcd212e090f22",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://psearchery.com/pages/pse-compound-bow-tune-charts": {
       "label": "Tune charts",
       "brand": "PSE",
-      "hash": "10460c24b49dc0a6",
+      "hash": "1ce086e3882c162a",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
-      "changedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
+      "changedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://elitearchery.com/pages/s-e-t-technology": {
       "label": "S.E.T. technology page",
       "brand": "Elite",
       "hash": "38de5e702b8f0a5a",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
       "changedAt": "2026-11-22T03:50:11.736455Z"
     },
     "https://elitearchery.com/blogs/technical-tools/tuning-made-easy-with-s-e-t-technology": {
@@ -77,7 +77,7 @@
       "brand": "Elite",
       "hash": "-72dee160280e0ed9",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
       "changedAt": "2026-11-22T03:50:11.736455Z"
     },
     "https://www.g5prime.com/wp-content/uploads/2025/11/Divide-Tuning-Chart.pdf": {
@@ -85,14 +85,14 @@
       "brand": "Prime",
       "hash": "-65a3c3b92df9fbc3",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://www.xpeditionarchery.com/pages/user-manuals": {
       "label": "User manuals index",
       "brand": "Xpedition",
       "hash": "7920676c0aa994dc",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z",
+      "checkedAt": "2026-11-29T03:50:11.736575Z",
       "changedAt": "2026-11-01T03:50:12.182714Z"
     },
     "https://store-6ztydpftbt.mybigcommerce.com/content/2025-26-Darton-Manual.pdf": {
@@ -100,14 +100,14 @@
       "brand": "Darton",
       "hash": "5a80ca165bd4ac3e",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z"
     },
     "https://dartonarchery.com/faq/": {
       "label": "FAQ",
       "brand": "Darton",
       "hash": "-31d7c331add9d2bd",
       "fp": 2,
-      "checkedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-11-29T03:50:11.736575Z"
     }
   }
 }
