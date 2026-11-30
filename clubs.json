@@ -725,7 +725,7 @@
     "phone": "+14068800889",
     "email": "beaverheadarchers@gmail.com",
     "website": "",
-    "programs": "",
+    "programs": "3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:beaverhead archers association|po box 932 dillon montana 59725"
   },
@@ -1388,16 +1388,6 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "usarchery:carson newman university eagle archers|1645 russell avenue jefferson city tennessee united states of america 37760"
-  },
-  {
-    "name": "Carteret County Parks and Recreation",
-    "address": "1702 Live Oak St., Beaufort, North Carolina, United States of America, 28516",
-    "phone": "+1 252-808-3301",
-    "email": "mable.worthington@carteretcountync.gov",
-    "website": "http://carteretcountync.gov",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:carteret county parks and recreation|1702 live oak st beaufort north carolina united states of america 28516"
   },
   {
     "name": "Cary Archery",
@@ -2098,6 +2088,16 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "usarchery:de royal club|kmc sports club kashmir road karachi karachi south east asia pakistan 75300"
+  },
+  {
+    "name": "Deep River Bowmen",
+    "address": "590 N State Rd 149, Valparaiso, Indiana, 46385",
+    "phone": "",
+    "email": "",
+    "website": "https://www.deepriverbowmen.com",
+    "programs": "3d range, outdoor range, outdoor field range, 3d range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:deep river bowmen|590 n state rd 149 valparaiso indiana 46385"
   },
   {
     "name": "Deer Track Archery Pro Shop",
@@ -3415,7 +3415,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "3d range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:hudson falls fish game club|po box 332 hudson falls new york 12839"
   },
@@ -5765,7 +5765,7 @@
     "phone": "+16024489869",
     "email": "pineapple3d@hotmail.com",
     "website": "",
-    "programs": "",
+    "programs": "3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:pineapple archery training center|18015 n 75th avenue glendale arizona 85308"
   },
