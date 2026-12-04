@@ -11892,6 +11892,17 @@
   {
     "category": "string",
     "brand": "GAS Bowstrings",
+    "model": "Mathews Swithcback",
+    "url": "https://gasbowstrings.com/product/mathews-swithcback-camo-with-black-serving-string-only/",
+    "priceUsd": 50.0,
+    "verified": true,
+    "tapeWidthIn": null,
+    "weightG": null,
+    "image": "https://gasbowstrings.com/wp-content/uploads/2026/11/IMG_3442-scaled.jpg"
+  },
+  {
+    "category": "string",
+    "brand": "GAS Bowstrings",
     "model": "Oneida Eagle",
     "url": "https://gasbowstrings.com/product/oneida-eagle-silver-med-brown-twist-string-only/",
     "priceUsd": 50.0,

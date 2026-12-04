@@ -2610,16 +2610,6 @@
     "externalRef": "usarchery:faith assembly archery|7101 bayshore road north fort myers florida united states of america 33917"
   },
   {
-    "name": "Falcon Archers Joad",
-    "address": "47 Papp Road, Canonsburg, Pennsylvania, United States of America, 15317",
-    "phone": "",
-    "email": "falcon.joad@gmail.com",
-    "website": "http://falconjoad.org",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:falcon archers joad|47 papp road canonsburg pennsylvania united states of america 15317"
-  },
-  {
     "name": "Fat Shafts Archery",
     "address": "3001 Bayshore Road, Ste. 9, Benicia, California, United States of America, 94510",
     "phone": "707-745-0447",
@@ -2898,16 +2888,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:gillman academy|132 n 2 mile rd fort gibson oklahoma united states of america 74434"
-  },
-  {
-    "name": "Girl Scouts San Jacinto Council",
-    "address": "3110  Southwest Freeway, Houston, Texas, United States of America, 77098",
-    "phone": "(713) 292-0312",
-    "email": "customerservice@sjgs.org",
-    "website": "",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:girl scouts san jacinto council|3110 southwest freeway houston texas united states of america 77098"
   },
   {
     "name": "Glisson's Archery",
@@ -4830,6 +4810,16 @@
     "externalRef": "nfaa:multi lakes conservation association|3680 newton road commerce twp michigan 48383"
   },
   {
+    "name": "Music City Archers",
+    "address": "1113 Murfreesboro Rd. Suite 205, Franklin, Tennessee, United States of America, 37064",
+    "phone": "615-566-5187",
+    "email": "musiccityarchery@gmail.com",
+    "website": "http://musiccityarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery, Olympic Archery in the Schools",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:music city archers|1113 murfreesboro rd suite 205 franklin tennessee united states of america 37064"
+  },
+  {
     "name": "Muskegon Bowman",
     "address": "2380 Central Road, Muskegon, Michigan, United States of America, 49445",
     "phone": "6168900841",
@@ -4988,16 +4978,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:new jersey school of archery joad|9 old lane extension towaco new jersey united states of america 07082"
-  },
-  {
-    "name": "New Mexico Chile Peppers",
-    "address": "2910 Carlisle Blvd. N.E., Albuquerque, New Mexico, United States of America, 87110",
-    "phone": "+19076545760",
-    "email": "Jrogers8762@gmail.com",
-    "website": "http://www.archeryshoppe.biz",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:new mexico chile peppers|2910 carlisle blvd n e albuquerque new mexico united states of america 87110"
   },
   {
     "name": "Next Step Archery",
@@ -8118,16 +8098,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:untouchables joad club|4298 kipling st b wheatrige colorado united states of america 8011080033"
-  },
-  {
-    "name": "Upstate Archery Academy",
-    "address": "384 S. Bennetts Bridge Rd, Greer, South Carolina, United States of America, 29651",
-    "phone": "+1 864-775-5898",
-    "email": "Shelley@upstatearcheryacademy.com",
-    "website": "http://upstatearcheryacademy.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:upstate archery academy|384 s bennetts bridge rd greer south carolina united states of america 29651"
   },
   {
     "name": "Upstate Archery Academy, LLC",
