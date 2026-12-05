@@ -1,4 +1,16 @@
 {
-  "minVersion": { "android": "1.81.24", "ios": "", "windows": "", "linux": "", "macos": "" },
-  "latestVersion": { "android": "1.82.0", "ios": "1.82.0", "windows": "1.82.0", "linux": "1.82.0", "macos": "" }
+  "minVersion": {
+    "android": "1.81.24",
+    "ios": "",
+    "windows": "",
+    "linux": "",
+    "macos": ""
+  },
+  "latestVersion": {
+    "android": "1.82.0",
+    "ios": "1.82.1",
+    "windows": "1.82.1",
+    "linux": "1.82.1",
+    "macos": ""
+  }
 }
