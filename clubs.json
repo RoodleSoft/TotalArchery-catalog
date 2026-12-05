@@ -380,16 +380,6 @@
     "externalRef": "usarchery:arts archers|1912 w commenwealth ave fulleton california united states of america 92833"
   },
   {
-    "name": "Ascension Archery",
-    "address": "13592 Lake Chabot Rd, San Leandro, California, United States of America, 94577",
-    "phone": "5102142057",
-    "email": "510.ascension.archery@gmail.com",
-    "website": "http://Ascensionarchery.usarchery.org",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:ascension archery|13592 lake chabot rd san leandro california united states of america 94577"
-  },
-  {
     "name": "Ascent Archery",
     "address": "Greeley Recreation Center, 651 10th Ave, Greeley, Colorado, United States of America, 80631",
     "phone": "970-576-8960",
@@ -1360,6 +1350,16 @@
     "externalRef": "nfaa:camas prairie bowmen|camas prairie bowmen idaho 83530 grangeville idaho 83530 0102"
   },
   {
+    "name": "Camp St Andrews Archers",
+    "address": "1600 Santa Lucia Ave., San Bruno, California, United States of America, 94066",
+    "phone": "408-722-5379",
+    "email": "berrypoptart@hotmail.com",
+    "website": "http://www.campsaintandrews.org",
+    "programs": "Field Archery",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:camp st andrews archers|1600 santa lucia ave san bruno california united states of america 94066"
+  },
+  {
     "name": "Campbell County 4-H Archery",
     "address": "800 E. Chestnut Street, LaFollette, Tennessee, United States of America, 37766",
     "phone": "+18657658895",
@@ -1618,6 +1618,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
     "reviewStatus": "approved",
     "externalRef": "usarchery:cherry valley joad club|38061 kehl canyon road cherry valley california united states of america 92223"
+  },
+  {
+    "name": "Chesterfield fish and game club",
+    "address": "359 Green Street, Keeseville, New York, United States of America, 12944",
+    "phone": "+1 518 390 3262",
+    "email": "jeffgavaletz@hotmail.com",
+    "website": "http://www.chesterfieldrange.com",
+    "programs": "Junior Olympic Archery Development (JOAD)",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:chesterfield fish and game club|359 green street keeseville new york united states of america 12944"
   },
   {
     "name": "Chia Archery",
@@ -2058,6 +2068,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
     "reviewStatus": "approved",
     "externalRef": "usarchery:cyclones|2577 idaho rd ottawa kansas united states of america 66067 9007"
+  },
+  {
+    "name": "DC Archery",
+    "address": "6101 Needwood Lake Dr, Derwood, Maryland, United States of America, 20855-1673",
+    "phone": "+12407826238",
+    "email": "dcarchery2013@gmail.com",
+    "website": "",
+    "programs": "Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:dc archery|6101 needwood lake dr derwood maryland united states of america 20855 1673"
   },
   {
     "name": "DG Archery",
@@ -7705,7 +7725,7 @@
     "phone": "+16155622339",
     "email": "twaando@yahoo.com",
     "website": "",
-    "programs": "",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:timberwolf archery outdoors|12681 state hwy 99 rockvale tennessee 37153"
   },
