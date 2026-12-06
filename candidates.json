@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-11-29T04:11:48.732055Z",
+  "updatedAt": "2026-12-06T04:11:44.251042Z",
   "sights": [
+    {
+      "brand": "Axcel",
+      "model": "Driver",
+      "url": "https://truball.com/products/driver-avx-triple-threat-pin-picatinny",
+      "image": "https://cdn.shopify.com/s/files/1/2312/8661/files/ADVP-PT19-4AB_01.png",
+      "priceUsd": 508.36,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Axcel",
+      "model": "Driver CK",
+      "url": "https://truball.com/products/driver-ck-standard-pro-avx-triple-threat-pin",
+      "image": "https://cdn.shopify.com/s/files/1/2312/8661/files/ADVP-ST19-4TR01.png",
+      "priceUsd": 560.24,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Axcel",
+      "model": "Driver Plus Slider Sight",
+      "url": "https://xspotarchery.com/products/axcel-driver-plus-slider-sight-standard-pro-bar-w-avx-41-scope-single-pin-010-green-fiber",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1040329_1000x_8294718c-6b46-40fc-b62e-fd60653abeef.webp",
+      "priceUsd": 469.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Axcel",
+      "model": "Driver Slider Sight",
+      "url": "https://xspotarchery.com/products/axcel-driver-slider-sight-picatinny-w-accustat-ii-scope-micro-3-pins-010-fiber-rh-black",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1040331_stealth.jpg",
+      "priceUsd": 509.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Axcel",
+      "model": "Landslyde",
+      "url": "https://truball.com/products/landslyde-sight-bar-only-no-scope",
+      "image": "https://cdn.shopify.com/s/files/1/2312/8661/files/ALND-P-BK_02.png",
+      "priceUsd": 363.11,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Axcel",
+      "model": "RheoTech",
+      "url": "https://truball.com/products/rheotech-fixed-pin-sight",
+      "image": "https://cdn.shopify.com/s/files/1/2312/8661/files/AXRT-P410-BK_01_1b4d8198-e193-45f5-9923-662172582fe5.png",
+      "priceUsd": 352.74,
+      "firstSeen": "2026-12-06"
+    },
     {
       "brand": "Black Gold",
       "model": "Dual Indicator System",
@@ -40,6 +88,78 @@
       "image": null,
       "priceUsd": null,
       "firstSeen": "2026-10-02"
+    },
+    {
+      "brand": "HHA",
+      "model": "NYTRX X3 Picatinny Sight .019",
+      "url": "https://xspotarchery.com/products/hha-nytrx-x3-picatinny-sight-rh-019-left-hand",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1041180.jpg",
+      "priceUsd": 349.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "4s/6s Sight Models",
+      "url": "https://optionarchery.com/products/new-s-series-option-sights",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/6s-w-ExtensionMount1.jpg",
+      "priceUsd": 530.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "8s Sight Model",
+      "url": "https://optionarchery.com/products/option-sight-model-8s",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/ExtensionMount8s-2.jpg",
+      "priceUsd": 560.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Available Sight Upgrades (for previous models)",
+      "url": "https://optionarchery.com/products/s-series-sight-upgrade-upgrade-previous-option-trophy-taker-sights",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/products/MoverPinOnlyUpgrade-2022.jpg",
+      "priceUsd": 60.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Canyon Pounder Sight",
+      "url": "https://optionarchery.com/products/2023-canyon-pounder-sight",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/Canyon_Pounder_Bow_Sight_with_Standard_Extension_Mount.jpg",
+      "priceUsd": 640.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Canyon Pounder Sight Components",
+      "url": "https://optionarchery.com/products/canyon-pounder-sight-components-not-complete-sights",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/CP_Drive_with_Extension_Mount.jpg",
+      "priceUsd": 395.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Optional Zero Stop (for Canyon Pounder Sight)",
+      "url": "https://optionarchery.com/products/optional-zero-stop-for-canyon-pounder-sight",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/CPZeroStop.jpg",
+      "priceUsd": 20.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Raptor Hunting Peeps",
+      "url": "https://optionarchery.com/products/oval-peep-sight",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/Raptor-Peep-Size-Chart.jpg",
+      "priceUsd": 20.0,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Option Archery",
+      "model": "Speed Specific Laser Engraved Sight Scale for Canyon Pounder",
+      "url": "https://optionarchery.com/products/left-hand-speed-specific-laser-engraved-sight-scale-for-canyon-pounder-copy",
+      "image": "https://cdn.shopify.com/s/files/1/1336/2251/files/Laser_Speed_Scale.jpg",
+      "priceUsd": 20.0,
+      "firstSeen": "2026-12-06"
     },
     {
       "brand": "Spot Hogg",
@@ -88,9 +208,113 @@
       "image": null,
       "priceUsd": null,
       "firstSeen": "2026-10-02"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "No Tie Aluminum Tru-Peep",
+      "url": "https://beararchery.com/products/trophy-ridge-no-tie-aluminum-peep-sight",
+      "image": "https://cdn.shopify.com/s/files/1/0488/5331/9840/products/notiealuminumtru-peep_peepsight__aflp14b25_01.png",
+      "priceUsd": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "No Tie Peep",
+      "url": "https://beararchery.com/products/trophy-ridge-no-tie-peep-sight",
+      "image": "https://cdn.shopify.com/s/files/1/0488/5331/9840/products/notiepeep_peepsight__aflp316b_01.png",
+      "priceUsd": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "No Tie Tube Peep",
+      "url": "https://beararchery.com/products/trophy-ridge-no-tie-tube-peep-bow-sight",
+      "image": "https://cdn.shopify.com/s/files/1/0488/5331/9840/products/notietubepeep_peepsight__afltb_1.png",
+      "priceUsd": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "React HX4 Sight",
+      "url": "https://xspotarchery.com/products/trophy-ridge-react-hx4-sight-lh",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1048033_1000x1000_cf680077-aba9-4e31-b0f6-5ca18fac3948.webp",
+      "priceUsd": 109.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "React HX5 Sight",
+      "url": "https://xspotarchery.com/products/trophy-ridge-react-hx5-sight-lh",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1048034_1000x1000_4a54fa6c-34bc-4f26-a25e-2d7063db15b6.webp",
+      "priceUsd": 189.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "SWTF Bow Sight",
+      "url": "https://beararchery.com/products/trophy-ridge-swft-bow-sight",
+      "image": "https://cdn.shopify.com/s/files/1/0488/5331/9840/files/trophy-ridge-swft-bow-sight_sight-nonreact__as421_5.png",
+      "priceUsd": 229.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Trophy Ridge",
+      "model": "Tru-Peep",
+      "url": "https://beararchery.com/products/trophy-ridge-tru-peep-aluminum-bow-sight",
+      "image": "https://cdn.shopify.com/s/files/1/0488/5331/9840/products/tru-peep_peepsight__afl732bk_1.png",
+      "priceUsd": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Ultraview",
+      "model": "Mossy Oak Fall Foliage UV Slider 2",
+      "url": "https://ultraviewarchery.com/products/fall-foliage-uv-slider™-2",
+      "image": "https://cdn.shopify.com/s/files/1/0087/4476/3450/files/MOFFSL2Hero.png",
+      "priceUsd": 599.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Ultraview",
+      "model": "Slider 2",
+      "url": "https://ultraviewarchery.com/products/uv-slider-2",
+      "image": "https://cdn.shopify.com/s/files/1/0087/4476/3450/files/bfcm-dm-sl2_ffa6d8b7-d9ce-4c14-98de-7f2dcbeaa86b.png",
+      "priceUsd": 499.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Ultraview",
+      "model": "Slider 2 Rail",
+      "url": "https://ultraviewarchery.com/products/uv-slider™-2-rail",
+      "image": "https://cdn.shopify.com/s/files/1/0087/4476/3450/files/RailPDP-DirectHero21.png",
+      "priceUsd": 99.99,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Ultraview",
+      "model": "Slider 2 Windage Spacer",
+      "url": "https://ultraviewarchery.com/products/uv-slider-2-windage-spacer",
+      "image": "https://cdn.shopify.com/s/files/1/0087/4476/3450/files/uv-slider-2-windage-spacer-angled.webp",
+      "priceUsd": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Ultraview",
+      "model": "Slider Bridgelock Sight",
+      "url": "https://xspotarchery.com/products/ultraview-uv-slider-bridgelock-sight",
+      "image": "https://cdn.shopify.com/s/files/1/2078/7173/files/1035798.jpg",
+      "priceUsd": 375.0,
+      "firstSeen": "2026-12-06"
     }
   ],
   "targets": [
+    {
+      "brand": "BIGshot",
+      "model": "Glow Series Coyote Target",
+      "url": "https://bigshottargets.com/products/glow-coyote-target",
+      "image": "https://cdn.shopify.com/s/files/1/0510/9458/5544/files/Coyote_Glow.png?v=1791816842",
+      "priceUsd": 199.99,
+      "firstSeen": "2026-12-06"
+    },
     {
       "brand": "BIGshot",
       "model": "Glow Series Deer Target",
@@ -98,6 +322,14 @@
       "image": "https://cdn.shopify.com/s/files/1/0510/9458/5544/files/Deer_Glowsm.png?v=1791861254",
       "priceUsd": 349.99,
       "firstSeen": "2026-10-18"
+    },
+    {
+      "brand": "BIGshot",
+      "model": "Glow Series Yeti Target",
+      "url": "https://bigshottargets.com/products/glow-series-yeti-target",
+      "image": "https://cdn.shopify.com/s/files/1/0510/9458/5544/files/Yeti_Glow.png?v=1791815476",
+      "priceUsd": 349.99,
+      "firstSeen": "2026-12-06"
     },
     {
       "brand": "BIGshot",
@@ -114,7 +346,7 @@
       "model": "NEW for 2027-Titan 16 Travel Target",
       "url": "https://bigshottargets.com/products/titan-16-travel-target",
       "image": "https://cdn.shopify.com/s/files/1/0510/9458/5544/files/Angle_Under.png?v=1794881355",
-      "priceUsd": 149.99,
+      "priceUsd": 139.99,
       "firstSeen": "2026-11-22"
     },
     {
@@ -158,14 +390,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1039133A.jpg?v=1755539322",
       "priceUsd": 93.49,
       "firstSeen": "2026-10-11"
-    },
-    {
-      "brand": "Altra Arrows",
-      "model": "Altra Centrum 246     6pk    s-350",
-      "url": "https://lancasterarchery.com/products/altra-centrum-246-premier-001-6pk-fletched-arrows-350-open-box-x1048386",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1035953A_bc1df603-f68a-4994-b1c3-45d1f90c0b34.jpg?v=1794337279",
-      "priceUsd": 80.99,
-      "firstSeen": "2026-11-15"
     },
     {
       "brand": "Altra Arrows",
@@ -441,18 +665,18 @@
     },
     {
       "brand": "Easton Archery",
-      "model": "Easton   Legacy",
-      "url": "https://lancasterarchery.com/products/easton-carbon-legacy-arrow-shaft",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/2070908A.jpg?v=1757964410",
-      "priceUsd": 115.99,
+      "model": "Easton",
+      "url": "https://lancasterarchery.com/products/easton-6-5mm-bowhunter-carbon-arrow-shafts-340-9pk-open-box-x1049358",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1046551A._d8e8421d-346e-46a9-8e0e-a01fa8e863b4.jpg?v=1796402272",
+      "priceUsd": 51.99,
       "firstSeen": "2026-10-11"
     },
     {
       "brand": "Easton Archery",
-      "model": "Easton 5.0",
-      "url": "https://lancasterarchery.com/products/easton-5-0-5mm-match-grade-fletched-arrows-6pk-400-open-box-x1048313",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1040229A_e47fbb84-adef-4531-bd8f-a6433bff25ea.jpg?v=1792608212",
-      "priceUsd": 125.99,
+      "model": "Easton   Legacy",
+      "url": "https://lancasterarchery.com/products/easton-carbon-legacy-arrow-shaft",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/2070908A.jpg?v=1757964410",
+      "priceUsd": 115.99,
       "firstSeen": "2026-10-11"
     },
     {
@@ -474,25 +698,25 @@
     {
       "brand": "Easton Archery",
       "model": "Easton Axis",
-      "url": "https://lancasterarchery.com/products/easton-axis-4mm-long-range-match-grade-pro-fletched-arrows-with-halfouts-6pk-open-box-x1048315",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1036398A_97e25ee9-881f-488e-b374-740c1bd19ce4.jpg?v=1792608292",
-      "priceUsd": 123.29,
+      "url": "https://lancasterarchery.com/products/easton-axis-5mm-fletched-arrows-w-half-outs",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1036405A_2aeb2605-7c37-4621-b04d-9fc9b4c93e63.jpg?v=1759428220",
+      "priceUsd": 102.99,
       "firstSeen": "2026-10-11"
     },
     {
       "brand": "Easton Archery",
       "model": "Easton FMJ",
-      "url": "https://lancasterarchery.com/products/easton-fmj-5mm-fletched-arrows-w-half-outs",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1036396A.jpg?v=1758572207",
-      "priceUsd": 111.99,
+      "url": "https://lancasterarchery.com/products/easton-fmj-4mm-pro-001-aluminum-carbon-shafts-400-10pk-open-box-x1049357",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/2070911_shaft_8463ad45-58fc-4eef-ad79-b93565a6d62b.jpg?v=1796402222",
+      "priceUsd": 149.99,
       "firstSeen": "2026-10-11"
     },
     {
       "brand": "Easton Archery",
       "model": "Easton FMJ Max",
-      "url": "https://lancasterarchery.com/products/easton-fmj-max-5mm-fletched-arrows-w-halfouts",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1040225A.jpg?v=1756231044",
-      "priceUsd": 118.99,
+      "url": "https://lancasterarchery.com/products/easton-fmj-max-5mm-shafts-halfouts-300-10pk-open-box-x1049353",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1040219A_c1f1fbed-ce9a-41ba-9170-086cdf1e6f59.jpg?v=1796401945",
+      "priceUsd": 151.49,
       "firstSeen": "2026-10-11"
     },
     {
@@ -569,6 +793,14 @@
     },
     {
       "brand": "Easton Archery",
+      "model": "Easton Platinum Plus   1913- (10PK) (Clearance X1049359)",
+      "url": "https://lancasterarchery.com/products/easton-platinum-plus-shafts-1913-10pk-open-box-x1049359",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/2070029A_58f612f4-7abe-4fc7-a5d3-ebd372053d3f.jpg?v=1796402295",
+      "priceUsd": 62.24,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Easton Archery",
       "model": "Easton ProComp",
       "url": "https://lancasterarchery.com/products/easton-procomp-arrow-shaft",
       "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/2070824_label.jpg?v=1703178375",
@@ -641,6 +873,14 @@
     },
     {
       "brand": "Easton Archery",
+      "model": "Easton Superdrive 23   (11PK)-475 (Clearance X1049355)",
+      "url": "https://lancasterarchery.com/products/easton-superdrive-23-shafts-11pk-475-open-box-x1049355",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1040990A_1_82ae287f-c9df-4d47-bcc0-f48bcf170e6a.jpg?v=1796402003",
+      "priceUsd": 156.74,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "brand": "Easton Archery",
       "model": "Easton Superdrive Micro",
       "url": "https://lancasterarchery.com/products/easton-superdrive-micro-shafts",
       "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1030767A.jpg?v=1757966208",
@@ -665,10 +905,10 @@
     },
     {
       "brand": "Easton Archery",
-      "model": "Easton X10",
-      "url": "https://lancasterarchery.com/products/easton-x10-3-2mm-parallel-pro-shafts-750-11pk-open-box-x1049135",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1043988A_6dbf3adf-9039-4a20-b182-effd1f3c066b.jpg?v=1794855057",
-      "priceUsd": 338.24,
+      "model": "Easton X10™",
+      "url": "https://lancasterarchery.com/products/easton-x10™-3-2mm-parallel-pro-shafts",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1043988A.jpg?v=1763392380",
+      "priceUsd": 409.99,
       "firstSeen": "2026-10-11"
     },
     {
