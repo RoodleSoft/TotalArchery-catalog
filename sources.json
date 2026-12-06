@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:22:12.721100Z",
+  "updatedAt": "2026-12-06T02:21:51.311770Z",
   "products": [
     {
       "brand": "Hoyt",
@@ -295,18 +295,15 @@
       "brand": "ThreadZ",
       "host": "threadz.com",
       "kind": "shopify"
-    },
-    {
-      "brand": "Black Eagle",
-      "host": "blackeaglearchery.com",
-      "kind": "woo"
-    },
-    {
-      "brand": "Hamskea",
-      "host": "hamskeaarchery.com",
-      "kind": "woo"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "host": "tamperehelluntai.fi",
+      "name": "Tampereen Helluntaiseurakunta",
+      "sample": "Seurakunnan joulujuhla / Ehtoollinen",
+      "state": "West Virginia"
+    }
+  ],
   "retailers": []
 }
