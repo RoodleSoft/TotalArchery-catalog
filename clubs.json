@@ -960,16 +960,6 @@
     "externalRef": "nfaa:bloomer rod gun|17821 60th street bloomer wisconsin 54724"
   },
   {
-    "name": "Bloomfield Archers",
-    "address": "W Circuit Dr., Montclair, New Jersey, United States of America, 07043",
-    "phone": "+1 201 893 7533",
-    "email": "bloomfieldarchers@gmail.com",
-    "website": "http://www.bloomfieldarchers.org",
-    "programs": "Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:bloomfield archers|w circuit dr montclair new jersey united states of america 07043"
-  },
-  {
     "name": "Blue Mountain College",
     "address": "1170 Co Rd 180, Blue Springs, Mississippi, United States of America, 38828",
     "phone": "+1 662-507-2080",
@@ -1248,16 +1238,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:c c archery and sporting goods|7149 w main rd leroy new york 14482"
-  },
-  {
-    "name": "C.B.A & You, Inc.",
-    "address": "1220 S Powahatan Ave, Independence, Missouri, United States of America, 64057",
-    "phone": "816-886-6281",
-    "email": "archeryexcellence@gmail.com",
-    "website": "http://www.cbayou.org",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:c b a you inc|1220 s powahatan ave independence missouri united states of america 64057"
   },
   {
     "name": "CJ ARCHERY ACADEMY",
@@ -4220,16 +4200,6 @@
     "externalRef": "nfaa:lincoln park archery club|2 w belmont harbor dr chicago illinois 60657"
   },
   {
-    "name": "Lindenwood University Archery Team",
-    "address": "209 S. Kingshighway, St. Charles, Missouri, United States of America, 63301",
-    "phone": "3142102605",
-    "email": "bmeyer3783@gmail.com",
-    "website": "https://lindenwoodlions.com/sports/archery",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:lindenwood university archery team|209 s kingshighway st charles missouri united states of america 63301"
-  },
-  {
     "name": "Lindsey Wilson University",
     "address": "210 Lindsey Wilson St., Columbia, Kentucky, United States of America, 42728",
     "phone": "2703155440",
@@ -5938,16 +5908,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:prairie bowmen archery club ne|1432 n cottner blvd lincoln nebraska 68505"
-  },
-  {
-    "name": "Predator's Archery JOAD",
-    "address": "7350 Monterey Road, Gilroy, California, United States of America, 95020",
-    "phone": "+14088427733",
-    "email": "rosal.gubuan@gmail.com",
-    "website": "https://sites.google.com/view/predatorsarcheryjoadprogram/home?authuser=0",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:predator s archery joad|7350 monterey road gilroy california united states of america 95020"
   },
   {
     "name": "Predators Archery",
