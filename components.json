@@ -4536,6 +4536,15 @@
     "url": "https://lancasterarchery.com/products/wicked-ridge-demise-broadheads"
   },
   {
+    "brand": "Wicked Ridge Crossbows",
+    "model": "Wicked Ridge Impact Mechanical Broadhead (3 pk)",
+    "category": "broadhead",
+    "grains": 100.0,
+    "fits": null,
+    "verified": false,
+    "url": "https://lancasterarchery.com/products/wicked-ridge-impact-mechanical-broadhead-3-pk"
+  },
+  {
     "brand": "Xecutioner Broadheads",
     "model": "Xecutioner Demon Hunter Cartel Expandable Broadheads",
     "category": "broadhead",
@@ -8773,6 +8782,15 @@
     "fits": null,
     "verified": false,
     "url": "https://lancasterarchery.com/products/tenpoint-alpha-blaze-hpx-red-lighted-nock-3-pk"
+  },
+  {
+    "brand": "TenPoint",
+    "model": "Alpha-Blaze Lighted Nock (Green | 3-Pack)",
+    "category": "nock",
+    "grains": 8.0,
+    "fits": null,
+    "verified": false,
+    "url": "https://lancasterarchery.com/products/tenpoint-alpha-blaze-lighted-nock-green-3-pack"
   },
   {
     "brand": "TenPoint",

@@ -865,7 +865,7 @@
     "phone": "",
     "email": "blackmountainbowmen@gmail.com",
     "website": "",
-    "programs": "indoor range, indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black mountain bowmen|black mountain bowmen bmb avenida espana san jose california 95139"
   },
@@ -8500,16 +8500,6 @@
     "externalRef": "usarchery:wheaton rifle club target archery|27w070 north ave west chicago illinois united states of america 60185"
   },
   {
-    "name": "White Mountain Archers",
-    "address": "PO BOX 1258, GREEN RIVER, Wyoming, 82935",
-    "phone": "",
-    "email": "",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:white mountain archers|po box 1258 green river wyoming 82935"
-  },
-  {
     "name": "Whitetail Bowmen Archery Inc",
     "address": "321 N Main Street, Aberdeen, South Dakota, 57401",
     "phone": "",
@@ -8605,7 +8595,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "indoor range, indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:winnemucca archers|4910 w commander dr winnemucca nevada 89445"
   },
