@@ -1,7 +1,7 @@
 {
   "minVersion": {
-    "android": "1.81.24",
-    "ios": "",
+    "android": "1.82.0",
+    "ios": "1.82.0",
     "windows": "",
     "linux": "",
     "macos": ""
