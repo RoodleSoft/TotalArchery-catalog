@@ -30,6 +30,16 @@
     "externalRef": "nfaa:ace archery|181 south cherokee rd social circle georgia 30025"
   },
   {
+    "name": "APX",
+    "address": "301 Batson Rd, Wilmington, Ohio, 45177",
+    "phone": "+19372051134",
+    "email": "Fawngirard@aol.com",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:apx|301 batson rd wilmington ohio 45177"
+  },
+  {
     "name": "AVGC Archery",
     "address": "16699 Stoddard Wells Rd, Victorville, California, United States of America, 92395",
     "phone": "+1 760-282-4395",
@@ -865,7 +875,7 @@
     "phone": "",
     "email": "blackmountainbowmen@gmail.com",
     "website": "",
-    "programs": "",
+    "programs": "indoor range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black mountain bowmen|black mountain bowmen bmb avenida espana san jose california 95139"
   },
@@ -2390,16 +2400,6 @@
     "externalRef": "usarchery:easton newberry archery club|24880 n w 16th avenue newberry florida united states of america 32669"
   },
   {
-    "name": "Ed Eliason JOAD",
-    "address": "19829 168th ST SE, Monroe, Washington, United States of America, 98272",
-    "phone": "+1 2068561190",
-    "email": "mwichser@frontier.com",
-    "website": "http://19020 209TH AVE SE",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:ed eliason joad|19829 168th st se monroe washington united states of america 98272"
-  },
-  {
     "name": "Ee-Da-How Bowhunters",
     "address": "1137 Marshall Rd, Viola, Idaho, 83872",
     "phone": "2087989162",
@@ -3470,6 +3470,26 @@
     "externalRef": "nfaa:impact archery nv|6323 dean martin dr las vegas nevada 89118"
   },
   {
+    "name": "Independence Bow Hunters",
+    "address": "6423 Railroad Street, Raytown, Missouri, 64133",
+    "phone": "8165207009",
+    "email": "",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:independence bow hunters|6423 railroad street raytown missouri 64133"
+  },
+  {
+    "name": "Independence Bowhunters",
+    "address": "6423 Railroad St, Raytown, Missouri, 64133",
+    "phone": "+18169291672",
+    "email": "independencebowhunters1964@gmail.com",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:independence bowhunters|6423 railroad st raytown missouri 64133"
+  },
+  {
     "name": "Indian River Archers",
     "address": "6000 77th Street, Vero Beach, Florida, 32967",
     "phone": "+17724138892",
@@ -4021,13 +4041,13 @@
   },
   {
     "name": "Lancaster Joad Team",
-    "address": "2195-A Old Philadelphia Pike, Lancaster Archery Supply, Lancaster, Pennsylvania, United States of America, 17602",
+    "address": "2195 Old Philadelphia Pike, Lancaster Archery Supply, Lancaster, Pennsylvania, United States of America, 17602",
     "phone": "+17175561379",
     "email": "hpfeil@lancasterarchery.com",
     "website": "",
     "programs": "Junior Olympic Archery Development (JOAD)",
     "reviewStatus": "approved",
-    "externalRef": "usarchery:lancaster joad team|2195 a old philadelphia pike lancaster archery supply lancaster pennsylvania united states of america 17602"
+    "externalRef": "usarchery:lancaster joad team|2195 old philadelphia pike lancaster archery supply lancaster pennsylvania united states of america 17602"
   },
   {
     "name": "Las Vegas Archers",
@@ -4198,6 +4218,16 @@
     "programs": "outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:lincoln park archery club|2 w belmont harbor dr chicago illinois 60657"
+  },
+  {
+    "name": "Lindenwood University Archery Team",
+    "address": "209 S. Kingshighway, St. Charles, Missouri, United States of America, 63301",
+    "phone": "3142102605",
+    "email": "bmeyer3783@gmail.com",
+    "website": "https://lindenwoodlions.com/sports/archery",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:lindenwood university archery team|209 s kingshighway st charles missouri united states of america 63301"
   },
   {
     "name": "Lindsey Wilson University",
@@ -8500,6 +8530,16 @@
     "externalRef": "usarchery:wheaton rifle club target archery|27w070 north ave west chicago illinois united states of america 60185"
   },
   {
+    "name": "White Mountain Archers",
+    "address": "PO BOX 1258, GREEN RIVER, Wyoming, 82935",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:white mountain archers|po box 1258 green river wyoming 82935"
+  },
+  {
     "name": "Whitetail Bowmen Archery Inc",
     "address": "321 N Main Street, Aberdeen, South Dakota, 57401",
     "phone": "",
@@ -8595,7 +8635,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "",
+    "programs": "indoor range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:winnemucca archers|4910 w commander dr winnemucca nevada 89445"
   },
