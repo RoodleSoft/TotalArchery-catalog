@@ -200,16 +200,6 @@
     "externalRef": "nfaa:archery only|37300 cedar blvd suite d newark california 94560"
   },
   {
-    "name": "Archery School of the Rockies",
-    "address": "2110 Busch Ave, colorado springs, Colorado, 80904",
-    "phone": "+17192724379",
-    "email": "",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:archery school of the rockies|2110 busch ave colorado springs colorado 80904"
-  },
-  {
     "name": "Archery Shoppe",
     "address": "2910 Carlisle Blvd NE, Albuquerque, New Mexico, 87110",
     "phone": "+15058789768",
@@ -542,8 +532,8 @@
   {
     "name": "Bakersfield Target Archers",
     "address": "3212 Jewetta Avenue, Bakersfield, California, United States of America, 93312",
-    "phone": "+1 6618733483",
-    "email": "dwdavenprt@aol.com",
+    "phone": "+16618733483",
+    "email": "archerycoach3dave@gmail.com",
     "website": "",
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
     "reviewStatus": "approved",
@@ -968,6 +958,16 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:bloomer rod gun|17821 60th street bloomer wisconsin 54724"
+  },
+  {
+    "name": "Bloomfield Archers",
+    "address": "W Circuit Dr., Montclair, New Jersey, United States of America, 07043",
+    "phone": "+1 201 893 7533",
+    "email": "bloomfieldarchers@gmail.com",
+    "website": "http://www.bloomfieldarchers.org",
+    "programs": "Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:bloomfield archers|w circuit dr montclair new jersey united states of america 07043"
   },
   {
     "name": "Blue Mountain College",
@@ -3470,16 +3470,6 @@
     "externalRef": "nfaa:impact archery nv|6323 dean martin dr las vegas nevada 89118"
   },
   {
-    "name": "Independence Bow Hunters",
-    "address": "6423 Railroad Street, Raytown, Missouri, 64133",
-    "phone": "8165207009",
-    "email": "",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:independence bow hunters|6423 railroad street raytown missouri 64133"
-  },
-  {
     "name": "Independence Bowhunters",
     "address": "6423 Railroad St, Raytown, Missouri, 64133",
     "phone": "+18169291672",
@@ -3548,6 +3538,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:invicta sports|9121 b gaither rd gaithersburg maryland united states of america 20877"
+  },
+  {
+    "name": "Invictus Archery",
+    "address": "Avenida Espana, San Jose, California, United States of America, 95119",
+    "phone": "+1 408 630 0969",
+    "email": "chrisplumeau11@gmail.com",
+    "website": "",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:invictus archery|avenida espana san jose california united states of america 95119"
   },
   {
     "name": "Ipswich Fish And Game Association",
@@ -3728,16 +3728,6 @@
     "programs": "outdoor field range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:kbh archers inc|3680 ne old belfair hwy belfair washington 98528"
-  },
-  {
-    "name": "KSL Archery Academy",
-    "address": "6400 Woodley Ave, Van Nuys, California, United States of America, 91406",
-    "phone": "+17193516704",
-    "email": "coachksl@gmail.com",
-    "website": "https://www.kslarcheryacademy.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:ksl archery academy|6400 woodley ave van nuys california united states of america 91406"
   },
   {
     "name": "Kamiakin Roving Archers",
@@ -5390,6 +5380,16 @@
     "externalRef": "usarchery:oklahoma redhawk archery team|2207 barclay rd oklahoma city oklahoma united states of america 73120"
   },
   {
+    "name": "Oklahoma State University",
+    "address": ", United States of America",
+    "phone": "+16054300871",
+    "email": "augustineashlyn@gmail.com",
+    "website": "",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:oklahoma state university|united states of america"
+  },
+  {
     "name": "Oklahoma Storm JOAD",
     "address": "H & H Shooting Sports, 400 Vermont Ave - Indoor, Trosper Archery Park - Outdoor, Oklahoma City, Oklahoma, United States of America, 73108",
     "phone": "405-808-1840",
@@ -6025,7 +6025,7 @@
     "phone": "+12173417601",
     "email": "rsa.eph429@gmail.com",
     "website": "https://www.rigneyschoolofarchery.com",
-    "programs": "",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:rsa rigney s school of archery|10041 palm rd glenarm illinois 62536"
   },
@@ -8615,7 +8615,7 @@
     "phone": "+19515879928",
     "email": "willowcreekarchery@outlook.com",
     "website": "http://WWW.WILLOWCREEKARCHERY.COM",
-    "programs": "",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:willow creek archery|27496 commerce center dr ste c temecula california 92590"
   },

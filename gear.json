@@ -4637,7 +4637,7 @@
   {
     "category": "rest",
     "brand": "Option Archery",
-    "model": "ASSET Rest (Summer '26)",
+    "model": "ASSET Rest (Coming Soon!)",
     "url": "https://optionarchery.com/products/asset-arrow-rest-coming-summer-2026",
     "priceUsd": null,
     "verified": true,
@@ -11350,17 +11350,6 @@
     "tapeWidthIn": null,
     "weightG": null,
     "image": "https://gasbowstrings.com/wp-content/uploads/2026/07/IMG_7451-scaled.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "GAS Bowstrings",
-    "model": "Elite Omina",
-    "url": "https://gasbowstrings.com/product/elite-omina-all-black-string-only/",
-    "priceUsd": 50.0,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://gasbowstrings.com/wp-content/uploads/2026/07/IMG_7358-scaled.jpg"
   },
   {
     "category": "string",
