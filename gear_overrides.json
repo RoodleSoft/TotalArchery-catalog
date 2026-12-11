@@ -25,9 +25,7 @@
       "rage|chiseltipsc2blade||broadhead|100.0": {
         "url": "https://www.huntersfriend.com/Rage-Chisel-Tip-SC-2-Blade-Mechanical-broadheads-2-Cut-100-Grain-Black-Series_p_3238.html"
       },
-      "sevr|titanium21||broadhead|125.0": {
-        "url": "https://www.grandviewoutdoors.com/product-profile/sevr-titanium-2-1-broadhead"
-      }
+      "sevr|titanium21||broadhead|125.0": {}
     },
     "gear": {
       "g5|metapropeep||peep|": {
@@ -115,6 +113,11 @@
     "bows": {
       "hoyt|carbonrx10ultra|2026||": [
         "msrpUsd"
+      ]
+    },
+    "components": {
+      "sevr|titanium21||broadhead|125.0": [
+        "url"
       ]
     }
   }
