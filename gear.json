@@ -377,7 +377,7 @@
     "brand": "G5",
     "model": "Meta Pro Peep",
     "url": "https://www.g5outdoors.com",
-    "priceUsd": null,
+    "priceUsd": 9.95,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -397,7 +397,7 @@
     "brand": "Hamskea",
     "model": "RAPTOR Peep",
     "url": "https://hamskea.com",
-    "priceUsd": null,
+    "priceUsd": 19.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
