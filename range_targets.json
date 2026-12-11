@@ -267,5 +267,14 @@
     "image": "https://cdn.shopify.com/s/files/1/1100/1512/products/172-01-13.jpg?v=1622823371",
     "priceUsd": 159.99,
     "verified": false
+  },
+  {
+    "brand": "BIGshot",
+    "model": "Titan 16 Travel Target",
+    "kind": "range",
+    "url": "https://bigshottargets.com/products/titan-16-travel-target",
+    "image": "https://cdn.shopify.com/s/files/1/0510/9458/5544/files/Angle_Under.png?v=1794881355",
+    "priceUsd": 139.99,
+    "verified": false
   }
 ]
