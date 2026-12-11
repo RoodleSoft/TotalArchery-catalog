@@ -290,16 +290,6 @@
     "externalRef": "usarchery:arjun archery academy frisco texas|8945 hlltop road mckinney texas united states of america 75034"
   },
   {
-    "name": "Armbrustschützen Bisikon",
-    "address": "21 Kindhauserstrasse, Bisikon, 8307",
-    "phone": "",
-    "email": "",
-    "website": "https://as-bisikon.ch/",
-    "programs": "archery",
-    "reviewStatus": "approved",
-    "externalRef": "osm:way/119522606"
-  },
-  {
     "name": "Armstrong County 4H Shooting Sports",
     "address": "901 Hurley Ave, Claude, Texas, 79019",
     "phone": "+18066545919",
@@ -1182,7 +1172,7 @@
   {
     "name": "Buena Vista University Archery",
     "address": "1100 Vestal St, Storm Lake, Iowa, United States of America, 50588",
-    "phone": "+17127492078",
+    "phone": "+17127492105",
     "email": "archery@bvu.edu",
     "website": "http://bvu.edu/shootingsports",
     "programs": "",
@@ -1308,6 +1298,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Field Archery",
     "reviewStatus": "approved",
     "externalRef": "usarchery:california indoor archers|1300 kingsdale avenue redondo beach california united states of america 90278"
+  },
+  {
+    "name": "California State University, Northridge (CSUN)",
+    "address": "18111 Nordhoff St, Northridge, California, United States of America, 91330",
+    "phone": "+18186777678",
+    "email": "archery@csunas.org",
+    "website": "https://www.csun.edu/as/departments/sport-clubs/available-sports/archery-club",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:california state university northridge csun|18111 nordhoff st northridge california united states of america 91330"
   },
   {
     "name": "California State University,Fullerton- Archery",
@@ -1458,16 +1458,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:center shot archers|1144 sterling place 1st brooklyn new york united states of america 11213"
-  },
-  {
-    "name": "Center-Shot BogensportArena",
-    "address": "3 Fabrikweg, Hunzenschwil, 5502",
-    "phone": "+41 76 502 80 58",
-    "email": "office@center-shot.ch",
-    "website": "https://www.center-shot.ch/arena/hunzenschwil",
-    "programs": "archery",
-    "reviewStatus": "approved",
-    "externalRef": "osm:node/14192078609"
   },
   {
     "name": "Central Coast Archery",
@@ -3475,7 +3465,7 @@
     "phone": "+18169291672",
     "email": "independencebowhunters1964@gmail.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:independence bowhunters|6423 railroad st raytown missouri 64133"
   },
@@ -6994,7 +6984,7 @@
     "address": "409 8th Ave. NE, Waseca, Minnesota, United States of America, 56093",
     "phone": "+1 651-324-0442",
     "email": "wasecaarcheryclub@yahoo.com",
-    "website": "http://waseca-archery-club.square.site",
+    "website": "http://wasecaarchery.com",
     "programs": "Junior Olympic Archery Development (JOAD)",
     "reviewStatus": "approved",
     "externalRef": "usarchery:split nock|409 8th ave ne waseca minnesota united states of america 56093"
@@ -7518,16 +7508,6 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "usarchery:the ohio state university archery club|855 woody hayes dr adventure recreation center columbus ohio united states of america 43210"
-  },
-  {
-    "name": "The Ohio University Archery Club Team",
-    "address": "82 South Green Drive, Athens, Ohio, 45701",
-    "phone": "",
-    "email": "",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:the ohio university archery club team|82 south green drive athens ohio 45701"
   },
   {
     "name": "The Outdoor Insiders",
