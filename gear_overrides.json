@@ -1,9 +1,7 @@
 {
   "values": {
     "bows": {
-      "hoyt|carbonrx10ultra|2026||": {
-        "msrpUsd": 2150.0
-      },
+      "hoyt|carbonrx10ultra|2026||": {},
       "hoyt|alphaax90|2026||": {
         "msrpUsd": 1749.0
       }
@@ -19,5 +17,11 @@
       }
     }
   },
-  "notPublished": {}
+  "notPublished": {
+    "bows": {
+      "hoyt|carbonrx10ultra|2026||": [
+        "msrpUsd"
+      ]
+    }
+  }
 }
