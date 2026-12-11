@@ -1,0 +1,23 @@
+{
+  "values": {
+    "bows": {
+      "hoyt|carbonrx10ultra|2026||": {
+        "msrpUsd": 2150.0
+      },
+      "hoyt|alphaax90|2026||": {
+        "msrpUsd": 1749.0
+      }
+    }
+  },
+  "sources": {
+    "bows": {
+      "hoyt|carbonrx10ultra|2026||": {
+        "msrpUsd": "https://mountain-archery.com/products/hoyt-carbon-rx-10-ultra"
+      },
+      "hoyt|alphaax90|2026||": {
+        "msrpUsd": "https://hoyt.com/products/alpha-ax-90-hunting-compound-bow"
+      }
+    }
+  },
+  "notPublished": {}
+}
