@@ -1592,5 +1592,13 @@
     "weightOz": null,
     "axisAdjust": true,
     "verified": false
+  },
+  {
+    "brand": "Trophy Ridge",
+    "model": "React HX4",
+    "type": "multi-pin slider",
+    "pins": 4,
+    "url": "https://xspotarchery.com/products/trophy-ridge-react-hx4-sight-lh",
+    "verified": false
   }
 ]
