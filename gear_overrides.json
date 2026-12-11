@@ -42,9 +42,7 @@
       "beman|whiteout||hunting|": {
         "url": "https://www.huntinggeardirect.com/product/beman-ics-white-out-half-dozen-arrows/"
       },
-      "bloodsport|witness||hunting|": {
-        "url": "https://progunfighter.com/bloodsport-witness-bolts-review/"
-      }
+      "bloodsport|witness||hunting|": {}
     },
     "sights": {
       "blackgold|ascentmountainlite|||": {
@@ -117,6 +115,11 @@
     },
     "components": {
       "sevr|titanium21||broadhead|125.0": [
+        "url"
+      ]
+    },
+    "arrows": {
+      "bloodsport|witness||hunting|": [
         "url"
       ]
     }
