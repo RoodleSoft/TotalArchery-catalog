@@ -5,6 +5,53 @@
       "hoyt|alphaax90|2026||": {
         "msrpUsd": 1749.0
       }
+    },
+    "components": {
+      "muzzy|trocar||broadhead|125.0": {
+        "url": "https://feradyne.com/products/trocar"
+      },
+      "nap|spitfire||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/spitfire/"
+      },
+      "nap|spitfire||broadhead|125.0": {
+        "url": "https://www.newarchery.com/product/spitfire/"
+      },
+      "nap|thunderhead||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/thunderhead/"
+      },
+      "nap|thunderhead||broadhead|125.0": {
+        "url": "https://www.newarchery.com/product/thunderhead/"
+      },
+      "rage|chiseltipsc2blade||broadhead|100.0": {
+        "url": "https://www.huntersfriend.com/Rage-Chisel-Tip-SC-2-Blade-Mechanical-broadheads-2-Cut-100-Grain-Black-Series_p_3238.html"
+      },
+      "sevr|titanium21||broadhead|125.0": {
+        "url": "https://www.grandviewoutdoors.com/product-profile/sevr-titanium-2-1-broadhead"
+      }
+    },
+    "gear": {
+      "g5|metapropeep||peep|": {
+        "priceUsd": 9.95
+      },
+      "hamskea|raptorpeep||peep|": {
+        "priceUsd": 19.99
+      }
+    },
+    "arrows": {
+      "beman|icsbowhunter||hunting|": {
+        "url": "https://www.midwayusa.com/product/101787100"
+      },
+      "beman|whiteout||hunting|": {
+        "url": "https://www.huntinggeardirect.com/product/beman-ics-white-out-half-dozen-arrows/"
+      },
+      "bloodsport|witness||hunting|": {
+        "url": "https://progunfighter.com/bloodsport-witness-bolts-review/"
+      }
+    },
+    "sights": {
+      "blackgold|ascentmountainlite|||": {
+        "weightOz": 8.1
+      }
     }
   },
   "sources": {
@@ -14,6 +61,53 @@
       },
       "hoyt|alphaax90|2026||": {
         "msrpUsd": "https://hoyt.com/products/alpha-ax-90-hunting-compound-bow"
+      }
+    },
+    "components": {
+      "muzzy|trocar||broadhead|125.0": {
+        "url": "https://feradyne.com/products/trocar"
+      },
+      "nap|spitfire||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/spitfire/"
+      },
+      "nap|spitfire||broadhead|125.0": {
+        "url": "https://www.newarchery.com/product/spitfire/"
+      },
+      "nap|thunderhead||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/thunderhead/"
+      },
+      "nap|thunderhead||broadhead|125.0": {
+        "url": "https://www.newarchery.com/product/thunderhead/"
+      },
+      "rage|chiseltipsc2blade||broadhead|100.0": {
+        "url": "https://www.huntersfriend.com/Rage-Chisel-Tip-SC-2-Blade-Mechanical-broadheads-2-Cut-100-Grain-Black-Series_p_3238.html"
+      },
+      "sevr|titanium21||broadhead|125.0": {
+        "url": "https://www.grandviewoutdoors.com/product-profile/sevr-titanium-2-1-broadhead"
+      }
+    },
+    "gear": {
+      "g5|metapropeep||peep|": {
+        "priceUsd": "https://lancasterarchery.com/products/g5-meta-pro-peep?srsltid=AY6E963sFBQx1XT9xo8RGjvVhK1dMIhz4zABCykzNlTEu_p8E6DRHUdL"
+      },
+      "hamskea|raptorpeep||peep|": {
+        "priceUsd": "https://www.hamskeaarchery.com/shop/raptor-hunting-peeps/raptor-peep/"
+      }
+    },
+    "arrows": {
+      "beman|icsbowhunter||hunting|": {
+        "url": "https://www.midwayusa.com/product/101787100"
+      },
+      "beman|whiteout||hunting|": {
+        "url": "https://www.huntinggeardirect.com/product/beman-ics-white-out-half-dozen-arrows/"
+      },
+      "bloodsport|witness||hunting|": {
+        "url": "https://progunfighter.com/bloodsport-witness-bolts-review/"
+      }
+    },
+    "sights": {
+      "blackgold|ascentmountainlite|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/ascent-mountain-lite/"
       }
     }
   },
