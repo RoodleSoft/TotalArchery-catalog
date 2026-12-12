@@ -190,6 +190,16 @@
     "externalRef": "nfaa:archery hq|5277 fm 1044 102 new braunfels texas 78130"
   },
   {
+    "name": "Archery Learning Academy",
+    "address": "9120 Sidney Freyburg Rd, Sidney, Ohio, 45365",
+    "phone": "+19377102942",
+    "email": "michael.gossard@gmail.com",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:archery learning academy|9120 sidney freyburg rd sidney ohio 45365"
+  },
+  {
     "name": "Archery Only",
     "address": "37300 CEDAR BLVD, Suite D, NEWARK, California, 94560",
     "phone": "5107950460",
@@ -228,16 +238,6 @@
     "programs": "outdoor field range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:archery and bow club|3690 bramlett church road gray court south carolina 29645"
-  },
-  {
-    "name": "Arizona Archery Club, LLC",
-    "address": "1115 W. Deer Valley Road #1, Phoenix, Arizona, United States of America, 85027",
-    "phone": "+16232664647",
-    "email": "arizonaarcheryc@gmail.com",
-    "website": "http://www.azarcheryclub.com",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:arizona archery club llc|1115 w deer valley road 1 phoenix arizona united states of america 85027"
   },
   {
     "name": "Arizona Christian University Archery",
@@ -288,6 +288,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Olympic Archery in the Schools",
     "reviewStatus": "approved",
     "externalRef": "usarchery:arjun archery academy frisco texas|8945 hlltop road mckinney texas united states of america 75034"
+  },
+  {
+    "name": "Armbrustschützen Bisikon",
+    "address": "21 Kindhauserstrasse, Bisikon, 8307",
+    "phone": "",
+    "email": "",
+    "website": "https://as-bisikon.ch/",
+    "programs": "archery",
+    "reviewStatus": "approved",
+    "externalRef": "osm:way/119522606"
   },
   {
     "name": "Armstrong County 4H Shooting Sports",
@@ -1460,6 +1470,16 @@
     "externalRef": "usarchery:center shot archers|1144 sterling place 1st brooklyn new york united states of america 11213"
   },
   {
+    "name": "Center-Shot BogensportArena",
+    "address": "3 Fabrikweg, Hunzenschwil, 5502",
+    "phone": "+41 76 502 80 58",
+    "email": "office@center-shot.ch",
+    "website": "https://www.center-shot.ch/arena/hunzenschwil",
+    "programs": "archery",
+    "reviewStatus": "approved",
+    "externalRef": "osm:node/14192078609"
+  },
+  {
     "name": "Central Coast Archery",
     "address": "12334 LOS OSOS VALLEY RD, SAN LUIS OBISPO, California, 93405",
     "phone": "+18054391570",
@@ -1658,16 +1678,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:chinook archers|18821 ne fourth plain rd vancouver washington 98682"
-  },
-  {
-    "name": "Cincinnati Jr Olympians",
-    "address": "5327 Bethany Rd, Mason, Ohio, United States of America, 45040",
-    "phone": "513-383-8220",
-    "email": "info@cincyjrolympians.com",
-    "website": "http://www.cincyjrolympians.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:cincinnati jr olympians|5327 bethany rd mason ohio united states of america 45040"
   },
   {
     "name": "Cinnamon Creek Ranch",
@@ -3118,16 +3128,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:gryphon fitness studio|42670 juniper st murrieta california united states of america 92562"
-  },
-  {
-    "name": "Gun World and Archery Pro Shop",
-    "address": "1126 Hwy 62 NW, Corydon, Indiana, 47112",
-    "phone": "+18127380935",
-    "email": "gunworldcorydon@gmail.com",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:gun world and archery pro shop|1126 hwy 62 nw corydon indiana 47112"
   },
   {
     "name": "HKC Archery",
@@ -4605,7 +4605,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "indoor range",
+    "programs": "outdoor field range, indoor range, 3d range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:mid michee bowmen inc|151 s 9 mile road midland michigan 48640"
   },
@@ -4878,16 +4878,6 @@
     "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:narragansett bowhunters|1531 ten rod rd north kingstown rhode island 02852"
-  },
-  {
-    "name": "Navajo Technical University Archery",
-    "address": ", New Mexico, United States of America",
-    "phone": "+15054090739",
-    "email": "mperry@navajotech.edu",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:navajo technical university archery|new mexico united states of america"
   },
   {
     "name": "Navigators Adaptive Sports Club",
@@ -7398,16 +7388,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:the bow shop wv|151 turnpike drive clarksburg west virginia 26301"
-  },
-  {
-    "name": "The Catskill Outdoorsman",
-    "address": "4882 State Route 52, Jeffersonville, New York, 12748",
-    "phone": "+18454822041",
-    "email": "RYAN@CATSKILLOUTDOORSMAN.COM",
-    "website": "http://www.catskilloutdoorsman.com",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:the catskill outdoorsman|4882 state route 52 jeffersonville new york 12748"
   },
   {
     "name": "The City of Yuma",
