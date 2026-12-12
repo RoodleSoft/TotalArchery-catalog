@@ -4,6 +4,12 @@
       "hoyt|carbonrx10ultra|2026||": {},
       "hoyt|alphaax90|2026||": {
         "msrpUsd": 1749.0
+      },
+      "mathews|title38|2022||": {
+        "msrpUsd": 2129.0
+      },
+      "pse|mach30ds|2024||": {
+        "url": "https://psearchery.com/products/mach-30-ds-carbon-fds"
       }
     },
     "components": {
@@ -25,7 +31,13 @@
       "rage|chiseltipsc2blade||broadhead|100.0": {
         "url": "https://www.huntersfriend.com/Rage-Chisel-Tip-SC-2-Blade-Mechanical-broadheads-2-Cut-100-Grain-Black-Series_p_3238.html"
       },
-      "sevr|titanium21||broadhead|125.0": {}
+      "sevr|titanium21||broadhead|125.0": {},
+      "nap|killzone||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/killzone/"
+      },
+      "rage|hypodermicnc||broadhead|125.0": {
+        "url": "https://feradyne.com/products/hypodermic-nc-2"
+      }
     },
     "gear": {
       "g5|metapropeep||peep|": {
@@ -33,6 +45,18 @@
       },
       "hamskea|raptorpeep||peep|": {
         "priceUsd": 19.99
+      },
+      "kwikee|kwikeekwiver||quiver|": {
+        "priceUsd": 64.99
+      },
+      "octobermountain|3tubehipquiver||quiver|": {
+        "priceUsd": 36.99
+      },
+      "octobermountain|nospillhipbackquiver||quiver|": {
+        "priceUsd": 21.95
+      },
+      "pineridge|archerytargetpins||quiver|": {
+        "priceUsd": 5.99
       }
     },
     "arrows": {
@@ -42,11 +66,29 @@
       "beman|whiteout||hunting|": {
         "url": "https://www.huntinggeardirect.com/product/beman-ics-white-out-half-dozen-arrows/"
       },
-      "bloodsport|witness||hunting|": {}
+      "bloodsport|witness||hunting|": {},
+      "carbonexpress|maximatriad||hunting|": {
+        "url": "https://feradyne.com/products/maxima-triad"
+      }
     },
     "sights": {
       "blackgold|ascentmountainlite|||": {
         "weightOz": 8.1
+      },
+      "blackgold|ascentverdictassault|||": {
+        "weightOz": 10
+      },
+      "blackgold|ascentwhitetail|||": {
+        "weightOz": 7.7
+      },
+      "blackgold|mountainlitedualtrac|||": {
+        "weightOz": 8.7
+      },
+      "blackgold|modd|||": {
+        "weightOz": 10.6
+      },
+      "blackgold|prosight|||": {
+        "weightOz": 11.9
       }
     }
   },
@@ -57,6 +99,12 @@
       },
       "hoyt|alphaax90|2026||": {
         "msrpUsd": "https://hoyt.com/products/alpha-ax-90-hunting-compound-bow"
+      },
+      "mathews|title38|2022||": {
+        "msrpUsd": "https://mathewsinc.com/products/title-38"
+      },
+      "pse|mach30ds|2024||": {
+        "url": "https://psearchery.com/products/mach-30-ds-carbon-fds"
       }
     },
     "components": {
@@ -80,6 +128,12 @@
       },
       "sevr|titanium21||broadhead|125.0": {
         "url": "https://www.grandviewoutdoors.com/product-profile/sevr-titanium-2-1-broadhead"
+      },
+      "nap|killzone||broadhead|100.0": {
+        "url": "https://www.newarchery.com/product/killzone/"
+      },
+      "rage|hypodermicnc||broadhead|125.0": {
+        "url": "https://feradyne.com/products/hypodermic-nc-2"
       }
     },
     "gear": {
@@ -88,6 +142,18 @@
       },
       "hamskea|raptorpeep||peep|": {
         "priceUsd": "https://www.hamskeaarchery.com/shop/raptor-hunting-peeps/raptor-peep/"
+      },
+      "kwikee|kwikeekwiver||quiver|": {
+        "priceUsd": "https://lancasterarchery.com/products/kwikee-kwiver-one-piece-quiver"
+      },
+      "octobermountain|3tubehipquiver||quiver|": {
+        "priceUsd": "https://shop.outdoorlife.com/3-tube-hip-quiver/"
+      },
+      "octobermountain|nospillhipbackquiver||quiver|": {
+        "priceUsd": "https://fdmoutfitters.com/october-mountain-no-spill-hip-back-quiver/"
+      },
+      "pineridge|archerytargetpins||quiver|": {
+        "priceUsd": "https://www.pineridgearchery.com/products/target-pins"
       }
     },
     "arrows": {
@@ -99,11 +165,29 @@
       },
       "bloodsport|witness||hunting|": {
         "url": "https://progunfighter.com/bloodsport-witness-bolts-review/"
+      },
+      "carbonexpress|maximatriad||hunting|": {
+        "url": "https://feradyne.com/products/maxima-triad"
       }
     },
     "sights": {
       "blackgold|ascentmountainlite|||": {
         "weightOz": "https://blackgoldaccessories.com/bowsights/ascent-mountain-lite/"
+      },
+      "blackgold|ascentverdictassault|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/ascent-verdict-assault/"
+      },
+      "blackgold|ascentwhitetail|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/ascent-whitetail/"
+      },
+      "blackgold|mountainlitedualtrac|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/mountain-lite-dual-trac/"
+      },
+      "blackgold|modd|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/modd/"
+      },
+      "blackgold|prosight|||": {
+        "weightOz": "https://sandsarchery.com/products/black-gold-pro-custom-sight"
       }
     }
   },
