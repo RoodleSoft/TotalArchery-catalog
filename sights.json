@@ -1600,5 +1600,13 @@
     "pins": 4,
     "url": "https://xspotarchery.com/products/trophy-ridge-react-hx4-sight-lh",
     "verified": false
+  },
+  {
+    "brand": "Trophy Ridge",
+    "model": "React HX5",
+    "type": "multi-pin slider",
+    "pins": 5,
+    "url": "https://xspotarchery.com/products/trophy-ridge-react-hx5-sight-lh",
+    "verified": false
   }
 ]
