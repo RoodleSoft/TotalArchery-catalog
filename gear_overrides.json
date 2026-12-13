@@ -37,6 +37,18 @@
       },
       "rage|hypodermicnc||broadhead|125.0": {
         "url": "https://feradyne.com/products/hypodermic-nc-2"
+      },
+      "wasp|jakhammersst||broadhead|100.0": {
+        "url": "https://lancasterarchery.com/products/wasp-jak-hammer-sst-100gr-broadheads"
+      },
+      "wasp|jakhammersst||broadhead|125.0": {
+        "url": "https://lancasterarchery.com/products/wasp-jak-hammer-sst-100gr-broadheads"
+      },
+      "wasp|drone||broadhead|100.0": {
+        "url": "https://www.wasparchery.com/product/drone/"
+      },
+      "wasp|havalonhv||broadhead|100.0": {
+        "url": "https://www.wasparchery.com/product/havalon-hv/"
       }
     },
     "gear": {
@@ -57,6 +69,24 @@
       },
       "pineridge|archerytargetpins||quiver|": {
         "priceUsd": 5.99
+      },
+      "tightspot|5arrow||quiver|": {
+        "priceUsd": 189.95
+      },
+      "tightspot|rise||quiver|": {
+        "priceUsd": 199.95
+      },
+      "trophyridge|hexlight||quiver|": {
+        "priceUsd": 99.99
+      },
+      "b3|buttonreleasethumbpegs||release|": {
+        "priceUsd": 8.99
+      },
+      "b3|hawk||release|": {
+        "priceUsd": 119.99
+      },
+      "b3|indexreleaseknurl||release|": {
+        "priceUsd": 7.99
       }
     },
     "arrows": {
@@ -69,6 +99,9 @@
       "bloodsport|witness||hunting|": {},
       "carbonexpress|maximatriad||hunting|": {
         "url": "https://feradyne.com/products/maxima-triad"
+      },
+      "carbonexpress|nanosst||target|": {
+        "url": "https://archeryclearance.com/products/carbon-express-point-nano-sst"
       }
     },
     "sights": {
@@ -89,6 +122,45 @@
       },
       "blackgold|prosight|||": {
         "weightOz": 11.9
+      },
+      "blackgold|prohunterhd|||": {
+        "weightOz": 9.3
+      },
+      "blackgold|prohunterhddovetail|||": {
+        "weightOz": 8.5
+      },
+      "blackgold|profx|||": {
+        "weightOz": 8.3
+      },
+      "blackgold|revenge|||": {
+        "weightOz": 8
+      },
+      "blackgold|rush|||": {
+        "weightOz": 5.2
+      },
+      "blackgold|widowmaker|||": {
+        "weightOz": 8
+      },
+      "cbe|axis|||": {
+        "weightOz": 10.15
+      },
+      "cbe|cx5|||": {
+        "weightOz": 9
+      },
+      "cbe|tactic|||": {
+        "weightOz": 7.1
+      },
+      "cbe|tactichybrid|||": {
+        "weightOz": 9.8
+      },
+      "cbe|trek|||": {
+        "weightOz": 8.6
+      }
+    },
+    "targets": {
+      "deltamckenzie|standingbear|||": {
+        "lengthIn": 26,
+        "heightIn": 54
       }
     }
   },
@@ -134,6 +206,18 @@
       },
       "rage|hypodermicnc||broadhead|125.0": {
         "url": "https://feradyne.com/products/hypodermic-nc-2"
+      },
+      "wasp|jakhammersst||broadhead|100.0": {
+        "url": "https://lancasterarchery.com/products/wasp-jak-hammer-sst-100gr-broadheads"
+      },
+      "wasp|jakhammersst||broadhead|125.0": {
+        "url": "https://lancasterarchery.com/products/wasp-jak-hammer-sst-100gr-broadheads"
+      },
+      "wasp|drone||broadhead|100.0": {
+        "url": "https://www.wasparchery.com/product/drone/"
+      },
+      "wasp|havalonhv||broadhead|100.0": {
+        "url": "https://www.wasparchery.com/product/havalon-hv/"
       }
     },
     "gear": {
@@ -154,6 +238,24 @@
       },
       "pineridge|archerytargetpins||quiver|": {
         "priceUsd": "https://www.pineridgearchery.com/products/target-pins"
+      },
+      "tightspot|5arrow||quiver|": {
+        "priceUsd": "https://blackgoldaccessories.com/quivers/5-arrow/"
+      },
+      "tightspot|rise||quiver|": {
+        "priceUsd": "https://blackgoldaccessories.com/quivers/rise/"
+      },
+      "trophyridge|hexlight||quiver|": {
+        "priceUsd": "https://www.beararchery.com/products/trophy-ridge-hex-light-arrow-quiver"
+      },
+      "b3|buttonreleasethumbpegs||release|": {
+        "priceUsd": "https://b3archery.com/product/button-release-thumb-pegs/"
+      },
+      "b3|hawk||release|": {
+        "priceUsd": "https://b3archery.com/product/hawk-flex/"
+      },
+      "b3|indexreleaseknurl||release|": {
+        "priceUsd": "https://b3archery.com/product/index-release-knurl/"
       }
     },
     "arrows": {
@@ -168,6 +270,9 @@
       },
       "carbonexpress|maximatriad||hunting|": {
         "url": "https://feradyne.com/products/maxima-triad"
+      },
+      "carbonexpress|nanosst||target|": {
+        "url": "https://archeryclearance.com/products/carbon-express-point-nano-sst"
       }
     },
     "sights": {
@@ -188,6 +293,45 @@
       },
       "blackgold|prosight|||": {
         "weightOz": "https://sandsarchery.com/products/black-gold-pro-custom-sight"
+      },
+      "blackgold|prohunterhd|||": {
+        "weightOz": "https://sandsarchery.com/products/black-gold-pro-hunter-hd"
+      },
+      "blackgold|prohunterhddovetail|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/pro-hunter-hd-dovetail/"
+      },
+      "blackgold|profx|||": {
+        "weightOz": "https://sandsarchery.com/products/black-gold-pro-fx-custom"
+      },
+      "blackgold|revenge|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/revenge/"
+      },
+      "blackgold|rush|||": {
+        "weightOz": "https://sandsarchery.com/products/black-gold-rush-archery-sight"
+      },
+      "blackgold|widowmaker|||": {
+        "weightOz": "https://blackgoldaccessories.com/bowsights/widow-maker/"
+      },
+      "cbe|axis|||": {
+        "weightOz": "https://custombowequipment.com/products/axis"
+      },
+      "cbe|cx5|||": {
+        "weightOz": "https://custombowequipment.com/products/cx-5-hunting-sight"
+      },
+      "cbe|tactic|||": {
+        "weightOz": "https://custombowequipment.com/products/tactic"
+      },
+      "cbe|tactichybrid|||": {
+        "weightOz": "https://custombowequipment.com/products/tactic-hybrid"
+      },
+      "cbe|trek|||": {
+        "weightOz": "https://custombowequipment.com/products/trek-sight"
+      }
+    },
+    "targets": {
+      "deltamckenzie|standingbear|||": {
+        "lengthIn": "https://www.3riversarchery.com/delta-mckenzie-standing-bear-target.html?srsltid=AY6E9617ij335pulhQUs94JKQNOHsZ2al_6TTx6UgdSXYotOXaNpfhF4",
+        "heightIn": "https://www.3riversarchery.com/delta-mckenzie-standing-bear-target.html?srsltid=AY6E9617ij335pulhQUs94JKQNOHsZ2al_6TTx6UgdSXYotOXaNpfhF4"
       }
     }
   },
