@@ -240,6 +240,16 @@
     "externalRef": "nfaa:archery and bow club|3690 bramlett church road gray court south carolina 29645"
   },
   {
+    "name": "Arizona Archery Club, LLC",
+    "address": "1115 W. Deer Valley Road #1, Phoenix, Arizona, United States of America, 85027",
+    "phone": "+16232664647",
+    "email": "arizonaarcheryc@gmail.com",
+    "website": "http://www.azarcheryclub.com",
+    "programs": "Junior Olympic Archery Development (JOAD)",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:arizona archery club llc|1115 w deer valley road 1 phoenix arizona united states of america 85027"
+  },
+  {
     "name": "Arizona Christian University Archery",
     "address": "1115 W. Deer Valley Rd, Phoenix, Arizona, United States of America, 85027",
     "phone": "+16026942841",
@@ -875,7 +885,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "3d range, outdoor range, outdoor field range, 3d range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black sheep bowmen|po box 6075 jber alaska 99506"
   },
@@ -885,7 +895,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, 3d range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:blackhawk archers of la crosse|n 5120 moos rd west salem wisconsin 54669"
   },
@@ -1868,16 +1878,6 @@
     "programs": "outdoor field range, 3d range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:conejo valley archers inc|4651 tapo canyon rd simi valley california 93063"
-  },
-  {
-    "name": "Connors State College Archery Team",
-    "address": "700 College Rd, Warner, Oklahoma, United States of America, 74469",
-    "phone": "+19184636320",
-    "email": "john.king10@connorsstate.edu",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:connors state college archery team|700 college rd warner oklahoma united states of america 74469"
   },
   {
     "name": "Coraopolis Disrict Sportsmens Association",
@@ -3280,16 +3280,6 @@
     "externalRef": "usarchery:high desert archery|940 matley lane 5 reno nevada united states of america 89502"
   },
   {
-    "name": "High Desert Archery - NV",
-    "address": "940 MATLEY LN #5, RENO, Nevada, 89502",
-    "phone": "+17754324041",
-    "email": "hdarchery@mail.com",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:high desert archery nv|940 matley ln 5 reno nevada 89502"
-  },
-  {
     "name": "High Performance Archery",
     "address": "151 Brookwood Dr, Santa Cruz, California, United States of America, 95062",
     "phone": "+18312540901",
@@ -3688,6 +3678,16 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:jim cox adventures|28 quail run circle suite d salinas california 93907"
+  },
+  {
+    "name": "Joliet Archery Club",
+    "address": "3700 W Francis Rd, New Lenox, Illinois, 60451",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:joliet archery club|3700 w francis rd new lenox illinois 60451"
   },
   {
     "name": "Juneau Archery Club",
@@ -4195,7 +4195,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:lincoln park archery club|2 w belmont harbor dr chicago illinois 60657"
   },
@@ -4595,7 +4595,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:mid del archers|743 fox hunters rd harrington delaware 19952"
   },
@@ -4618,6 +4618,16 @@
     "programs": "outdoor field range, indoor range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:mid state archers|2615 airport road sutton west virginia 26601"
+  },
+  {
+    "name": "Middletown Jr. Olympians",
+    "address": "Middletown Archery, 127 Barren Rd, Media, Pennsylvania, United States of America, 19063",
+    "phone": "610-566-8092",
+    "email": "Middletown.Archery.Club@gmail.com",
+    "website": "http://Middletownarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:middletown jr olympians|middletown archery 127 barren rd media pennsylvania united states of america 19063"
   },
   {
     "name": "Midlands Archery Center",
@@ -5015,7 +5025,7 @@
     "phone": "",
     "email": "nodaho.secretary@gmail.com",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:nodaho bowhunters inc|33476 holt 150 maitland missouri 64466"
   },
@@ -5105,7 +5115,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:northern virginia archers|10875 hampton rd fairfax virginia 22039"
   },
@@ -5720,16 +5730,6 @@
     "externalRef": "usarchery:performance archery joad|8665 miralani dr suite 200 san diego california united states of america 92126"
   },
   {
-    "name": "Permian Basin Archers Association",
-    "address": "Loop 338 and 8th St, Odessa, Texas, United States of America, 79762",
-    "phone": "",
-    "email": "permianbasinarchersassociation@yahoo.com",
-    "website": "https://permianbasinarchers.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:permian basin archers association|loop 338 and 8th st odessa texas united states of america 79762"
-  },
-  {
     "name": "Perry's Archery Center",
     "address": "102 N Smith St, Hartford City, Indiana, 47348",
     "phone": "+17653486165",
@@ -5775,7 +5775,7 @@
     "phone": "",
     "email": "pinehillarchery@gmail.com",
     "website": "",
-    "programs": "outdoor field range, indoor range, outdoor range, 3d range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:pine hill archery club|167 cartersburg rd danville indiana 46122"
   },
@@ -5815,7 +5815,7 @@
     "phone": "",
     "email": "peterjukoski@pioneersportsmen.org",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:pioneer sportsmen s club inc|1046 clinton st dunbarton new hampshire 03046"
   },
@@ -6008,16 +6008,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:rsa rigney s school of archery|10041 palm rd glenarm illinois 62536"
-  },
-  {
-    "name": "Raleigh Revolution Archery",
-    "address": "6718 Old Wake Forest Rd, Raleigh, North Carolina, United States of America, 27616",
-    "phone": "+19196766799",
-    "email": "lesley@firstflightarchery.com",
-    "website": "http://firstflightarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:raleigh revolution archery|6718 old wake forest rd raleigh north carolina united states of america 27616"
   },
   {
     "name": "Rancho Park Archers",
@@ -6608,6 +6598,16 @@
     "programs": "Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:seichu kyudo kai|14224 ne bel red rd bellevue washington united states of america 98007"
+  },
+  {
+    "name": "Shanrock Archery Club",
+    "address": "124 Medina Ln, Rhome, Texas, United States of America, 76078",
+    "phone": "+17192326566",
+    "email": "shanrockarchery@gmail.com",
+    "website": "http://shanrockarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:shanrock archery club|124 medina ln rhome texas united states of america 76078"
   },
   {
     "name": "Shasta Mountain Archers",
@@ -8515,7 +8515,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:wichita archery inc|3799 e 71st south wichita kansas 67216"
   },

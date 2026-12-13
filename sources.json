@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:21:51.311770Z",
+  "updatedAt": "2026-12-13T02:19:56.672233Z",
   "products": [
     {
       "brand": "Hoyt",
@@ -297,13 +297,6 @@
       "kind": "shopify"
     }
   ],
-  "events": [
-    {
-      "host": "tamperehelluntai.fi",
-      "name": "Tampereen Helluntaiseurakunta",
-      "sample": "Seurakunnan joulujuhla / Ehtoollinen",
-      "state": "West Virginia"
-    }
-  ],
+  "events": [],
   "retailers": []
 }
