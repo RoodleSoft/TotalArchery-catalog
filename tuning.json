@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:50:10.889045Z",
+  "updatedAt": "2026-12-13T03:50:09.899473Z",
   "bows": {
     "hoyt_2026_carbon_rx_10": {
       "system": "hoyt_xts",
@@ -92,7 +92,7 @@
     "hoyt_2024_carbon_rx_8_ultra": {
       "system": "hoyt_hbx",
       "source": "rule",
-      "checkedAt": "2026-11-08T03:50:11.501320Z"
+      "checkedAt": "2026-12-13T03:50:09.899473Z"
     },
     "hoyt_2024_alpha_x_30": {
       "system": "hoyt_hbx",
@@ -283,7 +283,9 @@
     },
     "pse_2024_mach_30_ds": {
       "system": "pse_ez220",
-      "source": "rule"
+      "source": "listing",
+      "evidence": "ez.220",
+      "checkedAt": "2026-12-13T03:50:09.899473Z"
     },
     "pse_2024_nock_on_evo_30_es": {
       "system": "pse_ez220",
