@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:45:01Z",
+ "updatedAt": "2026-12-13T04:45:18Z",
  "note": "Suggestions from retailer feeds: unconfirmed. The admin assistant checks each on its source page before applying.",
  "suggestions": {
   "bows:Hoyt|Carbon RX-10 Ultra": {
@@ -41,14 +41,6 @@
    "source": "https://lancasterarchery.com/products/hoyt-alpha-x-33-camo-color-compound-hunting-bow",
    "retailer": "lancasterarchery.com",
    "title": "Hoyt Alpha X 33 Compound Hunting Bow"
-  },
-  "bows:Mathews|Title 38": {
-   "fields": {
-    "msrpUsd": 2199.0
-   },
-   "source": "https://lancasterarchery.com/products/mathews-title-38-compound-target-bow",
-   "retailer": "lancasterarchery.com",
-   "title": "Mathews TITLE 38 Compound Target Bow"
   },
   "bows:PSE|Evolve DS 33": {
    "fields": {
@@ -162,14 +154,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Hamskea InSight Peep Housing"
   },
-  "gear:Hamskea|RAPTOR Peep": {
-   "fields": {
-    "priceUsd": 19.95
-   },
-   "source": "https://lancasterarchery.com/products/hamskea-raptor-peep",
-   "retailer": "lancasterarchery.com",
-   "title": "Hamskea Raptor Peep"
-  },
   "gear:Specialty Archery|Ultra Lite Peep": {
    "fields": {
     "priceUsd": 21.0
@@ -177,14 +161,6 @@
    "source": "https://lancasterarchery.com/products/specialty-ultra-lite-45-degree-peep-housing-black",
    "retailer": "lancasterarchery.com",
    "title": "Specialty Ultra Lite 45 Degree Peep Housing (Black)"
-  },
-  "gear:Kwikee|Kwikee Kwiver": {
-   "fields": {
-    "priceUsd": 64.99
-   },
-   "source": "https://lancasterarchery.com/products/kwikee-kwiver-one-piece-quiver",
-   "retailer": "lancasterarchery.com",
-   "title": "Kwikee Kwiver One-Piece Quiver"
   },
   "gear:TightSpot|5-Arrow": {
    "fields": {
@@ -593,6 +569,30 @@
    "source": "https://lancasterarchery.com/products/b-50-dacron-recurve-bowstring-amo-bow-string-strd-lgth-14-black-50",
    "retailer": "lancasterarchery.com",
    "title": "B-55 Dacron Recurve BowString AMO Bow String Strd/Lgth-14-Blk-50"
+  },
+  "bows:Mathews|Title 38": {
+   "fields": {
+    "msrpUsd": 2199.0
+   },
+   "source": "https://lancasterarchery.com/products/mathews-title-38-compound-target-bow",
+   "retailer": "lancasterarchery.com",
+   "title": "Mathews TITLE 38 Compound Target Bow"
+  },
+  "gear:Hamskea|RAPTOR Peep": {
+   "fields": {
+    "priceUsd": 19.95
+   },
+   "source": "https://lancasterarchery.com/products/hamskea-raptor-peep",
+   "retailer": "lancasterarchery.com",
+   "title": "Hamskea Raptor Peep"
+  },
+  "gear:Kwikee|Kwikee Kwiver": {
+   "fields": {
+    "priceUsd": 64.99
+   },
+   "source": "https://lancasterarchery.com/products/kwikee-kwiver-one-piece-quiver",
+   "retailer": "lancasterarchery.com",
+   "title": "Kwikee Kwiver One-Piece Quiver"
   },
   "gear:October Mountain Products|2 Hole Rest": {
    "fields": {
