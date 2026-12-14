@@ -240,16 +240,6 @@
     "externalRef": "nfaa:archery and bow club|3690 bramlett church road gray court south carolina 29645"
   },
   {
-    "name": "Arizona Archery Club, LLC",
-    "address": "1115 W. Deer Valley Road #1, Phoenix, Arizona, United States of America, 85027",
-    "phone": "+16232664647",
-    "email": "arizonaarcheryc@gmail.com",
-    "website": "http://www.azarcheryclub.com",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:arizona archery club llc|1115 w deer valley road 1 phoenix arizona united states of america 85027"
-  },
-  {
     "name": "Arizona Christian University Archery",
     "address": "1115 W. Deer Valley Rd, Phoenix, Arizona, United States of America, 85027",
     "phone": "+16026942841",
@@ -1620,16 +1610,6 @@
     "externalRef": "usarchery:cherry valley joad club|38061 kehl canyon road cherry valley california united states of america 92223"
   },
   {
-    "name": "Chesterfield fish and game club",
-    "address": "359 Green Street, Keeseville, New York, United States of America, 12944",
-    "phone": "+1 518 390 3262",
-    "email": "jeffgavaletz@hotmail.com",
-    "website": "http://www.chesterfieldrange.com",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:chesterfield fish and game club|359 green street keeseville new york united states of america 12944"
-  },
-  {
     "name": "Chia Archery",
     "address": "25762 Cloverfield Court, Castro Valley, California, United States of America, 94552",
     "phone": "+1 510-789-3017",
@@ -1808,16 +1788,6 @@
     "programs": "outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:cody archery club|po box 3095 cody wyoming 82414"
-  },
-  {
-    "name": "Coe College Archery",
-    "address": "1220 1st Ave NE, Cedar Rapids, Iowa, United States of America, 52402",
-    "phone": "2244758920",
-    "email": "rrickert@coe.edu",
-    "website": "https://kohawkathletics.com/sports/archery",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:coe college archery|1220 1st ave ne cedar rapids iowa united states of america 52402"
   },
   {
     "name": "Colorado Mesa University",
@@ -6600,6 +6570,16 @@
     "externalRef": "usarchery:seichu kyudo kai|14224 ne bel red rd bellevue washington united states of america 98007"
   },
   {
+    "name": "Shanrock Archery",
+    "address": "13794 Old Denton Rd, Roanoke, Texas, 76262",
+    "phone": "17192326566",
+    "email": "shanrockarchery@gmail.com",
+    "website": "http://Shanrock archery.com",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:shanrock archery|13794 old denton rd roanoke texas 76262"
+  },
+  {
     "name": "Shanrock Archery Club",
     "address": "124 Medina Ln, Rhome, Texas, United States of America, 76078",
     "phone": "+17192326566",
@@ -7360,6 +7340,16 @@
     "externalRef": "nfaa:the archery shop ca|2332 c chester ave bakersfield california 93301"
   },
   {
+    "name": "The Arrow Shop Club",
+    "address": "131 N. Osage, Dewey, Oklahoma, United States of America, 74029",
+    "phone": "+1 918-333-8025",
+    "email": "thearrowshop@yahoo.com",
+    "website": "",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:the arrow shop club|131 n osage dewey oklahoma united states of america 74029"
+  },
+  {
     "name": "The Arrow Shop LLC - OK",
     "address": "131 N OSAGE, DEWEY, Oklahoma, 74029",
     "phone": "9183338025",
@@ -7388,6 +7378,16 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:the bow shop wv|151 turnpike drive clarksburg west virginia 26301"
+  },
+  {
+    "name": "The Catskill Outdoorsman",
+    "address": "4882 State Route 52, Jeffersonville, New York, 12748",
+    "phone": "+18454822041",
+    "email": "RYAN@CATSKILLOUTDOORSMAN.COM",
+    "website": "http://www.catskilloutdoorsman.com",
+    "programs": "indoor range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:the catskill outdoorsman|4882 state route 52 jeffersonville new york 12748"
   },
   {
     "name": "The City of Yuma",
