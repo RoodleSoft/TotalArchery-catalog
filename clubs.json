@@ -620,16 +620,6 @@
     "externalRef": "usarchery:baypoint preparatory academy ms|united states of america"
   },
   {
-    "name": "Bear Bowbenders Archery - SD",
-    "address": "47777 330TH St, ELK POINT, South Dakota, 57025",
-    "phone": "+17122810266",
-    "email": "sdbbac@gmail.com",
-    "website": "",
-    "programs": "outdoor field range, indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:bear bowbenders archery sd|47777 330th st elk point south dakota 57025"
-  },
-  {
     "name": "Bear Creek Archery",
     "address": "3432 33rd St, Baldwin, Iowa, 52207",
     "phone": "+15632121931",
@@ -885,7 +875,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "",
+    "programs": "outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:blackhawk archers of la crosse|n 5120 moos rd west salem wisconsin 54669"
   },
@@ -1205,7 +1195,7 @@
     "phone": "+15187032451",
     "email": "Tbird09@nycap.rr.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:bullseye jim s archery|517 columbia turnpike east greenbush new york 12061"
   },
@@ -4590,16 +4580,6 @@
     "externalRef": "nfaa:mid state archers|2615 airport road sutton west virginia 26601"
   },
   {
-    "name": "Middletown Jr. Olympians",
-    "address": "Middletown Archery, 127 Barren Rd, Media, Pennsylvania, United States of America, 19063",
-    "phone": "610-566-8092",
-    "email": "Middletown.Archery.Club@gmail.com",
-    "website": "http://Middletownarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:middletown jr olympians|middletown archery 127 barren rd media pennsylvania united states of america 19063"
-  },
-  {
     "name": "Midlands Archery Center",
     "address": "376 Ebenezer Rd., Leesville, South Carolina, United States of America, 29070",
     "phone": "+1 803-807-8740",
@@ -7628,16 +7608,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:ti yogi bowmen|57 mill road hyde park new york 12538"
-  },
-  {
-    "name": "Timber Mesa Archers",
-    "address": "Timber Mesa Outdoors, 952 E Baseline Rd, Mesa, Arizona, United States of America, 85204",
-    "phone": "480) 219-9766",
-    "email": "JOAD@teamtma.com",
-    "website": "http://www.teamtma.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:timber mesa archers|timber mesa outdoors 952 e baseline rd mesa arizona united states of america 85204"
   },
   {
     "name": "Timber Mesa Outdoors LLC",
