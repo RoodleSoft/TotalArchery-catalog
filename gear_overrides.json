@@ -10,6 +10,9 @@
       },
       "pse|mach30ds|2024||": {
         "url": "https://psearchery.com/products/mach-30-ds-carbon-fds"
+      },
+      "prime|inline5|2022||": {
+        "url": "https://www.g5prime.com/prime-inline-5-hunting-bow/"
       }
     },
     "components": {
@@ -87,6 +90,24 @@
       },
       "b3|indexreleaseknurl||release|": {
         "priceUsd": 7.99
+      },
+      "b3|indexreleasetriggers||release|": {
+        "priceUsd": 8.99
+      },
+      "b3|rival||release|": {
+        "priceUsd": 54.99
+      },
+      "b3|springindexreleasetrigger||release|": {
+        "priceUsd": 7.99
+      },
+      "b3|swivelstemattachments||release|": {
+        "priceUsd": 14.99
+      },
+      "carter|evolutionplus||release|": {
+        "priceUsd": 219.99
+      },
+      "carter|toosimple||release|": {
+        "priceUsd": 266.99
       }
     },
     "arrows": {
@@ -155,12 +176,52 @@
       },
       "cbe|trek|||": {
         "weightOz": 8.6
+      },
+      "cbe|trek2v|||": {
+        "weightOz": 8.224
+      },
+      "cbe|trekpro2v|||": {
+        "weightOz": 9.472
+      },
+      "cbe|trekpromicro3v|||": {
+        "weightOz": 9.856
+      },
+      "hha|nytrxprosidemount|||": {
+        "weightOz": 12
       }
     },
     "targets": {
       "deltamckenzie|standingbear|||": {
         "lengthIn": 26,
         "heightIn": 54
+      },
+      "deltamckenzie|brownbear|||": {
+        "lengthIn": 45,
+        "heightIn": 28
+      },
+      "deltamckenzie|bison|||": {
+        "lengthIn": 72,
+        "heightIn": 56
+      },
+      "deltamckenzie|blackbuck|||": {
+        "lengthIn": 38,
+        "heightIn": 30
+      },
+      "deltamckenzie|africanwarthog|||": {
+        "lengthIn": 44,
+        "heightIn": 25
+      },
+      "deltamckenzie|bobcatbackyard|||": {
+        "lengthIn": 19,
+        "heightIn": 19
+      },
+      "deltamckenzie|caribou|||": {
+        "lengthIn": 70,
+        "heightIn": 40
+      },
+      "deltamckenzie|chamois|||": {
+        "lengthIn": 36,
+        "heightIn": 32
       }
     }
   },
@@ -177,6 +238,9 @@
       },
       "pse|mach30ds|2024||": {
         "url": "https://psearchery.com/products/mach-30-ds-carbon-fds"
+      },
+      "prime|inline5|2022||": {
+        "url": "https://www.g5prime.com/prime-inline-5-hunting-bow/"
       }
     },
     "components": {
@@ -256,6 +320,24 @@
       },
       "b3|indexreleaseknurl||release|": {
         "priceUsd": "https://b3archery.com/product/index-release-knurl/"
+      },
+      "b3|indexreleasetriggers||release|": {
+        "priceUsd": "https://b3archery.com/product/index-release-triggers/"
+      },
+      "b3|rival||release|": {
+        "priceUsd": "https://b3archery.com/product/rival-swivel/"
+      },
+      "b3|springindexreleasetrigger||release|": {
+        "priceUsd": "https://b3archery.com/product/spring-index-release-trigger/"
+      },
+      "b3|swivelstemattachments||release|": {
+        "priceUsd": "https://b3archery.com/product/swivel-stem-attachments/"
+      },
+      "carter|evolutionplus||release|": {
+        "priceUsd": "https://shop.gohunt.com/products/carter-evolution-plus-3-finger-release"
+      },
+      "carter|toosimple||release|": {
+        "priceUsd": "https://sandsarchery.com/products/carter-too-simple-24"
       }
     },
     "arrows": {
@@ -326,12 +408,52 @@
       },
       "cbe|trek|||": {
         "weightOz": "https://custombowequipment.com/products/trek-sight"
+      },
+      "cbe|trek2v|||": {
+        "weightOz": "https://custombowequipment.com/products/trek-2v"
+      },
+      "cbe|trekpro2v|||": {
+        "weightOz": "https://custombowequipment.com/products/trek-pro-2v"
+      },
+      "cbe|trekpromicro3v|||": {
+        "weightOz": "https://custombowequipment.com/products/trek-pro-micro-3v"
+      },
+      "hha|nytrxprosidemount|||": {
+        "weightOz": "https://www.hhasports.com/products/nytrx-pro-side-mount/"
       }
     },
     "targets": {
       "deltamckenzie|standingbear|||": {
         "lengthIn": "https://www.3riversarchery.com/delta-mckenzie-standing-bear-target.html?srsltid=AY6E9617ij335pulhQUs94JKQNOHsZ2al_6TTx6UgdSXYotOXaNpfhF4",
         "heightIn": "https://www.3riversarchery.com/delta-mckenzie-standing-bear-target.html?srsltid=AY6E9617ij335pulhQUs94JKQNOHsZ2al_6TTx6UgdSXYotOXaNpfhF4"
+      },
+      "deltamckenzie|brownbear|||": {
+        "lengthIn": "https://www.3riversarchery.com/delta-mckenzie-brown-bear-target.html",
+        "heightIn": "https://www.3riversarchery.com/delta-mckenzie-brown-bear-target.html"
+      },
+      "deltamckenzie|bison|||": {
+        "lengthIn": "https://dmtargets.com/products/bison-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/bison-3d-archery-target"
+      },
+      "deltamckenzie|blackbuck|||": {
+        "lengthIn": "https://www.3riversarchery.com/delta-mckenzie-black-buck-target.html",
+        "heightIn": "https://dmtargets.com/products/black-buck-3d-archery-target"
+      },
+      "deltamckenzie|africanwarthog|||": {
+        "lengthIn": "https://dmtargets.com/products/african-warthog-archery-target",
+        "heightIn": "https://dmtargets.com/products/african-warthog-archery-target"
+      },
+      "deltamckenzie|bobcatbackyard|||": {
+        "lengthIn": "https://freedomarmory.com/delta-backyard-bobcat-target/",
+        "heightIn": "https://freedomarmory.com/delta-backyard-bobcat-target/"
+      },
+      "deltamckenzie|caribou|||": {
+        "lengthIn": "https://dmtargets.com/products/caribou-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/caribou-3d-archery-target"
+      },
+      "deltamckenzie|chamois|||": {
+        "lengthIn": "https://dmtargets.com/products/chamois-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/chamois-3d-archery-target"
       }
     }
   },
