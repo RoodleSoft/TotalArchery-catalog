@@ -1191,13 +1191,13 @@
   },
   {
     "name": "Bullseye Jim's Archery",
-    "address": "517 Columbia Turnpike, East Greenbush, New York, 12061",
+    "address": "517 Columbia Tpke, East Greenbush, New York, 12061-1601",
     "phone": "+15187032451",
     "email": "Tbird09@nycap.rr.com",
     "website": "",
     "programs": "",
     "reviewStatus": "approved",
-    "externalRef": "nfaa:bullseye jim s archery|517 columbia turnpike east greenbush new york 12061"
+    "externalRef": "nfaa:bullseye jim s archery|517 columbia tpke east greenbush new york 12061 1601"
   },
   {
     "name": "Bushwackers Archery Club",
@@ -3035,7 +3035,7 @@
     "phone": "3605800813",
     "email": "cjlutton@comcast.net",
     "website": "",
-    "programs": "3d range, indoor range, 3d range, outdoor field range",
+    "programs": "3d range, indoor range, outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:grays harbor bowman|902 st rt 105 aberdeen washington 98520"
   },
@@ -3185,7 +3185,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "3d range, indoor range, 3d range, outdoor field range",
+    "programs": "3d range, indoor range, outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:hell hole archers|po box 1034 big piney wyoming 83113"
   },
@@ -3435,7 +3435,7 @@
     "phone": "+19803544020",
     "email": "indiantrailbowclub@gmail.com",
     "website": "",
-    "programs": "3d range, indoor range, 3d range, outdoor field range",
+    "programs": "3d range, indoor range, outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:indian trail bow club nc|3906 richardson rd monroe north carolina 28112"
   },
@@ -3680,6 +3680,16 @@
     "externalRef": "nfaa:kbh archers inc|3680 ne old belfair hwy belfair washington 98528"
   },
   {
+    "name": "KSL Archery Academy",
+    "address": "6400 Woodley Ave, Van Nuys, California, United States of America, 91406",
+    "phone": "+17193516704",
+    "email": "coachksl@gmail.com",
+    "website": "https://www.kslarcheryacademy.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:ksl archery academy|6400 woodley ave van nuys california united states of america 91406"
+  },
+  {
     "name": "Kamiakin Roving Archers",
     "address": "PO BOX 9754, YAKIMA, Washington, 98909-0754",
     "phone": "",
@@ -3815,7 +3825,7 @@
     "phone": "+16102169153",
     "email": "tsn2504@msn.com",
     "website": "",
-    "programs": "3d range, indoor range, 3d range, outdoor field range",
+    "programs": "3d range, indoor range, outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:kings point archery club|625 masterpiece dr sun city center florida 33573"
   },
@@ -4025,7 +4035,7 @@
     "phone": "",
     "email": "LeeCountyArchers@outlook.com",
     "website": "",
-    "programs": "outdoor field range, indoor range, 3d range, outdoor range",
+    "programs": "indoor range, 3d range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:lee county archers|8350 nalle grade rd north fort myers florida 33917"
   },
@@ -4531,13 +4541,13 @@
   },
   {
     "name": "Mid GA Archery Club",
-    "address": "1802 Tucker Rd, Perry, Georgia, United States of America, 31069",
+    "address": "1802 Tucker Road, Perry, Georgia, 31069",
     "phone": "+14789559836",
     "email": "midgaarcheryclub@gmail.com",
-    "website": "http://www.midgaarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "website": "",
+    "programs": "",
     "reviewStatus": "approved",
-    "externalRef": "usarchery:mid ga archery club|1802 tucker rd perry georgia united states of america 31069"
+    "externalRef": "nfaa:mid ga archery club|1802 tucker road perry georgia 31069"
   },
   {
     "name": "Mid Nebraska Bowhunters",
@@ -4565,7 +4575,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, indoor range, 3d range, outdoor range",
+    "programs": "indoor range, 3d range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:mid michee bowmen inc|151 s 9 mile road midland michigan 48640"
   },
@@ -4900,6 +4910,16 @@
     "externalRef": "nfaa:new castle hundred archers|2272 sunset lake rd newark delaware 19702"
   },
   {
+    "name": "New England School of Archery (NESA LLC)",
+    "address": "P.O. Box 3513, Concord, New Hampshire, United States of America, 03301",
+    "phone": "603-674-2845",
+    "email": "nesainc@yahoo.com",
+    "website": "http://www.nearchery.com, www.theFlyingArcher.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:new england school of archery nesa llc|p o box 3513 concord new hampshire united states of america 03301"
+  },
+  {
     "name": "New Jersey School Of Archery Joad",
     "address": "9 Old Lane Extension, Towaco, New Jersey, United States of America, 07082",
     "phone": "917-757-9561",
@@ -4985,7 +5005,7 @@
     "phone": "+14026490294",
     "email": "kevinpolt@ptcnet.net",
     "website": "",
-    "programs": "3d range, indoor range, 3d range, outdoor field range",
+    "programs": "3d range, indoor range, outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:norfolk archery club|3rd and phillip norfolk nebraska 68702"
   },
@@ -7051,13 +7071,13 @@
   },
   {
     "name": "Strictly Archery",
-    "address": "401 Earl Rd, Shorewood, Illinois, 60404",
-    "phone": "8157410900",
-    "email": "info@strictlyarchery.com",
-    "website": "",
-    "programs": "",
+    "address": "401 Earl Rd, 401 Earl Rd, Joliet Park District, Shorewood, Illinois, United States of America, 60404",
+    "phone": "815-741-0900",
+    "email": "scottb@strictlyarchery.com",
+    "website": "http://www.strictlyarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
-    "externalRef": "nfaa:strictly archery|401 earl rd shorewood illinois 60404"
+    "externalRef": "usarchery:strictly archery|401 earl rd 401 earl rd joliet park district shorewood illinois united states of america 60404"
   },
   {
     "name": "Strong and Courageous Adventures",
