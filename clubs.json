@@ -1660,6 +1660,16 @@
     "externalRef": "nfaa:chinook archers|18821 ne fourth plain rd vancouver washington 98682"
   },
   {
+    "name": "Cincinnati Jr Olympians",
+    "address": "5327 Bethany Rd, Mason, Ohio, United States of America, 45040",
+    "phone": "513-383-8220",
+    "email": "info@cincyjrolympians.com",
+    "website": "http://www.cincyjrolympians.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:cincinnati jr olympians|5327 bethany rd mason ohio united states of america 45040"
+  },
+  {
     "name": "Cinnamon Creek Ranch",
     "address": "13794 Old Denton Rd, Roanoke, Texas, 76262",
     "phone": "+18174398998",
@@ -1778,6 +1788,16 @@
     "programs": "outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:cody archery club|po box 3095 cody wyoming 82414"
+  },
+  {
+    "name": "Coe College Archery",
+    "address": "1220 1st Ave NE, Cedar Rapids, Iowa, United States of America, 52402",
+    "phone": "2244758920",
+    "email": "rrickert@coe.edu",
+    "website": "https://kohawkathletics.com/sports/archery",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:coe college archery|1220 1st ave ne cedar rapids iowa united states of america 52402"
   },
   {
     "name": "Colorado Mesa University",
@@ -4310,16 +4330,6 @@
     "externalRef": "usarchery:lovettsville game protective association|p o box 101 lovettsville virginia united states of america 20180"
   },
   {
-    "name": "Lowcountry Archery",
-    "address": "8163 Greenridge Road, North Charleston, South Carolina, United States of America, 29406",
-    "phone": "2062953621",
-    "email": "nttsai@hotmail.com",
-    "website": "http://lowcountryadaptiveshooting.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:lowcountry archery|8163 greenridge road north charleston south carolina united states of america 29406"
-  },
-  {
     "name": "Lower Delaware Archers",
     "address": "24257 Springfield Rd., Georgetown, Delaware, United States of America, 19947",
     "phone": "3022490975",
@@ -4590,6 +4600,16 @@
     "externalRef": "nfaa:mid state archers|2615 airport road sutton west virginia 26601"
   },
   {
+    "name": "Middletown Jr. Olympians",
+    "address": "Middletown Archery, 127 Barren Rd, Media, Pennsylvania, United States of America, 19063",
+    "phone": "610-566-8092",
+    "email": "Middletown.Archery.Club@gmail.com",
+    "website": "http://Middletownarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:middletown jr olympians|middletown archery 127 barren rd media pennsylvania united states of america 19063"
+  },
+  {
     "name": "Midlands Archery Center",
     "address": "376 Ebenezer Rd., Leesville, South Carolina, United States of America, 29070",
     "phone": "+1 803-807-8740",
@@ -4808,6 +4828,16 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Olympic Archery in the Schools",
     "reviewStatus": "approved",
     "externalRef": "usarchery:naavak|990 detroit ave concord california united states of america 94518"
+  },
+  {
+    "name": "NCRR Carbon Quest Archery Club",
+    "address": "4321 S. Military Hwy, Chesapeake, Virginia, United States of America, 23321",
+    "phone": "(757) 630-1890",
+    "email": "esquared35@yahoo.com",
+    "website": "",
+    "programs": "Junior Olympic Archery Development (JOAD)",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:ncrr carbon quest archery club|4321 s military hwy chesapeake virginia united states of america 23321"
   },
   {
     "name": "NCW Gun Club-Archery Division",
@@ -5980,6 +6010,16 @@
     "externalRef": "nfaa:rsa rigney s school of archery|10041 palm rd glenarm illinois 62536"
   },
   {
+    "name": "Raleigh Revolution Archery",
+    "address": "6718 Old Wake Forest Rd, Raleigh, North Carolina, United States of America, 27616",
+    "phone": "+19196766799",
+    "email": "lesley@firstflightarchery.com",
+    "website": "http://firstflightarchery.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:raleigh revolution archery|6718 old wake forest rd raleigh north carolina united states of america 27616"
+  },
+  {
     "name": "Rancho Park Archers",
     "address": "2459 MotorAvenue, Los Angeles, California, United States of America, 90064",
     "phone": "+12136328086",
@@ -5998,6 +6038,16 @@
     "programs": "outdoor field range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:rapids archery club|1255 133rd ave nw andover minnesota 55304"
+  },
+  {
+    "name": "Recon Archers",
+    "address": "No Limits Archery, 3050 East 78th Avenue, Denver, Colorado, United States of America, 80229",
+    "phone": "+13033567575",
+    "email": "j.whitson@reconarchers.com",
+    "website": "http://reconarchers.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:recon archers|no limits archery 3050 east 78th avenue denver colorado united states of america 80229"
   },
   {
     "name": "Red Cedar Archery",
@@ -7010,6 +7060,16 @@
     "externalRef": "usarchery:st louis archery club|clayton ave st louis missouri united states of america 63110"
   },
   {
+    "name": "St. Louis Bowhunters Archery Club",
+    "address": "301 Tecumseh Street, ST CHARLES, Missouri, 63301",
+    "phone": "",
+    "email": "stlbowhunters@gmail.com",
+    "website": "",
+    "programs": "outdoor range, 3d range, 3d range",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:st louis bowhunters archery club|301 tecumseh street st charles missouri 63301"
+  },
+  {
     "name": "Stanford University- Archery Program",
     "address": "IM South Basin, El Camino Real, Palo Alto, California, United States of America, 94301",
     "phone": "(832) 349-1161",
@@ -7430,16 +7490,6 @@
     "externalRef": "usarchery:the geneva school hs|the geneva school 1775 seminola blvd casselberry florida united states of america 32707"
   },
   {
-    "name": "The George Washington University Archery Club",
-    "address": "2301 G St NW, Washington, District of Columbia, United States of America, 20052",
-    "phone": "+13137078868",
-    "email": "gwuarchery@gmail.com",
-    "website": "https://clubsports.gwu.edu/archery",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:the george washington university archery club|2301 g st nw washington district of columbia united states of america 20052"
-  },
-  {
     "name": "The Grauer School - MS",
     "address": "1500 S El Camino Real, Encinitas, California, United States of America, 92024-4908",
     "phone": "+1 7609446777",
@@ -7531,13 +7581,13 @@
   },
   {
     "name": "The Rocky Mountain Marksmen",
-    "address": "Rocky Mountian Specialty Gear, 4298 Kipling Street, Unit B, Wheat Ridge, Colorado, United States of America, 80023",
-    "phone": "+17146157576",
-    "email": "allisonrene05@gmail.com",
-    "website": "http://www.rmsgear.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
+    "address": "4298 Kipling St B, Wheat Ridge, Colorado, 80033",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "programs": "indoor range",
     "reviewStatus": "approved",
-    "externalRef": "usarchery:the rocky mountain marksmen|rocky mountian specialty gear 4298 kipling street unit b wheat ridge colorado united states of america 80023"
+    "externalRef": "nfaa:the rocky mountain marksmen|4298 kipling st b wheat ridge colorado 80033"
   },
   {
     "name": "The Southern Sportsman Outlet",
@@ -8008,16 +8058,6 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "usarchery:university of the cumberlands|6047 college station drive williamsburg kentucky united states of america 40769"
-  },
-  {
-    "name": "Untamed Archery",
-    "address": "109 E Main St, Marion, Michigan, 49665",
-    "phone": "",
-    "email": "Untamedarcheryllc@gmail.com",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:untamed archery|109 e main st marion michigan 49665"
   },
   {
     "name": "Untouchables Joad Club",
