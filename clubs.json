@@ -1105,7 +1105,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:briones archers|1294 bear creek road briones california 94553"
   },
@@ -1575,7 +1575,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:chequamegon archery club|3501 mcdonald rd ashland wisconsin 54806"
   },
@@ -3661,13 +3661,13 @@
   },
   {
     "name": "Joliet Archery Club",
-    "address": "3700 W Francis Rd, New Lenox, Illinois, 60451",
-    "phone": "",
-    "email": "",
+    "address": ", Illinois, United States of America",
+    "phone": "+18155031549",
+    "email": "bobbie.kristofer@gmail.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Field Archery",
     "reviewStatus": "approved",
-    "externalRef": "nfaa:joliet archery club|3700 w francis rd new lenox illinois 60451"
+    "externalRef": "usarchery:joliet archery club|illinois united states of america"
   },
   {
     "name": "Juneau Archery Club",
@@ -4315,7 +4315,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range",
+    "programs": "outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:lost arrow archers|po box 696 evansville wyoming 82636 0696"
   },
@@ -8060,6 +8060,16 @@
     "externalRef": "usarchery:university of the cumberlands|6047 college station drive williamsburg kentucky united states of america 40769"
   },
   {
+    "name": "Untamed Archery",
+    "address": "109 E Main St, Marion, Michigan, 49665",
+    "phone": "",
+    "email": "Untamedarcheryllc@gmail.com",
+    "website": "",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "nfaa:untamed archery|109 e main st marion michigan 49665"
+  },
+  {
     "name": "Untouchables Joad Club",
     "address": "4298 Kipling St B, Wheatrige, Colorado, United States of America, 8011080033",
     "phone": "7202172223",
@@ -8270,16 +8280,6 @@
     "externalRef": "nfaa:wakuwa archery club selah|411 e pomona rd yakima washington 98901"
   },
   {
-    "name": "Wabash Valley College",
-    "address": "203 E Mulberry St, Allendale, Illinois, United States of America, 62410",
-    "phone": "+1 618-262-1603",
-    "email": "lawrencee@iecc.edu",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:wabash valley college|203 e mulberry st allendale illinois united states of america 62410"
-  },
-  {
     "name": "Wagoner Traditional Archers",
     "address": "3094 East 730 Road, WAGONER, Oklahoma, 74467",
     "phone": "+19184855728",
@@ -8425,7 +8425,7 @@
     "phone": "",
     "email": "wabarchers@gmail.com",
     "website": "https://WestAllisBowmen.com",
-    "programs": "outdoor field range",
+    "programs": "outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:west allis bowmen inc|11601 cty hwy g franksville wisconsin 53216"
   },
