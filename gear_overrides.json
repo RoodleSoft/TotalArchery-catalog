@@ -13,6 +13,14 @@
       },
       "prime|inline5|2022||": {
         "url": "https://www.g5prime.com/prime-inline-5-hunting-bow/"
+      },
+      "bear|cruzerg4|2021||": {
+        "msrpUsd": 479.99,
+        "url": "https://www.beararchery.com/products/bear-archery-cruzer-g4-rth-compound-bow"
+      },
+      "bear|legit|2021||": {
+        "msrpUsd": 619.99,
+        "url": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow"
       }
     },
     "components": {
@@ -52,6 +60,15 @@
       },
       "wasp|havalonhv||broadhead|100.0": {
         "url": "https://www.wasparchery.com/product/havalon-hv/"
+      },
+      "easton|4mmtitaniumhalfout||insert|60.0": {
+        "url": "https://eastonarchery.com/shop/components/inserts/4mm-half-out-titanium-insert/"
+      },
+      "easton|6mmstrps832insert||insert|18.0": {
+        "url": "https://eastonarchery.com/shop/components/inserts/st-inserts-dozen-bag/"
+      },
+      "goldtip|204stainlesshalfout||insert|50.0": {
+        "url": "https://stickbowsupplies.com/products/gold-tip-204-stainless-steel-half-out-inserts"
       }
     },
     "gear": {
@@ -108,6 +125,21 @@
       },
       "carter|toosimple||release|": {
         "priceUsd": 266.99
+      },
+      "nockon|nock2it||release|": {
+        "priceUsd": 275.0
+      },
+      "spothogg|saturdaynightspecial||release|": {
+        "priceUsd": 134.99
+      },
+      "spothogg|wiseguy||release|": {
+        "priceUsd": 144.99
+      },
+      "stan|onnex||release|": {
+        "priceUsd": 309.99
+      },
+      "stan|shootoff||release|": {
+        "priceUsd": 239.95
       }
     },
     "arrows": {
@@ -188,6 +220,9 @@
       },
       "hha|nytrxprosidemount|||": {
         "weightOz": 12
+      },
+      "hha|optimizercadet|||": {
+        "weightOz": 5
       }
     },
     "targets": {
@@ -222,6 +257,33 @@
       "deltamckenzie|chamois|||": {
         "lengthIn": 36,
         "heightIn": 32
+      },
+      "deltamckenzie|largealertdeer|||": {
+        "heightIn": 36
+      },
+      "deltamckenzie|bloodlinebuckbackyard|||": {
+        "lengthIn": 43,
+        "heightIn": 40
+      },
+      "deltamckenzie|bloodlinebuckxlbackyard|||": {
+        "lengthIn": 37,
+        "heightIn": 45
+      },
+      "deltamckenzie|elkaienabled|||": {
+        "lengthIn": 79,
+        "heightIn": 50
+      },
+      "deltamckenzie|alligator|||": {
+        "lengthIn": 108,
+        "heightIn": 10
+      },
+      "deltamckenzie|javelinabackyard|||": {
+        "lengthIn": 35,
+        "heightIn": 22
+      },
+      "deltamckenzie|africanlion|||": {
+        "lengthIn": 64,
+        "heightIn": 36
       }
     }
   },
@@ -241,6 +303,14 @@
       },
       "prime|inline5|2022||": {
         "url": "https://www.g5prime.com/prime-inline-5-hunting-bow/"
+      },
+      "bear|cruzerg4|2021||": {
+        "msrpUsd": "https://www.beararchery.com/products/bear-archery-cruzer-g4-rth-compound-bow",
+        "url": "https://www.beararchery.com/products/bear-archery-cruzer-g4-rth-compound-bow"
+      },
+      "bear|legit|2021||": {
+        "msrpUsd": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow",
+        "url": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow"
       }
     },
     "components": {
@@ -282,6 +352,15 @@
       },
       "wasp|havalonhv||broadhead|100.0": {
         "url": "https://www.wasparchery.com/product/havalon-hv/"
+      },
+      "easton|4mmtitaniumhalfout||insert|60.0": {
+        "url": "https://eastonarchery.com/shop/components/inserts/4mm-half-out-titanium-insert/"
+      },
+      "easton|6mmstrps832insert||insert|18.0": {
+        "url": "https://eastonarchery.com/shop/components/inserts/st-inserts-dozen-bag/"
+      },
+      "goldtip|204stainlesshalfout||insert|50.0": {
+        "url": "https://stickbowsupplies.com/products/gold-tip-204-stainless-steel-half-out-inserts"
       }
     },
     "gear": {
@@ -338,6 +417,21 @@
       },
       "carter|toosimple||release|": {
         "priceUsd": "https://sandsarchery.com/products/carter-too-simple-24"
+      },
+      "nockon|nock2it||release|": {
+        "priceUsd": "https://www.montanaknifecompany.com/products/nock-2-it-x-mkc-release"
+      },
+      "spothogg|saturdaynightspecial||release|": {
+        "priceUsd": "https://lancasterarchery.com/products/spot-hogg-saturday-night-special-release"
+      },
+      "spothogg|wiseguy||release|": {
+        "priceUsd": "https://spot-hogg.com/wiseguy/"
+      },
+      "stan|onnex||release|": {
+        "priceUsd": "https://lancasterarchery.com/products/stan-onnex-handheld-thumb-release"
+      },
+      "stan|shootoff||release|": {
+        "priceUsd": "https://shop.gohunt.com/products/stanislawski-shootoff-release"
       }
     },
     "arrows": {
@@ -420,6 +514,9 @@
       },
       "hha|nytrxprosidemount|||": {
         "weightOz": "https://www.hhasports.com/products/nytrx-pro-side-mount/"
+      },
+      "hha|optimizercadet|||": {
+        "weightOz": "https://pointblankarchery.com/products/hha-optimizer-cadet-sight-1-pin-019-rh/"
       }
     },
     "targets": {
@@ -454,6 +551,33 @@
       "deltamckenzie|chamois|||": {
         "lengthIn": "https://dmtargets.com/products/chamois-3d-archery-target",
         "heightIn": "https://dmtargets.com/products/chamois-3d-archery-target"
+      },
+      "deltamckenzie|largealertdeer|||": {
+        "heightIn": "https://dmtargets.com/products/large-alert-deer-3d-archery-target"
+      },
+      "deltamckenzie|bloodlinebuckbackyard|||": {
+        "lengthIn": "https://dmtargets.com/products/bloodline-buck-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/bloodline-buck-3d-archery-target"
+      },
+      "deltamckenzie|bloodlinebuckxlbackyard|||": {
+        "lengthIn": "https://dmtargets.com/products/bloodline-buck-xl-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/bloodline-buck-xl-3d-archery-target"
+      },
+      "deltamckenzie|elkaienabled|||": {
+        "lengthIn": "https://dmtargets.com/products/elk-ai-enabled-archery-target",
+        "heightIn": "https://dmtargets.com/products/elk-ai-enabled-archery-target"
+      },
+      "deltamckenzie|alligator|||": {
+        "lengthIn": "https://dmtargets.com/products/alligator-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/alligator-3d-archery-target"
+      },
+      "deltamckenzie|javelinabackyard|||": {
+        "lengthIn": "https://www.centralcoastarchery.com/products/javelina-3d-archery-target-pro-series",
+        "heightIn": "https://www.centralcoastarchery.com/products/javelina-3d-archery-target-pro-series"
+      },
+      "deltamckenzie|africanlion|||": {
+        "lengthIn": "https://dmtargets.com/products/african-lion-3d-archery-target",
+        "heightIn": "https://dmtargets.com/products/african-lion-3d-archery-target"
       }
     }
   },
