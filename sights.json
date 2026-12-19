@@ -776,7 +776,7 @@
     "pins": 1,
     "pinSizes": ".029",
     "dovetail": false,
-    "weightOz": null,
+    "weightOz": 5,
     "axisAdjust": false,
     "url": "https://www.hhasports.com/products/categories/sights/",
     "verified": true,
