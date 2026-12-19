@@ -420,16 +420,6 @@
     "externalRef": "nfaa:at home on the range archery|350 winding way drive east victoria texas 77905"
   },
   {
-    "name": "Athena Archery and Adaptive Sports",
-    "address": "150 Fritz Mar Lane, Athens, Georgia, United States of America, 30607",
-    "phone": "+1 8282304040",
-    "email": "erevbking@gmail.com",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:athena archery and adaptive sports|150 fritz mar lane athens georgia united states of america 30607"
-  },
-  {
     "name": "Atlanta Archery Club",
     "address": "4805 Tilly Mill Rd, Dunwoody, Georgia, United States of America, 30360",
     "phone": "+14044564214",
@@ -968,16 +958,6 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "usarchery:blue mountain college|1170 co rd 180 blue springs mississippi united states of america 38828"
-  },
-  {
-    "name": "Boneyard JOAD",
-    "address": "184 Old Covered Bridge Road, Madison, North Carolina, United States of America, 27025",
-    "phone": "+443363063512",
-    "email": "guyhutcherson@yahoo.com",
-    "website": "",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:boneyard joad|184 old covered bridge road madison north carolina united states of america 27025"
   },
   {
     "name": "Border Brigade Archery",
@@ -1600,6 +1580,16 @@
     "externalRef": "usarchery:cherry valley joad club|38061 kehl canyon road cherry valley california united states of america 92223"
   },
   {
+    "name": "Chesterfield fish and game club",
+    "address": "359 Green Street, Keeseville, New York, United States of America, 12944",
+    "phone": "+1 518 390 3262",
+    "email": "jeffgavaletz@hotmail.com",
+    "website": "http://www.chesterfieldrange.com",
+    "programs": "Junior Olympic Archery Development (JOAD)",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:chesterfield fish and game club|359 green street keeseville new york united states of america 12944"
+  },
+  {
     "name": "Chia Archery",
     "address": "25762 Cloverfield Court, Castro Valley, California, United States of America, 94552",
     "phone": "+1 510-789-3017",
@@ -1918,16 +1908,6 @@
     "programs": "outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:cougar mountain archers inc|indiana ranch rd challenge california 95925"
-  },
-  {
-    "name": "Cowtown Bowmen Archery Club",
-    "address": "3712 WEDGEWAY DR, FORT WORTH, Texas, 76133-2008",
-    "phone": "",
-    "email": "",
-    "website": "",
-    "programs": "indoor range, outdoor field range, 3d range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:cowtown bowmen archery club|3712 wedgeway dr fort worth texas 76133 2008"
   },
   {
     "name": "Coyote Creek Archery",
@@ -2978,6 +2958,16 @@
     "programs": "outdoor field range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:granby bow gun club inc|19 oakridge circle ware massachusetts 01082"
+  },
+  {
+    "name": "Grand Canyon University Archery",
+    "address": ", United States of America",
+    "phone": "+1 6026397900",
+    "email": "clubsports@gcu.edu",
+    "website": "http://gcuclubsports.com",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:grand canyon university archery|united states of america"
   },
   {
     "name": "Grand County Archers Association",
@@ -5168,16 +5158,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:nova archery club|3505 carlin springs rd falls church virginia united states of america 22041"
-  },
-  {
-    "name": "OASIS Archery",
-    "address": "2294 Baldwin Lane, Stockton, California, United States of America, 95215",
-    "phone": "+1 2093514660",
-    "email": "ccvaainfo@gmail.com",
-    "website": "http://oasisarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:oasis archery|2294 baldwin lane stockton california united states of america 95215"
   },
   {
     "name": "OC Archers",
