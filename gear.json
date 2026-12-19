@@ -1306,7 +1306,7 @@
     "brand": "Nock On",
     "model": "Nock 2 It",
     "url": "https://nockon.com",
-    "priceUsd": null,
+    "priceUsd": 275.0,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1326,7 +1326,7 @@
     "brand": "Spot Hogg",
     "model": "Saturday Night Special",
     "url": "https://www.spot-hogg.com",
-    "priceUsd": null,
+    "priceUsd": 134.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1346,7 +1346,7 @@
     "brand": "Spot Hogg",
     "model": "Wiseguy",
     "url": "https://www.spot-hogg.com",
-    "priceUsd": null,
+    "priceUsd": 144.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1366,7 +1366,7 @@
     "brand": "Stan",
     "model": "Onnex",
     "url": "https://www.stanarchery.com",
-    "priceUsd": null,
+    "priceUsd": 309.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1386,7 +1386,7 @@
     "brand": "Stan",
     "model": "Shootoff",
     "url": "https://www.stanarchery.com",
-    "priceUsd": null,
+    "priceUsd": 239.95,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
