@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T04:45:18Z",
+ "updatedAt": "2026-12-20T04:43:01Z",
  "note": "Suggestions from retailer feeds: unconfirmed. The admin assistant checks each on its source page before applying.",
  "suggestions": {
   "bows:Hoyt|Carbon RX-10 Ultra": {
@@ -162,14 +162,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Specialty Ultra Lite 45 Degree Peep Housing (Black)"
   },
-  "gear:TightSpot|5-Arrow": {
-   "fields": {
-    "priceUsd": 169.95
-   },
-   "source": "https://lancasterarchery.com/products/tightspot-5-arrow-lite-quiver",
-   "retailer": "lancasterarchery.com",
-   "title": "Black Gold TightSpot 5-Arrow Quiver"
-  },
   "gear:TightSpot|7-Arrow": {
    "fields": {
     "priceUsd": 179.95
@@ -177,22 +169,6 @@
    "source": "https://lancasterarchery.com/products/2018-tightspot-7-arrow-quiver",
    "retailer": "lancasterarchery.com",
    "title": "Black Gold TightSpot 7-Arrow Quiver"
-  },
-  "gear:TightSpot|Rise": {
-   "fields": {
-    "priceUsd": 179.95
-   },
-   "source": "https://lancasterarchery.com/products/tightspot-rise-lite-quiver",
-   "retailer": "lancasterarchery.com",
-   "title": "Black Gold TightSpot Rise Lite Quiver"
-  },
-  "gear:B3|Hawk": {
-   "fields": {
-    "priceUsd": 109.99
-   },
-   "source": "https://lancasterarchery.com/products/b3-hawk-release-open-hook",
-   "retailer": "lancasterarchery.com",
-   "title": "B3 Hawk Release (Open Hook)"
   },
   "gear:Carter|Just B-Cuz": {
    "fields": {
@@ -202,14 +178,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Carter Just B-Cuz Release"
   },
-  "gear:Carter|Too Simple": {
-   "fields": {
-    "priceUsd": 266.99
-   },
-   "source": "https://lancasterarchery.com/products/carter-too-simple-24-thumb-release",
-   "retailer": "lancasterarchery.com",
-   "title": "Carter Too Simple 24 Thumb Release"
-  },
   "gear:Carter|Wise Choice": {
    "fields": {
     "priceUsd": 254.99
@@ -218,14 +186,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Carter Wise Choice Release (4 Finger)"
   },
-  "gear:Spot Hogg|Saturday Night Special": {
-   "fields": {
-    "priceUsd": 134.99
-   },
-   "source": "https://lancasterarchery.com/products/spot-hogg-saturday-night-special-release",
-   "retailer": "lancasterarchery.com",
-   "title": "Spot Hogg Saturday Night Special Release"
-  },
   "gear:Spot Hogg|Whipper Snapper": {
    "fields": {
     "priceUsd": 124.99
@@ -233,22 +193,6 @@
    "source": "https://lancasterarchery.com/products/spot-hogg-whipper-snapper-4-finger-release",
    "retailer": "lancasterarchery.com",
    "title": "Spot Hogg Whipper Snapper 4 Finger Release"
-  },
-  "gear:Spot Hogg|Wiseguy": {
-   "fields": {
-    "priceUsd": 50.0
-   },
-   "source": "https://archerycountry.com/products/spot-hogg-wiseguy-grippy",
-   "retailer": "archerycountry.com",
-   "title": "Spot Hogg Wiseguy GRIPPY"
-  },
-  "gear:Stan|Onnex": {
-   "fields": {
-    "priceUsd": 309.99
-   },
-   "source": "https://lancasterarchery.com/products/stan-onnex-handheld-resistance-release",
-   "retailer": "lancasterarchery.com",
-   "title": "Stan OnneX Resistance Release"
   },
   "gear:Tru-Fire|Edge": {
    "fields": {
@@ -281,22 +225,6 @@
    "source": "https://lancasterarchery.com/products/aae-driven-pro-drop-away-rest",
    "retailer": "lancasterarchery.com",
    "title": "AAE Driven Pro Drop Away Rest"
-  },
-  "gear:Bear|Traditional Hair Rest": {
-   "fields": {
-    "priceUsd": 9.99
-   },
-   "source": "https://archerycountry.com/products/bear-traditional-hair-rest",
-   "retailer": "archerycountry.com",
-   "title": "Bear Traditional Hair Rest"
-  },
-  "gear:Bear|Weather Rest": {
-   "fields": {
-    "priceUsd": 4.99
-   },
-   "source": "https://archerycountry.com/products/bear-weather-rest",
-   "retailer": "archerycountry.com",
-   "title": "Bear Weather Rest"
   },
   "gear:Hamskea|Epsilon": {
    "fields": {
@@ -378,14 +306,6 @@
    "retailer": "archerycountry.com",
    "title": "Burris Oracle X Rangefinding Crossbow Scope"
   },
-  "gear:CBE|Rheostat Light": {
-   "fields": {
-    "priceUsd": 24.99
-   },
-   "source": "https://lancasterarchery.com/products/cbe-flare-rheostat-sight-light-1",
-   "retailer": "lancasterarchery.com",
-   "title": "CBE Flare Rheostat Sight Light"
-  },
   "gear:Garmin|Xero A1i Pro": {
    "fields": {
     "priceUsd": 1099.99
@@ -426,21 +346,13 @@
    "retailer": "lancasterarchery.com",
    "title": "HHA Tetra Tournament Dovetail Short Bar (Mathews)"
   },
-  "gear:October Mountain|2 Hole Rest": {
+  "gear:October Mountain Products|2 Hole Rest": {
    "fields": {
     "priceUsd": 2.99
    },
    "source": "https://lancasterarchery.com/products/omp-2-hole-stick-on-arrow-rest",
    "retailer": "lancasterarchery.com",
    "title": "OMP 2 Hole Stick on Arrow Rest"
-  },
-  "gear:Option Archery|Allen Wrench Set": {
-   "fields": {
-    "priceUsd": 11.99
-   },
-   "source": "https://lancasterarchery.com/products/lancaster-archery-allen-wrench-set",
-   "retailer": "lancasterarchery.com",
-   "title": "Lancaster Archery Allen Wrench Set"
   },
   "gear:Spot Hogg|Boonie": {
    "fields": {
@@ -482,6 +394,14 @@
    "retailer": "lancasterarchery.com",
    "title": "Trophy Ridge FIX 5-Pin Picatinny Sight"
   },
+  "gear:Trophy Ridge|Hotwire": {
+   "fields": {
+    "priceUsd": 159.99
+   },
+   "source": "https://lancasterarchery.com/products/trophy-ridge-hotwire-sight",
+   "retailer": "lancasterarchery.com",
+   "title": "Trophy Ridge Hotwire Sight"
+  },
   "gear:Trophy Ridge|React Pro": {
    "fields": {
     "priceUsd": 299.99
@@ -498,22 +418,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Trophy Ridge Digital React Trio Pro Sight (3 Pin)"
   },
-  "gear:Trophy Ridge|Tru-Peep": {
-   "fields": {
-    "priceUsd": 5.99
-   },
-   "source": "https://lancasterarchery.com/products/jim-fletcher-tru-peep",
-   "retailer": "lancasterarchery.com",
-   "title": "Trophy Ridge Tru-Peep"
-  },
-  "gear:UltraView|Slider 2 Viz Ring": {
-   "fields": {
-    "priceUsd": 19.99
-   },
-   "source": "https://lancasterarchery.com/products/ultraview-uv-slider-2-0-no-light-viz-ring",
-   "retailer": "lancasterarchery.com",
-   "title": "ULTRAVIEW UV Slider 2 No Light Viz Ring"
-  },
   "gear:Bee Stinger|MicroHex": {
    "fields": {
     "priceUsd": 12.99
@@ -524,11 +428,11 @@
   },
   "gear:Bee Stinger|Premier Plus": {
    "fields": {
-    "priceUsd": 284.99
+    "priceUsd": 119.99
    },
-   "source": "https://lancasterarchery.com/products/bee-stinger-premier-plus-stabilizer-w-countervail-36",
+   "source": "https://lancasterarchery.com/products/bee-stinger-premier-plus-stabilizer",
    "retailer": "lancasterarchery.com",
-   "title": "Bee Stinger Premier Plus Stabilizer w/ Countervail (36\")"
+   "title": "Bee Stinger Premier Plus Stabilizer"
   },
   "gear:Bee Stinger|Sport Hunter Xtreme": {
    "fields": {
@@ -537,6 +441,14 @@
    "source": "https://lancasterarchery.com/products/bee-stinger-sport-hunter-xtreme-10-stabilizer-camo",
    "retailer": "lancasterarchery.com",
    "title": "Bee Stinger Sport Hunter Xtreme 10\" Stabilizer (Camo)"
+  },
+  "gear:Mathews|Bridge-Lock Stabilizer": {
+   "fields": {
+    "priceUsd": 249.99
+   },
+   "source": "https://archerycountry.com/products/mathews-bridge-lock-stabilizer",
+   "retailer": "archerycountry.com",
+   "title": "Mathews Bridge Lock Stabilizer"
   },
   "gear:60X Custom Strings|Custom string & cable set": {
    "fields": {
@@ -561,6 +473,126 @@
    "source": "https://lancasterarchery.com/products/gas-high-octane-blackout-complete-string-and-cable-set",
    "retailer": "lancasterarchery.com",
    "title": "GAS High Octane Blackout Complete String and Cable Set"
+  },
+  "gear:October Mountain Products|B-50 Recurve String": {
+   "fields": {
+    "priceUsd": 12.99
+   },
+   "source": "https://lancasterarchery.com/products/b-50-dacron-recurve-bowstring-amo-bow-string-strd-lgth-14-black-50",
+   "retailer": "lancasterarchery.com",
+   "title": "B-55 Dacron Recurve BowString AMO Bow String Strd/Lgth-14-Blk-50"
+  },
+  "gear:TightSpot|5-Arrow": {
+   "fields": {
+    "priceUsd": 169.95
+   },
+   "source": "https://lancasterarchery.com/products/tightspot-5-arrow-lite-quiver",
+   "retailer": "lancasterarchery.com",
+   "title": "Black Gold TightSpot 5-Arrow Quiver"
+  },
+  "gear:TightSpot|Rise": {
+   "fields": {
+    "priceUsd": 179.95
+   },
+   "source": "https://lancasterarchery.com/products/tightspot-rise-lite-quiver",
+   "retailer": "lancasterarchery.com",
+   "title": "Black Gold TightSpot Rise Lite Quiver"
+  },
+  "gear:B3|Hawk": {
+   "fields": {
+    "priceUsd": 109.99
+   },
+   "source": "https://lancasterarchery.com/products/b3-hawk-release-open-hook",
+   "retailer": "lancasterarchery.com",
+   "title": "B3 Hawk Release (Open Hook)"
+  },
+  "gear:Carter|Too Simple": {
+   "fields": {
+    "priceUsd": 266.99
+   },
+   "source": "https://lancasterarchery.com/products/carter-too-simple-24-thumb-release",
+   "retailer": "lancasterarchery.com",
+   "title": "Carter Too Simple 24 Thumb Release"
+  },
+  "gear:Spot Hogg|Saturday Night Special": {
+   "fields": {
+    "priceUsd": 134.99
+   },
+   "source": "https://lancasterarchery.com/products/spot-hogg-saturday-night-special-release",
+   "retailer": "lancasterarchery.com",
+   "title": "Spot Hogg Saturday Night Special Release"
+  },
+  "gear:Spot Hogg|Wiseguy": {
+   "fields": {
+    "priceUsd": 50.0
+   },
+   "source": "https://archerycountry.com/products/spot-hogg-wiseguy-grippy",
+   "retailer": "archerycountry.com",
+   "title": "Spot Hogg Wiseguy GRIPPY"
+  },
+  "gear:Stan|Onnex": {
+   "fields": {
+    "priceUsd": 309.99
+   },
+   "source": "https://lancasterarchery.com/products/stan-onnex-handheld-resistance-release",
+   "retailer": "lancasterarchery.com",
+   "title": "Stan OnneX Resistance Release"
+  },
+  "gear:Bear|Traditional Hair Rest": {
+   "fields": {
+    "priceUsd": 9.99
+   },
+   "source": "https://archerycountry.com/products/bear-traditional-hair-rest",
+   "retailer": "archerycountry.com",
+   "title": "Bear Traditional Hair Rest"
+  },
+  "gear:Bear|Weather Rest": {
+   "fields": {
+    "priceUsd": 4.99
+   },
+   "source": "https://archerycountry.com/products/bear-weather-rest",
+   "retailer": "archerycountry.com",
+   "title": "Bear Weather Rest"
+  },
+  "gear:CBE|Rheostat Light": {
+   "fields": {
+    "priceUsd": 24.99
+   },
+   "source": "https://lancasterarchery.com/products/cbe-flare-rheostat-sight-light-1",
+   "retailer": "lancasterarchery.com",
+   "title": "CBE Flare Rheostat Sight Light"
+  },
+  "gear:October Mountain|2 Hole Rest": {
+   "fields": {
+    "priceUsd": 2.99
+   },
+   "source": "https://lancasterarchery.com/products/omp-2-hole-stick-on-arrow-rest",
+   "retailer": "lancasterarchery.com",
+   "title": "OMP 2 Hole Stick on Arrow Rest"
+  },
+  "gear:Option Archery|Allen Wrench Set": {
+   "fields": {
+    "priceUsd": 11.99
+   },
+   "source": "https://lancasterarchery.com/products/lancaster-archery-allen-wrench-set",
+   "retailer": "lancasterarchery.com",
+   "title": "Lancaster Archery Allen Wrench Set"
+  },
+  "gear:Trophy Ridge|Tru-Peep": {
+   "fields": {
+    "priceUsd": 5.99
+   },
+   "source": "https://lancasterarchery.com/products/jim-fletcher-tru-peep",
+   "retailer": "lancasterarchery.com",
+   "title": "Trophy Ridge Tru-Peep"
+  },
+  "gear:UltraView|Slider 2 Viz Ring": {
+   "fields": {
+    "priceUsd": 19.99
+   },
+   "source": "https://lancasterarchery.com/products/ultraview-uv-slider-2-0-no-light-viz-ring",
+   "retailer": "lancasterarchery.com",
+   "title": "ULTRAVIEW UV Slider 2 No Light Viz Ring"
   },
   "gear:October Mountain|B-50 Recurve String": {
    "fields": {
@@ -593,38 +625,6 @@
    "source": "https://lancasterarchery.com/products/kwikee-kwiver-one-piece-quiver",
    "retailer": "lancasterarchery.com",
    "title": "Kwikee Kwiver One-Piece Quiver"
-  },
-  "gear:October Mountain Products|2 Hole Rest": {
-   "fields": {
-    "priceUsd": 2.99
-   },
-   "source": "https://lancasterarchery.com/products/omp-2-hole-stick-on-arrow-rest",
-   "retailer": "lancasterarchery.com",
-   "title": "OMP 2 Hole Stick on Arrow Rest"
-  },
-  "gear:Trophy Ridge|Hotwire": {
-   "fields": {
-    "priceUsd": 159.99
-   },
-   "source": "https://lancasterarchery.com/products/trophy-ridge-hotwire-sight",
-   "retailer": "lancasterarchery.com",
-   "title": "Trophy Ridge Hotwire Sight"
-  },
-  "gear:Mathews|Bridge-Lock Stabilizer": {
-   "fields": {
-    "priceUsd": 249.99
-   },
-   "source": "https://archerycountry.com/products/mathews-bridge-lock-stabilizer",
-   "retailer": "archerycountry.com",
-   "title": "Mathews Bridge Lock Stabilizer"
-  },
-  "gear:October Mountain Products|B-50 Recurve String": {
-   "fields": {
-    "priceUsd": 12.99
-   },
-   "source": "https://lancasterarchery.com/products/b-50-dacron-recurve-bowstring-amo-bow-string-strd-lgth-14-black-50",
-   "retailer": "lancasterarchery.com",
-   "title": "B-55 Dacron Recurve BowString AMO Bow String Strd/Lgth-14-Blk-50"
   },
   "gear:Trophy Taker|Spring Steel Pro": {
    "fields": {
