@@ -1406,7 +1406,7 @@
     "brand": "Tru-Fire",
     "model": "Edge",
     "url": "https://www.trufire.com",
-    "priceUsd": null,
+    "priceUsd": 94.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1416,7 +1416,7 @@
     "brand": "Tru-Fire",
     "model": "Sear",
     "url": "https://www.trufire.com",
-    "priceUsd": null,
+    "priceUsd": 179.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1446,7 +1446,7 @@
     "brand": "AAE",
     "model": "Pro Drop",
     "url": "https://www.arizonaarchery.com",
-    "priceUsd": null,
+    "priceUsd": 199.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1467,7 +1467,7 @@
     "brand": "Hamskea",
     "model": "Epsilon",
     "url": "https://hamskea.com",
-    "priceUsd": null,
+    "priceUsd": 119.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1477,7 +1477,7 @@
     "brand": "Hamskea",
     "model": "Hybrid Hunter Pro",
     "url": "https://hamskea.com",
-    "priceUsd": null,
+    "priceUsd": 129.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1497,7 +1497,7 @@
     "brand": "Hamskea",
     "model": "Trinity Hunter Pro",
     "url": "https://hamskea.com",
-    "priceUsd": null,
+    "priceUsd": 169.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1507,7 +1507,7 @@
     "brand": "Hamskea",
     "model": "Trinity Target Pro",
     "url": "https://hamskea.com",
-    "priceUsd": null,
+    "priceUsd": 179.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
