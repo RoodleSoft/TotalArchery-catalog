@@ -21,6 +21,9 @@
       "bear|legit|2021||": {
         "msrpUsd": 619.99,
         "url": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow"
+      },
+      "diamond|edgext|2024||": {
+        "msrpUsd": 449.0
       }
     },
     "components": {
@@ -140,6 +143,27 @@
       },
       "stan|shootoff||release|": {
         "priceUsd": 239.95
+      },
+      "trufire|edge||release|": {
+        "priceUsd": 94.99
+      },
+      "trufire|sear||release|": {
+        "priceUsd": 179.99
+      },
+      "aae|prodrop||rest|": {
+        "priceUsd": 199.99
+      },
+      "hamskea|epsilon||rest|": {
+        "priceUsd": 119.99
+      },
+      "hamskea|hybridhunterpro||rest|": {
+        "priceUsd": 129.99
+      },
+      "hamskea|trinityhunterpro||rest|": {
+        "priceUsd": 169.99
+      },
+      "hamskea|trinitytargetpro||rest|": {
+        "priceUsd": 179.99
       }
     },
     "arrows": {
@@ -155,6 +179,9 @@
       },
       "carbonexpress|nanosst||target|": {
         "url": "https://archeryclearance.com/products/carbon-express-point-nano-sst"
+      },
+      "carbonexpress|medallionxr||target|": {
+        "url": "https://www.tacticalglade.com/products/carbon-express-medallion-xr-arrow-shaft/"
       }
     },
     "sights": {
@@ -223,6 +250,9 @@
       },
       "hha|optimizercadet|||": {
         "weightOz": 5
+      },
+      "shrewd|optum|||": {
+        "weightOz": 1.8
       }
     },
     "targets": {
@@ -284,6 +314,9 @@
       "deltamckenzie|africanlion|||": {
         "lengthIn": 64,
         "heightIn": 36
+      },
+      "deltamckenzie|proserieswolf|||": {
+        "heightIn": 29
       }
     }
   },
@@ -311,6 +344,9 @@
       "bear|legit|2021||": {
         "msrpUsd": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow",
         "url": "https://www.beararchery.com/products/bear-archery-legit-pro-rth-compound-bow"
+      },
+      "diamond|edgext|2024||": {
+        "msrpUsd": "https://diamondarchery.com/bows/edge-xt/"
       }
     },
     "components": {
@@ -432,6 +468,27 @@
       },
       "stan|shootoff||release|": {
         "priceUsd": "https://shop.gohunt.com/products/stanislawski-shootoff-release"
+      },
+      "trufire|edge||release|": {
+        "priceUsd": "https://feradyne.com/products/edge-buckle-foldback"
+      },
+      "trufire|sear||release|": {
+        "priceUsd": "https://feradyne.com/products/sear-back-tension"
+      },
+      "aae|prodrop||rest|": {
+        "priceUsd": "https://badassoutdoorgear.com/products/aae-pro"
+      },
+      "hamskea|epsilon||rest|": {
+        "priceUsd": "https://lancasterarchery.com/products/hamskea-epsilon-drop-away-rest-mathews-bracket"
+      },
+      "hamskea|hybridhunterpro||rest|": {
+        "priceUsd": "https://bowhunterssuperstore.com/hamskea-hybrid-hunter-pro-rest/"
+      },
+      "hamskea|trinityhunterpro||rest|": {
+        "priceUsd": "https://lancasterarchery.com/products/hamskea-trinity-hunter-pro-arrow-rest"
+      },
+      "hamskea|trinitytargetpro||rest|": {
+        "priceUsd": "https://lancasterarchery.com/products/hamskea-trinity-target-pro-arrow-rest"
       }
     },
     "arrows": {
@@ -449,6 +506,9 @@
       },
       "carbonexpress|nanosst||target|": {
         "url": "https://archeryclearance.com/products/carbon-express-point-nano-sst"
+      },
+      "carbonexpress|medallionxr||target|": {
+        "url": "https://www.tacticalglade.com/products/carbon-express-medallion-xr-arrow-shaft/"
       }
     },
     "sights": {
@@ -517,6 +577,9 @@
       },
       "hha|optimizercadet|||": {
         "weightOz": "https://pointblankarchery.com/products/hha-optimizer-cadet-sight-1-pin-019-rh/"
+      },
+      "shrewd|optum|||": {
+        "weightOz": "https://www.shrewdarchery.com/products/optum-scope-29mm"
       }
     },
     "targets": {
@@ -578,6 +641,9 @@
       "deltamckenzie|africanlion|||": {
         "lengthIn": "https://dmtargets.com/products/african-lion-3d-archery-target",
         "heightIn": "https://dmtargets.com/products/african-lion-3d-archery-target"
+      },
+      "deltamckenzie|proserieswolf|||": {
+        "heightIn": "https://dmtargets.com/products/wolf-3d-archery-target"
       }
     }
   },
@@ -595,6 +661,28 @@
     "arrows": {
       "bloodsport|witness||hunting|": [
         "url"
+      ]
+    },
+    "range_targets": {
+      "bigshot|ironman30personalrange|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|proheavydutyaxeknifethrowing|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|prohunter18|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|texasdeershootingset|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|titan13easypullnfusedfoam|||": [
+        "widthIn",
+        "heightIn"
       ]
     }
   }
