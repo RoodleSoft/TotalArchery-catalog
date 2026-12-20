@@ -1097,7 +1097,7 @@
     "animal": "wolf",
     "sizeClass": "Pro Series",
     "lengthIn": null,
-    "heightIn": null,
+    "heightIn": 29,
     "asaRings": true,
     "iboRings": true,
     "replaceableCore": true,
