@@ -164,6 +164,12 @@
       },
       "hamskea|trinitytargetpro||rest|": {
         "priceUsd": 179.99
+      },
+      "qad|integratemx2||rest|": {
+        "priceUsd": 309.99
+      },
+      "saunders|exprestrest||rest|": {
+        "priceUsd": 6.95
       }
     },
     "arrows": {
@@ -182,6 +188,9 @@
       },
       "carbonexpress|medallionxr||target|": {
         "url": "https://www.tacticalglade.com/products/carbon-express-medallion-xr-arrow-shaft/"
+      },
+      "skylon|brixxon||target|": {
+        "url": "https://archeryclearance.com/products/skylon-brixxon-shaft-only"
       }
     },
     "sights": {
@@ -253,6 +262,15 @@
       },
       "shrewd|optum|||": {
         "weightOz": 1.8
+      },
+      "sureloc|contenderx550|||": {
+        "weightOz": 8.5
+      },
+      "sureloc|lethalweapon|||": {
+        "weightOz": 11.2
+      },
+      "trophyridge|reacttriopro|||": {
+        "weightOz": 13
       }
     },
     "targets": {
@@ -317,6 +335,36 @@
       },
       "deltamckenzie|proserieswolf|||": {
         "heightIn": 29
+      },
+      "rinehart|pronghornantelope209|||": {
+        "lengthIn": 46,
+        "heightIn": 50
+      },
+      "rinehart|armadillo|||": {
+        "lengthIn": 21,
+        "heightIn": 9
+      },
+      "rinehart|baboon|||": {
+        "lengthIn": 24,
+        "heightIn": 22
+      },
+      "rinehart|signaturebadger|||": {
+        "lengthIn": 22,
+        "heightIn": 16
+      },
+      "rinehart|cinnamonbear|||": {
+        "lengthIn": 40,
+        "heightIn": 28
+      },
+      "rinehart|honeybear|||": {
+        "heightIn": 33
+      },
+      "rinehart|mountaingrizzly|||": {
+        "heightIn": 60
+      },
+      "rinehart|beaver|||": {
+        "lengthIn": 21,
+        "heightIn": 18
       }
     }
   },
@@ -489,6 +537,12 @@
       },
       "hamskea|trinitytargetpro||rest|": {
         "priceUsd": "https://lancasterarchery.com/products/hamskea-trinity-target-pro-arrow-rest"
+      },
+      "qad|integratemx2||rest|": {
+        "priceUsd": "https://lancasterarchery.com/products/elite-qad-integrate-mx2-rest"
+      },
+      "saunders|exprestrest||rest|": {
+        "priceUsd": "https://sausa.com/product/bow-arrow-rest/"
       }
     },
     "arrows": {
@@ -509,6 +563,9 @@
       },
       "carbonexpress|medallionxr||target|": {
         "url": "https://www.tacticalglade.com/products/carbon-express-medallion-xr-arrow-shaft/"
+      },
+      "skylon|brixxon||target|": {
+        "url": "https://archeryclearance.com/products/skylon-brixxon-shaft-only"
       }
     },
     "sights": {
@@ -580,6 +637,15 @@
       },
       "shrewd|optum|||": {
         "weightOz": "https://www.shrewdarchery.com/products/optum-scope-29mm"
+      },
+      "sureloc|contenderx550|||": {
+        "weightOz": "https://www.abbeyarchery.com.au/p/SLFO6402BR9S/SURE-LOC+Contender-X+550+sight+9in+extension.html"
+      },
+      "sureloc|lethalweapon|||": {
+        "weightOz": "https://www.huntinggeardirect.com/product/sure-loc-lethal-weapon-retina-lock-archery-sight/"
+      },
+      "trophyridge|reacttriopro|||": {
+        "weightOz": "https://www.beararchery.com/products/trophy-ridge-digital-react-trio-pro"
       }
     },
     "targets": {
@@ -644,6 +710,36 @@
       },
       "deltamckenzie|proserieswolf|||": {
         "heightIn": "https://dmtargets.com/products/wolf-3d-archery-target"
+      },
+      "rinehart|pronghornantelope209|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/antelope/",
+        "heightIn": "https://www.rinehart3d.com/shop/antelope/"
+      },
+      "rinehart|armadillo|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/armadillo-target/",
+        "heightIn": "https://www.rinehart3d.com/shop/armadillo-target/"
+      },
+      "rinehart|baboon|||": {
+        "lengthIn": "https://walesarchery.com/products/rinehartbaboon",
+        "heightIn": "https://walesarchery.com/products/rinehartbaboon"
+      },
+      "rinehart|signaturebadger|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/badger/",
+        "heightIn": "https://www.rinehart3d.com/shop/badger/"
+      },
+      "rinehart|cinnamonbear|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/cinnamon-bear/",
+        "heightIn": "https://www.rinehart3d.com/shop/cinnamon-bear/"
+      },
+      "rinehart|honeybear|||": {
+        "heightIn": "https://www.rinehart3d.com/shop/honey-bear/"
+      },
+      "rinehart|mountaingrizzly|||": {
+        "heightIn": "https://www.rinehart3d.com/shop/mountain-grizzly/"
+      },
+      "rinehart|beaver|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/beaver/",
+        "heightIn": "https://www.rinehart3d.com/shop/beaver/"
       }
     }
   },
@@ -681,6 +777,50 @@
         "heightIn"
       ],
       "bigshot|titan13easypullnfusedfoam|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|titan33longrangeeasypullnfusedfoam|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|vegas6004x4range|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|vegas9004x5range|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|woodenaxethrowingwithbottleopener|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|woodenknifestarthrowingcabinetgradeplywood|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|bighighrollerfoam|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|boacompression48|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|highrollerfoam|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|highrollerfoamsquared|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|indoorrangecube|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|m48commercialrange|||": [
         "widthIn",
         "heightIn"
       ]
