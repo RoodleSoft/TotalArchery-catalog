@@ -845,7 +845,7 @@
     "phone": "",
     "email": "blackmountainbowmen@gmail.com",
     "website": "",
-    "programs": "indoor range, indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black mountain bowmen|black mountain bowmen bmb avenida espana san jose california 95139"
   },
@@ -1085,7 +1085,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, 3d range",
+    "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:briones archers|1294 bear creek road briones california 94553"
   },
@@ -1555,7 +1555,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, 3d range",
+    "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:chequamegon archery club|3501 mcdonald rd ashland wisconsin 54806"
   },
@@ -2160,16 +2160,6 @@
     "externalRef": "usarchery:detroit archers|detroit archers 5795 drake road west bloomfield township michigan united states of america 48322"
   },
   {
-    "name": "Detroit Archers Inc",
-    "address": "5795 Drake Road, West Bloomfield, Michigan, 48322",
-    "phone": "",
-    "email": "detroitarcherswb@gmail.com",
-    "website": "http://www.detroitarchers.com",
-    "programs": "outdoor field range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:detroit archers inc|5795 drake road west bloomfield michigan 48322"
-  },
-  {
     "name": "Detroit Sportsmen's Congress",
     "address": "49800 Dequindre Rd, Shelby Twp., Michigan, United States of America, 48317",
     "phone": "+1 586-739-3500",
@@ -2318,16 +2308,6 @@
     "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:east river archery club|650 east river falcons way room 638 orlando florida 32833"
-  },
-  {
-    "name": "East River High School",
-    "address": "650 E River Falcons Way, Orlando, Florida, United States of America, 32833-2779",
-    "phone": "(407) 956-8550",
-    "email": "peter.mccormick@ocps.net",
-    "website": "https://eastriverarchery.usarchery.org/",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Olympic Archery in the Schools",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:east river high school|650 e river falcons way orlando florida united states of america 32833 2779"
   },
   {
     "name": "Eastern Sierra Archers",
@@ -4305,7 +4285,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, 3d range",
+    "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:lost arrow archers|po box 696 evansville wyoming 82636 0696"
   },
@@ -7690,16 +7670,6 @@
     "externalRef": "nfaa:timpanogos archers|one mile up kyhv peak rd formerly squaw peak rd provo canyon orem utah 84097 0833"
   },
   {
-    "name": "Titan Archery",
-    "address": "13221 Bermuda Grass Way, Riverview, Florida, United States of America, 33579",
-    "phone": "+1 412-225-3995",
-    "email": "jmartin@neosentry.com",
-    "website": "http://Titan.usarchery.org",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:titan archery|13221 bermuda grass way riverview florida united states of america 33579"
-  },
-  {
     "name": "Tomahawk Archery",
     "address": ", United States of America",
     "phone": "+1 210 288-9038",
@@ -8405,7 +8375,7 @@
     "phone": "",
     "email": "wabarchers@gmail.com",
     "website": "https://WestAllisBowmen.com",
-    "programs": "outdoor field range, 3d range",
+    "programs": "outdoor field range, indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:west allis bowmen inc|11601 cty hwy g franksville wisconsin 53216"
   },
@@ -8605,7 +8575,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "indoor range, indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:winnemucca archers|4910 w commander dr winnemucca nevada 89445"
   },
