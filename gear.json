@@ -1659,7 +1659,7 @@
     "brand": "Spot Hogg",
     "model": "Edge",
     "url": "https://www.spot-hogg.com",
-    "priceUsd": null,
+    "priceUsd": 184.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1679,7 +1679,7 @@
     "brand": "Trophy Ridge",
     "model": "Sync",
     "url": "https://www.trophyridge.com",
-    "priceUsd": null,
+    "priceUsd": 69.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1689,7 +1689,7 @@
     "brand": "Trophy Ridge",
     "model": "Whisker Biscuit Kill Shot",
     "url": "https://www.trophyridge.com",
-    "priceUsd": null,
+    "priceUsd": 29.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1699,7 +1699,7 @@
     "brand": "Trophy Taker",
     "model": "Smackdown Pro",
     "url": "https://www.trophytaker.com",
-    "priceUsd": null,
+    "priceUsd": 119.99,
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
@@ -1749,7 +1749,7 @@
     "brand": "B3",
     "model": "Exact Scope Cover",
     "url": "https://b3archery.com/product/exact-scope-cover/",
-    "priceUsd": null,
+    "priceUsd": 14.99,
     "verified": true,
     "tapeWidthIn": null,
     "weightG": null,
