@@ -125,7 +125,7 @@
     "phone": "+16028818165",
     "email": "anchorpointarcheryaz@gmail.com",
     "website": "",
-    "programs": "indoor range, outdoor field range, 3d range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:anchor point archery az|15836 w eddie albert way goodyear arizona 85338"
   },
@@ -238,16 +238,6 @@
     "programs": "outdoor field range, outdoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:archery and bow club|3690 bramlett church road gray court south carolina 29645"
-  },
-  {
-    "name": "Arizona Christian University Archery",
-    "address": "1115 W. Deer Valley Rd, Phoenix, Arizona, United States of America, 85027",
-    "phone": "+16026942841",
-    "email": "arvid.veidmark@arizonachristian.edu",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:arizona christian university archery|1115 w deer valley rd phoenix arizona united states of america 85027"
   },
   {
     "name": "Arizona Junior Olympic Archery Development (Azjoad)",
@@ -855,7 +845,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "",
+    "programs": "3d range, outdoor range, outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black sheep bowmen|po box 6075 jber alaska 99506"
   },
@@ -5735,7 +5725,7 @@
     "phone": "",
     "email": "pinehillarchery@gmail.com",
     "website": "",
-    "programs": "",
+    "programs": "outdoor field range, indoor range, outdoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:pine hill archery club|167 cartersburg rd danville indiana 46122"
   },
@@ -5848,16 +5838,6 @@
     "programs": "outdoor field range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:pootatuck archers inc|po box 153 ridgefield connecticut 06877"
-  },
-  {
-    "name": "Potomac Valley Archery Association Inc",
-    "address": "104 BURR ST, MOOREFIELD, West Virginia, 26836",
-    "phone": "+13042571721",
-    "email": "123@123.com",
-    "website": "",
-    "programs": "indoor range, outdoor field range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:potomac valley archery association inc|104 burr st moorefield west virginia 26836"
   },
   {
     "name": "Prairie Bowmen Archery Club",
@@ -8575,7 +8555,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "",
+    "programs": "indoor range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:winnemucca archers|4910 w commander dr winnemucca nevada 89445"
   },
