@@ -24,6 +24,9 @@
       },
       "diamond|edgext|2024||": {
         "msrpUsd": 449.0
+      },
+      "pse|mach33ds|2025||": {
+        "url": "https://psearchery.com/products/mach-30-ds-carbon-fds-copy"
       }
     },
     "components": {
@@ -72,6 +75,18 @@
       },
       "goldtip|204stainlesshalfout||insert|50.0": {
         "url": "https://stickbowsupplies.com/products/gold-tip-204-stainless-steel-half-out-inserts"
+      },
+      "aae|hybrid16||vane|4.0": {
+        "url": "https://www.pyramydair.com/product/aae-hybrid-16-vanes"
+      },
+      "aae|hybrid26||vane|7.6": {
+        "url": "https://arizonaarchery.com/product/hybrid-26/"
+      },
+      "flexfletch|ffp360||vane|10.6": {
+        "url": "https://flexfletch.com/products/ffp-360-the-perfect-archery-vane"
+      },
+      "flexfletch|ffp418||vane|12.0": {
+        "url": "https://flexfletch.com/products/ffp-418-maximum-stabilization-archery-vanes"
       }
     },
     "gear": {
@@ -170,6 +185,21 @@
       },
       "saunders|exprestrest||rest|": {
         "priceUsd": 6.95
+      },
+      "spothogg|edge||rest|": {
+        "priceUsd": 184.99
+      },
+      "trophyridge|sync||rest|": {
+        "priceUsd": 69.99
+      },
+      "trophyridge|whiskerbiscuitkillshot||rest|": {
+        "priceUsd": 29.99
+      },
+      "trophytaker|smackdownpro||rest|": {
+        "priceUsd": 119.99
+      },
+      "b3|exactscopecover||scope|": {
+        "priceUsd": 14.99
       }
     },
     "arrows": {
@@ -365,6 +395,42 @@
       "rinehart|beaver|||": {
         "lengthIn": 21,
         "heightIn": 18
+      },
+      "rinehart|signature12scalebighornram|||": {
+        "lengthIn": 31,
+        "heightIn": 38
+      },
+      "rinehart|signaturebrownboar|||": {
+        "lengthIn": 39,
+        "heightIn": 22
+      },
+      "rinehart|caribou|||": {
+        "lengthIn": 83,
+        "heightIn": 87
+      },
+      "rinehart|coyote|||": {
+        "lengthIn": 29,
+        "heightIn": 16
+      },
+      "rinehart|beddeddoe|||": {
+        "lengthIn": 31,
+        "heightIn": 28
+      },
+      "rinehart|browsingbuck|||": {
+        "lengthIn": 39,
+        "heightIn": 53
+      },
+      "rinehart|feedingdoe|||": {
+        "lengthIn": 39,
+        "heightIn": 38
+      },
+      "rinehart|kickingbuck|||": {
+        "lengthIn": 46,
+        "heightIn": 47
+      },
+      "rinehart|midwestbuck|||": {
+        "lengthIn": 45,
+        "heightIn": 58
       }
     }
   },
@@ -395,6 +461,9 @@
       },
       "diamond|edgext|2024||": {
         "msrpUsd": "https://diamondarchery.com/bows/edge-xt/"
+      },
+      "pse|mach33ds|2025||": {
+        "url": "https://psearchery.com/products/mach-30-ds-carbon-fds-copy"
       }
     },
     "components": {
@@ -445,6 +514,18 @@
       },
       "goldtip|204stainlesshalfout||insert|50.0": {
         "url": "https://stickbowsupplies.com/products/gold-tip-204-stainless-steel-half-out-inserts"
+      },
+      "aae|hybrid16||vane|4.0": {
+        "url": "https://www.pyramydair.com/product/aae-hybrid-16-vanes?a=38938"
+      },
+      "aae|hybrid26||vane|7.6": {
+        "url": "https://arizonaarchery.com/product/hybrid-26/"
+      },
+      "flexfletch|ffp360||vane|10.6": {
+        "url": "https://flexfletch.com/products/ffp-360-the-perfect-archery-vane"
+      },
+      "flexfletch|ffp418||vane|12.0": {
+        "url": "https://flexfletch.com/products/ffp-418-maximum-stabilization-archery-vanes"
       }
     },
     "gear": {
@@ -543,6 +624,21 @@
       },
       "saunders|exprestrest||rest|": {
         "priceUsd": "https://sausa.com/product/bow-arrow-rest/"
+      },
+      "spothogg|edge||rest|": {
+        "priceUsd": "https://spot-hogg.com/the-edge/"
+      },
+      "trophyridge|sync||rest|": {
+        "priceUsd": "https://www.beararchery.com/products/trophy-ridge-sync-drop-away-arrow-rest"
+      },
+      "trophyridge|whiskerbiscuitkillshot||rest|": {
+        "priceUsd": "https://www.beararchery.com/products/trophy-ridge-kill-shot-whisker-biscuit-arrow-rest"
+      },
+      "trophytaker|smackdownpro||rest|": {
+        "priceUsd": "https://shop.gohunt.com/products/trophy-taker-smackdown-pro-arrow-rest"
+      },
+      "b3|exactscopecover||scope|": {
+        "priceUsd": "https://b3archery.com/product/exact-scope-cover/"
       }
     },
     "arrows": {
@@ -740,6 +836,42 @@
       "rinehart|beaver|||": {
         "lengthIn": "https://www.rinehart3d.com/shop/beaver/",
         "heightIn": "https://www.rinehart3d.com/shop/beaver/"
+      },
+      "rinehart|signature12scalebighornram|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/1-2-scale-bighorn-ram/",
+        "heightIn": "https://www.rinehart3d.com/shop/1-2-scale-bighorn-ram/"
+      },
+      "rinehart|signaturebrownboar|||": {
+        "lengthIn": "https://www.pyramydair.com/product/rinehart-signature-boar-target-brown?a=16075",
+        "heightIn": "https://www.pyramydair.com/product/rinehart-signature-boar-target-brown?a=16075"
+      },
+      "rinehart|caribou|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/caribou/",
+        "heightIn": "https://www.rinehart3d.com/shop/caribou/"
+      },
+      "rinehart|coyote|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/coyote/",
+        "heightIn": "https://www.rinehart3d.com/shop/coyote/"
+      },
+      "rinehart|beddeddoe|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/bedded-doe/",
+        "heightIn": "https://www.rinehart3d.com/shop/bedded-doe/"
+      },
+      "rinehart|browsingbuck|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/browsing-buck/",
+        "heightIn": "https://www.rinehart3d.com/shop/browsing-buck/"
+      },
+      "rinehart|feedingdoe|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/feeding-doe/",
+        "heightIn": "https://www.rinehart3d.com/shop/feeding-doe/"
+      },
+      "rinehart|kickingbuck|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/kicking-deer/",
+        "heightIn": "https://www.rinehart3d.com/shop/kicking-deer/"
+      },
+      "rinehart|midwestbuck|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/midwest-buck/",
+        "heightIn": "https://www.rinehart3d.com/shop/midwest-buck/"
       }
     }
   },
@@ -756,6 +888,39 @@
     },
     "arrows": {
       "bloodsport|witness||hunting|": [
+        "url"
+      ],
+      "altra|centrum166premier||hunting|": [
+        "diameterIn"
+      ],
+      "altra|centrum204premier||hunting|": [
+        "diameterIn"
+      ],
+      "altra|centrum246premier||hunting|": [
+        "diameterIn"
+      ],
+      "altra|centrum25premier||3d|": [
+        "diameterIn"
+      ],
+      "altra|centrum27limited||3d|": [
+        "diameterIn"
+      ],
+      "bassprocabelas|blackoutx5envy||hunting|": [
+        "url"
+      ],
+      "bassprocabelas|cabelascarbonhunter||hunting|": [
+        "url"
+      ],
+      "bassprocabelas|cabelasoutfitter||hunting|": [
+        "url"
+      ],
+      "beman|centershot||hunting|": [
+        "url"
+      ],
+      "beman|icshunterclassic||hunting|": [
+        "url"
+      ],
+      "beman|icshunterjunior||hunting|": [
         "url"
       ]
     },
@@ -821,6 +986,50 @@
         "heightIn"
       ],
       "morrell|m48commercialrange|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|naspeternityschool|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|yellowjacketmodpro25seriesbuckturkeywrap|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|yellowjacketyj350dualthreatfoam|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|yellowjacketyj400superduper|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|yellowjacketyj450plus|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|outdoorrangebagtarget|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|youth36nasprange|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|interactiveaxethrowingsystem|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|ruttingbucksshootingset|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|centerpunch24|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|centerpunchv36|||": [
         "widthIn",
         "heightIn"
       ]
