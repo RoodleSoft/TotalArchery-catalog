@@ -200,6 +200,15 @@
       },
       "b3|exactscopecover||scope|": {
         "priceUsd": 14.99
+      },
+      "bear|weatherrest||rest|": {
+        "priceUsd": 5.99
+      },
+      "hamskea|bufferedlimbspring||rest|": {
+        "priceUsd": 4.0
+      },
+      "octobermountain|horsehairrecurvelongbowrest||rest|": {
+        "priceUsd": 3.99
       }
     },
     "arrows": {
@@ -221,6 +230,9 @@
       },
       "skylon|brixxon||target|": {
         "url": "https://archeryclearance.com/products/skylon-brixxon-shaft-only"
+      },
+      "carbonexpress|maximaredcontour||hunting|": {
+        "url": "https://www.sportsmans.com/hunting-gear-supplies/archery-gear-equipment-supplies/arrows/carbon-express-maxima-red-contour-400-spine-carbon-arrows-12-pack/p/1784425"
       }
     },
     "sights": {
@@ -431,6 +443,50 @@
       "rinehart|midwestbuck|||": {
         "lengthIn": 45,
         "heightIn": 58
+      },
+      "rinehart|rubbingbuck|||": {
+        "lengthIn": 54,
+        "heightIn": 35
+      },
+      "rinehart|spikebuck|||": {
+        "lengthIn": 29,
+        "heightIn": 30
+      },
+      "rinehart|signaturebigjim|||": {
+        "lengthIn": 43.5,
+        "heightIn": 56
+      },
+      "rinehart|signaturejimmybigtine|||": {
+        "lengthIn": 39,
+        "heightIn": 50
+      },
+      "rinehart|fallowdeer|||": {
+        "lengthIn": 40,
+        "heightIn": 54
+      },
+      "rinehart|roedeer|||": {
+        "lengthIn": 36,
+        "heightIn": 48
+      },
+      "rinehart|beddedelk|||": {
+        "lengthIn": 80,
+        "heightIn": 75
+      },
+      "rinehart|redfox|||": {
+        "lengthIn": 34,
+        "heightIn": 20
+      },
+      "rinehart|gazelle|||": {
+        "lengthIn": 37,
+        "heightIn": 57
+      },
+      "rinehart|catalinagoat|||": {
+        "lengthIn": 41,
+        "heightIn": 33
+      },
+      "rinehart|mountaingoat|||": {
+        "lengthIn": 64,
+        "heightIn": 45
       }
     }
   },
@@ -639,6 +695,15 @@
       },
       "b3|exactscopecover||scope|": {
         "priceUsd": "https://b3archery.com/product/exact-scope-cover/"
+      },
+      "bear|weatherrest||rest|": {
+        "priceUsd": "https://www.beararchery.com/products/bear-archery-weather-rest"
+      },
+      "hamskea|bufferedlimbspring||rest|": {
+        "priceUsd": "https://www.hamskeaarchery.com/shop/hardware/springs/buffering-limb-coil-dampening-spring/"
+      },
+      "octobermountain|horsehairrecurvelongbowrest||rest|": {
+        "priceUsd": "https://bowhunterssuperstore.com/october-mountain-horse-hair-recurve-longbow-rest/?srsltid=AY6E963O62cuYQF-kyvWSmH1CmoC7_kheB8zR0ADe0mQH-8TauFTUO20"
       }
     },
     "arrows": {
@@ -662,6 +727,9 @@
       },
       "skylon|brixxon||target|": {
         "url": "https://archeryclearance.com/products/skylon-brixxon-shaft-only"
+      },
+      "carbonexpress|maximaredcontour||hunting|": {
+        "url": "https://www.sportsmans.com/hunting-gear-supplies/archery-gear-equipment-supplies/arrows/carbon-express-maxima-red-contour-400-spine-carbon-arrows-12-pack/p/1784425"
       }
     },
     "sights": {
@@ -872,6 +940,50 @@
       "rinehart|midwestbuck|||": {
         "lengthIn": "https://www.rinehart3d.com/shop/midwest-buck/",
         "heightIn": "https://www.rinehart3d.com/shop/midwest-buck/"
+      },
+      "rinehart|rubbingbuck|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/rubbing-buck/",
+        "heightIn": "https://www.rinehart3d.com/shop/rubbing-buck/"
+      },
+      "rinehart|spikebuck|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/spike-buck/",
+        "heightIn": "https://www.rinehart3d.com/shop/spike-buck/"
+      },
+      "rinehart|signaturebigjim|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/big-jim/",
+        "heightIn": "https://www.rinehart3d.com/shop/big-jim/"
+      },
+      "rinehart|signaturejimmybigtine|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/jimmy-big-tine/",
+        "heightIn": "https://www.rinehart3d.com/shop/jimmy-big-tine/"
+      },
+      "rinehart|fallowdeer|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/fallow-deer/",
+        "heightIn": "https://www.rinehart3d.com/shop/fallow-deer/"
+      },
+      "rinehart|roedeer|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/roe-deer/",
+        "heightIn": "https://www.rinehart3d.com/shop/roe-deer/"
+      },
+      "rinehart|beddedelk|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/bedded-elk/",
+        "heightIn": "https://www.rinehart3d.com/shop/bedded-elk/"
+      },
+      "rinehart|redfox|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/red-fox/",
+        "heightIn": "https://www.rinehart3d.com/shop/red-fox/"
+      },
+      "rinehart|gazelle|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/gazelle/",
+        "heightIn": "https://www.rinehart3d.com/shop/gazelle/"
+      },
+      "rinehart|catalinagoat|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/catalina-goat/",
+        "heightIn": "https://www.rinehart3d.com/shop/catalina-goat/"
+      },
+      "rinehart|mountaingoat|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/mountain-goat/",
+        "heightIn": "https://www.rinehart3d.com/shop/mountain-goat/"
       }
     }
   },
@@ -922,6 +1034,36 @@
       ],
       "beman|icshunterjunior||hunting|": [
         "url"
+      ],
+      "bloodsport|gravedigger||hunting|": [
+        "url"
+      ],
+      "bloodsport|hunttech||hunting|": [
+        "url"
+      ],
+      "carbonexpress|mach5||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximared4mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximared5mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximared5mmdrab||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximared6mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximared6mmdrab||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximaxl23||3d|": [
+        "diameterIn"
+      ],
+      "carbonexpress|maximaxl25||target|": [
+        "diameterIn"
       ]
     },
     "range_targets": {
@@ -1030,6 +1172,18 @@
         "heightIn"
       ],
       "morrell|centerpunchv36|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|centerpunch35|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "morrell|keephammeringoutdoorrangebagtarget|||": [
+        "widthIn",
+        "heightIn"
+      ],
+      "bigshot|titan16traveltarget|||": [
         "widthIn",
         "heightIn"
       ]
