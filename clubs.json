@@ -125,7 +125,7 @@
     "phone": "+16028818165",
     "email": "anchorpointarcheryaz@gmail.com",
     "website": "",
-    "programs": "",
+    "programs": "indoor range, outdoor field range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:anchor point archery az|15836 w eddie albert way goodyear arizona 85338"
   },
@@ -650,16 +650,6 @@
     "externalRef": "nfaa:bear river archers|85th sandridge road long beach washington 98631"
   },
   {
-    "name": "Bear State Bowhunters",
-    "address": "23938 Del Amo Road, Ramona, California, 92065",
-    "phone": "+18589678600",
-    "email": "bearstatearchers@gmail.com",
-    "website": "",
-    "programs": "outdoor field range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:bear state bowhunters|23938 del amo road ramona california 92065"
-  },
-  {
     "name": "Beaver Creek Archery Club",
     "address": "1945 Engebretson Ave, Slayton, Minnesota, 56151",
     "phone": "",
@@ -845,7 +835,7 @@
     "phone": "",
     "email": "blackmountainbowmen@gmail.com",
     "website": "",
-    "programs": "",
+    "programs": "indoor range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:black mountain bowmen|black mountain bowmen bmb avenida espana san jose california 95139"
   },
@@ -6188,16 +6178,6 @@
     "programs": "Junior Olympic Archery Development (JOAD)",
     "reviewStatus": "approved",
     "externalRef": "usarchery:rocky mountain hot shots|rocky mountain archery 4518 innovation drive fort collins colorado united states of america 80525"
-  },
-  {
-    "name": "Rocky River Archery Club, Inc.",
-    "address": "6418 Morgan Academy Rd, Monroe, 28110",
-    "phone": "",
-    "email": "",
-    "website": "",
-    "programs": "outdoor field range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:rocky river archery club inc|6418 morgan academy rd monroe 28110"
   },
   {
     "name": "Rowan University Archery Club",
