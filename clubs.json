@@ -100,16 +100,6 @@
     "externalRef": "nfaa:all things accuracy|25 sullivan ave liberty new york 12754"
   },
   {
-    "name": "Alpine Archery and Fly",
-    "address": "117 Elm St, La Grande, Oregon, 97850",
-    "phone": "+15419634671",
-    "email": "alpinearcheryllc@gmail.com",
-    "website": "",
-    "programs": "",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:alpine archery and fly|117 elm st la grande oregon 97850"
-  },
-  {
     "name": "Amherst Arms and Supply",
     "address": "4811 S Amherst Hwy, Madison Heights, Virginia, 24572",
     "phone": "",
@@ -265,7 +255,7 @@
     "phone": "",
     "email": "info@arjunarcheryacademy.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:arjun archery academy|8945 hilltop road mckinney texas 75071"
   },
@@ -405,7 +395,7 @@
     "phone": "",
     "email": "folksyfarmstead@gmail.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:at home on the range archery|350 winding way drive east victoria texas 77905"
   },
@@ -1128,16 +1118,6 @@
     "programs": "",
     "reviewStatus": "approved",
     "externalRef": "nfaa:buck doe s mercantile|24250 us 281 buck doe s mercantile san antonio texas 78258"
-  },
-  {
-    "name": "Buckskin Bowmen Archery Club - MI",
-    "address": "165 N Maple st, Gwinn, Michigan, 49841",
-    "phone": "+19062350338",
-    "email": "tammyjo1970@gmail.com",
-    "website": "",
-    "programs": "indoor range",
-    "reviewStatus": "approved",
-    "externalRef": "nfaa:buckskin bowmen archery club mi|165 n maple st gwinn michigan 49841"
   },
   {
     "name": "Buena Vista University Archery",
@@ -2308,16 +2288,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:easton center of excellence|2800 olympic parkway 2000 chula vista california united states of america 91915"
-  },
-  {
-    "name": "Easton Newberry Archery Club",
-    "address": "24880 N.W. 16Th Avenue, Newberry, Florida, United States of America, 32669",
-    "phone": "+13527223926",
-    "email": "customerservicenewberry@esdf.org",
-    "website": "https://eastonnewberryarcherycenter.org/",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:easton newberry archery club|24880 n w 16th avenue newberry florida united states of america 32669"
   },
   {
     "name": "Ee-Da-How Bowhunters",
@@ -8188,16 +8158,6 @@
     "programs": "indoor range, 3d range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:wagoner traditional archers|3094 east 730 road wagoner oklahoma 74467"
-  },
-  {
-    "name": "Waldorf School of San Diego Middle School",
-    "address": "3547 Altadena Ave, San Diego, California, United States of America, 92105-3612",
-    "phone": "+1 619 280 8016",
-    "email": "sgomes@waldorfsandiego.org",
-    "website": "",
-    "programs": "Olympic Archery in the Schools",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:waldorf school of san diego middle school|3547 altadena ave san diego california united states of america 92105 3612"
   },
   {
     "name": "Walker River Bowmen",
