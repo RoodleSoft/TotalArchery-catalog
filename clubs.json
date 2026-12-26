@@ -1435,7 +1435,7 @@
     "phone": "+18633702303",
     "email": "",
     "website": "",
-    "programs": "outdoor range, indoor range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:central florida archers|5990 hwy 17 south ft meade florida 00000"
   },
@@ -4080,6 +4080,16 @@
     "externalRef": "usarchery:lights out archery|90 spring creek road troy missouri united states of america 63379"
   },
   {
+    "name": "Limitless Para Archery Program",
+    "address": "2110 Busch Avenue, Colorado Springs, Colorado, United States of America, 80904",
+    "phone": "+17192724379",
+    "email": "bockrmr@aol.com",
+    "website": "http://www.archeryschooloftherockies.com",
+    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Field Archery",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:limitless para archery program|2110 busch avenue colorado springs colorado united states of america 80904"
+  },
+  {
     "name": "Lincoln Bowmen Archery Club",
     "address": "26245 King Rd, Brownstown, Michigan, 48174",
     "phone": "",
@@ -6560,16 +6570,6 @@
     "externalRef": "usarchery:shooting star archery academy inc|89 municipal rd pipersville pennsylvania united states of america 18947"
   },
   {
-    "name": "Shooting Zone",
-    "address": "26 Johnson Ave, Hackensack, New Jersey, United States of America, 07601",
-    "phone": "2014401329",
-    "email": "info@shootingzone.net",
-    "website": "http://shootingzone.net",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:shooting zone|26 johnson ave hackensack new jersey united states of america 07601"
-  },
-  {
     "name": "Show Me Shooting Sports",
     "address": "1970 E 39th Place South, 4106, Independence, Missouri, United States of America, 64057",
     "phone": "+1 636-293-8301",
@@ -8748,15 +8748,5 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:metropolitan rod gun club|162 pacific st brooklyn new york united states of america 11201"
-  },
-  {
-    "name": "xspot archery",
-    "address": "11-B Washington St, South Attleboro, Massachusetts, United States of America, 02703",
-    "phone": "508-399-6762",
-    "email": "xspotarchery@yahoo.com",
-    "website": "http://www.xspotarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:xspot archery|11 b washington st south attleboro massachusetts united states of america 02703"
   }
 ]
