@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:11:52.640340Z",
+  "updatedAt": "2026-12-27T04:11:49.310846Z",
   "sights": [
     {
       "brand": "Black Gold",
@@ -497,6 +497,14 @@
     },
     {
       "brand": "Easton Archery",
+      "model": "Easton FMJ Max     w/Steel HIT",
+      "url": "https://lancasterarchery.com/products/easton-fmj-max-mossy-oak-bottomlands-shafts-w-steel-hit",
+      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1040226A_53046ea0-1e70-4934-a6bb-e77c08f331fd.jpg?v=1796401918",
+      "priceUsd": 207.99,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "brand": "Easton Archery",
       "model": "Easton FMJ Max    s w/Steel HIT",
       "url": "https://lancasterarchery.com/products/easton-fmj-max-fletched-arrows-w-steel-hit",
       "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1048398.jpg?v=1795458822",
@@ -517,14 +525,6 @@
       "url": "https://lancasterarchery.com/products/easton-fmj-max-mossy-oak-bottomlands-fletched-arrows",
       "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1048396.jpg?v=1795458759",
       "priceUsd": 120.99,
-      "firstSeen": "2026-11-08"
-    },
-    {
-      "brand": "Easton Archery",
-      "model": "Easton FMJ Max Mossy Oak Bottomlands   w/Steel HIT",
-      "url": "https://lancasterarchery.com/products/easton-fmj-max-mossy-oak-bottomlands-shafts-w-steel-hit",
-      "image": "https://cdn.shopify.com/s/files/1/0550/8654/7130/files/1048397.jpg?v=1795458500",
-      "priceUsd": 207.99,
       "firstSeen": "2026-11-08"
     },
     {
