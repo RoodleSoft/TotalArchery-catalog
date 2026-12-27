@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:43:01Z",
+ "updatedAt": "2026-12-27T04:42:58Z",
  "note": "Suggestions from retailer feeds: unconfirmed. The admin assistant checks each on its source page before applying.",
  "suggestions": {
   "bows:Hoyt|Carbon RX-10 Ultra": {
@@ -122,14 +122,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Darton Departure Pro Compound Target Bow"
   },
-  "bows:Diamond|Edge XT": {
-   "fields": {
-    "msrpUsd": 419.0
-   },
-   "source": "https://archerycountry.com/products/diamond-edge-xt",
-   "retailer": "archerycountry.com",
-   "title": "Diamond Edge XT"
-  },
   "bows:Mission|Switch": {
    "fields": {
     "msrpUsd": 449.0
@@ -194,22 +186,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Spot Hogg Whipper Snapper 4 Finger Release"
   },
-  "gear:Tru-Fire|Edge": {
-   "fields": {
-    "priceUsd": 99.99
-   },
-   "source": "https://lancasterarchery.com/products/tru-fire-edge-ft-index-finger-release",
-   "retailer": "lancasterarchery.com",
-   "title": "Tru-Fire Edge FT Release"
-  },
-  "gear:Tru-Fire|Sear": {
-   "fields": {
-    "priceUsd": 199.99
-   },
-   "source": "https://lancasterarchery.com/products/tru-fire-sear-release",
-   "retailer": "lancasterarchery.com",
-   "title": "Tru-Fire SEAR Release"
-  },
   "gear:Tru-Fire|Synapse": {
    "fields": {
     "priceUsd": 229.99
@@ -218,30 +194,6 @@
    "retailer": "lancasterarchery.com",
    "title": "Tru-Fire Synapse Release"
   },
-  "gear:AAE|Pro Drop": {
-   "fields": {
-    "priceUsd": 199.99
-   },
-   "source": "https://lancasterarchery.com/products/aae-driven-pro-drop-away-rest",
-   "retailer": "lancasterarchery.com",
-   "title": "AAE Driven Pro Drop Away Rest"
-  },
-  "gear:Hamskea|Epsilon": {
-   "fields": {
-    "priceUsd": 223.99
-   },
-   "source": "https://archerycountry.com/products/hamskea-epsilon-arrow-rest",
-   "retailer": "archerycountry.com",
-   "title": "Hamskea Epsilon Arrow Rest"
-  },
-  "gear:Hamskea|Hybrid Hunter Pro": {
-   "fields": {
-    "priceUsd": 189.99
-   },
-   "source": "https://lancasterarchery.com/products/hamskea-hybrid-hunter-pro-arrow-rest-microtune",
-   "retailer": "lancasterarchery.com",
-   "title": "Hamskea Hybrid Hunter Pro Arrow Rest (Microtune)"
-  },
   "gear:Hamskea|Raptor": {
    "fields": {
     "priceUsd": 19.95
@@ -249,30 +201,6 @@
    "source": "https://lancasterarchery.com/products/hamskea-raptor-peep",
    "retailer": "lancasterarchery.com",
    "title": "Hamskea Raptor Peep"
-  },
-  "gear:Hamskea|Trinity Hunter Pro": {
-   "fields": {
-    "priceUsd": 169.99
-   },
-   "source": "https://lancasterarchery.com/products/hamskea-trinity-hunter-pro-arrow-rest",
-   "retailer": "lancasterarchery.com",
-   "title": "Hamskea Trinity Hunter Pro Arrow Rest"
-  },
-  "gear:Hamskea|Trinity Target Pro": {
-   "fields": {
-    "priceUsd": 179.99
-   },
-   "source": "https://lancasterarchery.com/products/hamskea-trinity-target-pro-arrow-rest",
-   "retailer": "lancasterarchery.com",
-   "title": "Hamskea Trinity Target Pro Arrow Rest"
-  },
-  "gear:QAD|Integrate MX2": {
-   "fields": {
-    "priceUsd": 309.99
-   },
-   "source": "https://lancasterarchery.com/products/elite-qad-integrate-mx2-rest",
-   "retailer": "lancasterarchery.com",
-   "title": "Elite QAD Integrate MX2 Rest"
   },
   "gear:QAD|Ultrarest HDX": {
    "fields": {
@@ -481,6 +409,78 @@
    "source": "https://lancasterarchery.com/products/b-50-dacron-recurve-bowstring-amo-bow-string-strd-lgth-14-black-50",
    "retailer": "lancasterarchery.com",
    "title": "B-55 Dacron Recurve BowString AMO Bow String Strd/Lgth-14-Blk-50"
+  },
+  "bows:Diamond|Edge XT": {
+   "fields": {
+    "msrpUsd": 419.0
+   },
+   "source": "https://archerycountry.com/products/diamond-edge-xt",
+   "retailer": "archerycountry.com",
+   "title": "Diamond Edge XT"
+  },
+  "gear:Tru-Fire|Edge": {
+   "fields": {
+    "priceUsd": 99.99
+   },
+   "source": "https://lancasterarchery.com/products/tru-fire-edge-ft-index-finger-release",
+   "retailer": "lancasterarchery.com",
+   "title": "Tru-Fire Edge FT Release"
+  },
+  "gear:Tru-Fire|Sear": {
+   "fields": {
+    "priceUsd": 199.99
+   },
+   "source": "https://lancasterarchery.com/products/tru-fire-sear-release",
+   "retailer": "lancasterarchery.com",
+   "title": "Tru-Fire SEAR Release"
+  },
+  "gear:AAE|Pro Drop": {
+   "fields": {
+    "priceUsd": 199.99
+   },
+   "source": "https://lancasterarchery.com/products/aae-driven-pro-drop-away-rest",
+   "retailer": "lancasterarchery.com",
+   "title": "AAE Driven Pro Drop Away Rest"
+  },
+  "gear:Hamskea|Epsilon": {
+   "fields": {
+    "priceUsd": 223.99
+   },
+   "source": "https://archerycountry.com/products/hamskea-epsilon-arrow-rest",
+   "retailer": "archerycountry.com",
+   "title": "Hamskea Epsilon Arrow Rest"
+  },
+  "gear:Hamskea|Hybrid Hunter Pro": {
+   "fields": {
+    "priceUsd": 189.99
+   },
+   "source": "https://lancasterarchery.com/products/hamskea-hybrid-hunter-pro-arrow-rest-microtune",
+   "retailer": "lancasterarchery.com",
+   "title": "Hamskea Hybrid Hunter Pro Arrow Rest (Microtune)"
+  },
+  "gear:Hamskea|Trinity Hunter Pro": {
+   "fields": {
+    "priceUsd": 169.99
+   },
+   "source": "https://lancasterarchery.com/products/hamskea-trinity-hunter-pro-arrow-rest",
+   "retailer": "lancasterarchery.com",
+   "title": "Hamskea Trinity Hunter Pro Arrow Rest"
+  },
+  "gear:Hamskea|Trinity Target Pro": {
+   "fields": {
+    "priceUsd": 179.99
+   },
+   "source": "https://lancasterarchery.com/products/hamskea-trinity-target-pro-arrow-rest",
+   "retailer": "lancasterarchery.com",
+   "title": "Hamskea Trinity Target Pro Arrow Rest"
+  },
+  "gear:QAD|Integrate MX2": {
+   "fields": {
+    "priceUsd": 309.99
+   },
+   "source": "https://lancasterarchery.com/products/elite-qad-integrate-mx2-rest",
+   "retailer": "lancasterarchery.com",
+   "title": "Elite QAD Integrate MX2 Rest"
   },
   "gear:TightSpot|5-Arrow": {
    "fields": {
