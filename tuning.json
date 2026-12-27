@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:50:10.688783Z",
+  "updatedAt": "2026-12-27T03:50:13.458510Z",
   "bows": {
     "hoyt_2026_carbon_rx_10": {
       "system": "hoyt_xts",
@@ -275,7 +275,9 @@
     },
     "pse_2025_mach_33_ds": {
       "system": "pse_ez220",
-      "source": "rule"
+      "source": "listing",
+      "evidence": "ez.220",
+      "checkedAt": "2026-12-27T03:50:13.458510Z"
     },
     "pse_2025_fortis": {
       "system": "pse_ez220",
@@ -487,7 +489,7 @@
       "system": "elite_set",
       "source": "listing",
       "evidence": "s.e.t.",
-      "checkedAt": "2026-11-22T03:50:11.736455Z"
+      "checkedAt": "2026-12-27T03:50:13.458510Z"
     },
     "elite_2024_ethos": {
       "system": "elite_set",
