@@ -310,16 +310,6 @@
     "externalRef": "nfaa:arrow minded outdoors archery club|5835 fm1863 bulverde texas 78163"
   },
   {
-    "name": "ArrowDynamiq Archery",
-    "address": "Texas Archery Academy, 600 Accent Dr B, Plano, Texas, United States of America, 75075",
-    "phone": "+16175015597",
-    "email": "neil@flemingarchery.com",
-    "website": "http://flemingarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:arrowdynamiq archery|texas archery academy 600 accent dr b plano texas united states of america 75075"
-  },
-  {
     "name": "Arrowhead Archery",
     "address": "3104 Epperly Drive, Del City, Oklahoma, 73115",
     "phone": "+14056702697",
@@ -4705,7 +4695,7 @@
     "phone": "",
     "email": "",
     "website": "",
-    "programs": "outdoor field range, indoor range, 3d range",
+    "programs": "outdoor field range, indoor range, 3d range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:multi lakes conservation association|3680 newton road commerce twp michigan 48383"
   },
