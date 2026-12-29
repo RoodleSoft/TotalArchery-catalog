@@ -27,6 +27,9 @@
       },
       "pse|mach33ds|2025||": {
         "url": "https://psearchery.com/products/mach-30-ds-carbon-fds-copy"
+      },
+      "bear|execute30|2023||": {
+        "massWeightOz": 48.0
       }
     },
     "components": {
@@ -487,6 +490,26 @@
       "rinehart|mountaingoat|||": {
         "lengthIn": 64,
         "heightIn": 45
+      },
+      "rinehart|signaturegroundhog|||": {
+        "lengthIn": 10.0,
+        "heightIn": 22.0
+      },
+      "rinehart|blackpanther|||": {
+        "lengthIn": 47.0,
+        "heightIn": 30.0
+      },
+      "rinehart|lynx|||": {
+        "lengthIn": 37.0,
+        "heightIn": 28.0
+      },
+      "rinehart|signature13scalemoose|||": {
+        "lengthIn": 31.0,
+        "heightIn": 36.0
+      },
+      "rinehart|standingstonesheep|||": {
+        "lengthIn": 35.0,
+        "heightIn": 35.0
       }
     }
   },
@@ -520,6 +543,9 @@
       },
       "pse|mach33ds|2025||": {
         "url": "https://psearchery.com/products/mach-30-ds-carbon-fds-copy"
+      },
+      "bear|execute30|2023||": {
+        "massWeightOz": "https://www.pyramydair.com/product/bear-execute-30?m=6359"
       }
     },
     "components": {
@@ -984,6 +1010,26 @@
       "rinehart|mountaingoat|||": {
         "lengthIn": "https://www.rinehart3d.com/shop/mountain-goat/",
         "heightIn": "https://www.rinehart3d.com/shop/mountain-goat/"
+      },
+      "rinehart|signaturegroundhog|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/groundhog/",
+        "heightIn": "https://www.rinehart3d.com/shop/groundhog/"
+      },
+      "rinehart|blackpanther|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/black-panther/",
+        "heightIn": "https://www.rinehart3d.com/shop/black-panther/"
+      },
+      "rinehart|lynx|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/lynx/",
+        "heightIn": "https://www.rinehart3d.com/shop/lynx/"
+      },
+      "rinehart|signature13scalemoose|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/1-3-scale-woodland-moose/",
+        "heightIn": "https://www.rinehart3d.com/shop/1-3-scale-woodland-moose/"
+      },
+      "rinehart|standingstonesheep|||": {
+        "lengthIn": "https://www.pyramydair.com/product/rinehart-3d-nasp-standing-stone-sheep-target?a=20773",
+        "heightIn": "https://www.pyramydair.com/product/rinehart-3d-nasp-standing-stone-sheep-target?a=20773"
       }
     }
   },
@@ -1064,6 +1110,36 @@
       ],
       "carbonexpress|maximaxl25||target|": [
         "diameterIn"
+      ],
+      "carbonexpress|maximaxl27||target|": [
+        "diameterIn"
+      ],
+      "carbonexpress|nanoprorz||target|": [
+        "diameterIn"
+      ],
+      "carbonexpress|nanoproxtreme||target|": [
+        "diameterIn"
+      ],
+      "carbonexpress|photon6mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|predatorair4mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|predatorair5mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|predatorair6mm||hunting|": [
+        "diameterIn"
+      ],
+      "carbonexpress|predatorii||hunting|": [
+        "url"
+      ],
+      "easton|65fmj||hunting|": [
+        "url"
+      ],
+      "goldtip|ultralightpro||target|": [
+        "url"
       ]
     },
     "range_targets": {
