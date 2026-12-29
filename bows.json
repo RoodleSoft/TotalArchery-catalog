@@ -2025,7 +2025,7 @@
     "ataIn": 30,
     "braceIn": 6.5,
     "speedFps": 340,
-    "massWeightOz": null,
+    "massWeightOz": 48.0,
     "centerShotIn": null,
     "target": false,
     "tier": "flagship",
