@@ -90,6 +90,9 @@
       },
       "flexfletch|ffp418||vane|12.0": {
         "url": "https://flexfletch.com/products/ffp-418-maximum-stabilization-archery-vanes"
+      },
+      "sevr|robusto15||broadhead|100.0": {
+        "url": "https://www.sevrbroadheads.com/product/robusto-1-5-hybrid-broadhead/"
       }
     },
     "gear": {
@@ -212,6 +215,21 @@
       },
       "octobermountain|horsehairrecurvelongbowrest||rest|": {
         "priceUsd": 3.99
+      },
+      "b3|metallaseredsightscales||sight|": {
+        "priceUsd": 19.99
+      },
+      "b3|papersightscales||sight|": {
+        "priceUsd": 4.99
+      },
+      "b3|rechargeablebowsightlight||sight|": {
+        "priceUsd": 19.99
+      },
+      "octobermountainproducts|2holerest||sight|": {
+        "priceUsd": 4.39
+      },
+      "octobermountainproducts|blackberrystringsilencer||sight|": {
+        "priceUsd": 10.99
       }
     },
     "arrows": {
@@ -510,6 +528,50 @@
       "rinehart|standingstonesheep|||": {
         "lengthIn": 35.0,
         "heightIn": 35.0
+      },
+      "rinehart|javelinapeccary|||": {
+        "lengthIn": 30,
+        "heightIn": 20
+      },
+      "rinehart|leopardwrock|||": {
+        "lengthIn": 64,
+        "heightIn": 22
+      },
+      "rinehart|raccoon|||": {
+        "lengthIn": 15,
+        "heightIn": 15
+      },
+      "rinehart|trashpandaraccoon|||": {
+        "lengthIn": 19,
+        "heightIn": 13
+      },
+      "rinehart|snowshoehare|||": {
+        "lengthIn": 20,
+        "heightIn": 17
+      },
+      "rinehart|beddedstonesheep|||": {
+        "lengthIn": 45,
+        "heightIn": 28
+      },
+      "rinehart|sprayingskunk|||": {
+        "lengthIn": 22,
+        "heightIn": 32
+      },
+      "rinehart|squirrel|||": {
+        "lengthIn": 19,
+        "heightIn": 13
+      },
+      "rinehart|snappingturtle|||": {
+        "lengthIn": 23,
+        "heightIn": 23
+      },
+      "rinehart|alertturkey|||": {
+        "lengthIn": 33,
+        "heightIn": 30
+      },
+      "rinehart|greyhowlingwolf|||": {
+        "lengthIn": 39,
+        "heightIn": 46
       }
     }
   },
@@ -608,6 +670,9 @@
       },
       "flexfletch|ffp418||vane|12.0": {
         "url": "https://flexfletch.com/products/ffp-418-maximum-stabilization-archery-vanes"
+      },
+      "sevr|robusto15||broadhead|100.0": {
+        "url": "https://www.sevrbroadheads.com/product/robusto-1-5-hybrid-broadhead/"
       }
     },
     "gear": {
@@ -730,6 +795,21 @@
       },
       "octobermountain|horsehairrecurvelongbowrest||rest|": {
         "priceUsd": "https://bowhunterssuperstore.com/october-mountain-horse-hair-recurve-longbow-rest/?srsltid=AY6E963O62cuYQF-kyvWSmH1CmoC7_kheB8zR0ADe0mQH-8TauFTUO20"
+      },
+      "b3|metallaseredsightscales||sight|": {
+        "priceUsd": "https://b3archery.com/product/metal-lasered-sight-scales/"
+      },
+      "b3|papersightscales||sight|": {
+        "priceUsd": "https://b3archery.com/product/paper-sight-scales/"
+      },
+      "b3|rechargeablebowsightlight||sight|": {
+        "priceUsd": "https://b3archery.com/product/rechargeable-light-pack/"
+      },
+      "octobermountainproducts|2holerest||sight|": {
+        "priceUsd": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/2-hole-rest"
+      },
+      "octobermountainproducts|blackberrystringsilencer||sight|": {
+        "priceUsd": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/blackberry-string-silencer"
       }
     },
     "arrows": {
@@ -1030,6 +1110,50 @@
       "rinehart|standingstonesheep|||": {
         "lengthIn": "https://www.pyramydair.com/product/rinehart-3d-nasp-standing-stone-sheep-target?a=20773",
         "heightIn": "https://www.pyramydair.com/product/rinehart-3d-nasp-standing-stone-sheep-target?a=20773"
+      },
+      "rinehart|javelinapeccary|||": {
+        "lengthIn": "https://www.rinehart3d.com/javelina-peccary/",
+        "heightIn": "https://www.rinehart3d.com/javelina-peccary/"
+      },
+      "rinehart|leopardwrock|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/leopard-w-rock/",
+        "heightIn": "https://www.rinehart3d.com/shop/leopard-w-rock/"
+      },
+      "rinehart|raccoon|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/raccoon/",
+        "heightIn": "https://www.rinehart3d.com/shop/raccoon/"
+      },
+      "rinehart|trashpandaraccoon|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/trash-panda/",
+        "heightIn": "https://www.rinehart3d.com/shop/trash-panda/"
+      },
+      "rinehart|snowshoehare|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/snowshoe-hare/",
+        "heightIn": "https://www.rinehart3d.com/shop/snowshoe-hare/"
+      },
+      "rinehart|beddedstonesheep|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/bedded-stone-sheep/",
+        "heightIn": "https://www.rinehart3d.com/shop/bedded-stone-sheep/"
+      },
+      "rinehart|sprayingskunk|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/spraying-skunk/",
+        "heightIn": "https://www.rinehart3d.com/shop/spraying-skunk/"
+      },
+      "rinehart|squirrel|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/squirrel-target/",
+        "heightIn": "https://www.rinehart3d.com/shop/squirrel-target/"
+      },
+      "rinehart|snappingturtle|||": {
+        "lengthIn": "https://www.scheels.com/p/rinehart-snapping-turtle-3d-target/9268-53011/",
+        "heightIn": "https://www.scheels.com/p/rinehart-snapping-turtle-3d-target/9268-53011/"
+      },
+      "rinehart|alertturkey|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/alert-turkey/",
+        "heightIn": "https://www.rinehart3d.com/shop/alert-turkey/"
+      },
+      "rinehart|greyhowlingwolf|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/grey-howling-wolf/",
+        "heightIn": "https://www.rinehart3d.com/shop/grey-howling-wolf/"
       }
     }
   },
@@ -1037,6 +1161,12 @@
     "bows": {
       "hoyt|carbonrx10ultra|2026||": [
         "msrpUsd"
+      ],
+      "hoyt|carbonrx9|2025||": [
+        "url"
+      ],
+      "hoyt|carbonrx8|2024||": [
+        "url"
       ]
     },
     "components": {
@@ -1139,6 +1269,18 @@
         "url"
       ],
       "goldtip|ultralightpro||target|": [
+        "url"
+      ],
+      "carbonexpress|photon4mm||hunting|": [
+        "diameterIn"
+      ],
+      "skylon|paragon||target|": [
+        "url"
+      ],
+      "skylon|performa||target|": [
+        "url"
+      ],
+      "skylon|radius||target|": [
         "url"
       ]
     },
