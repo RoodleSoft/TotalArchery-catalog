@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T03:28:21Z",
+  "checkedAt": "2026-12-30T03:23:02Z",
   "files": {
     "bows": {
       "rows": 171,
@@ -10,7 +10,7 @@
       "curated": false
     },
     "components": {
-      "rows": 1347,
+      "rows": 272,
       "curated": false
     },
     "targets": {
@@ -26,11 +26,11 @@
       "curated": true
     },
     "gear": {
-      "rows": 1090,
+      "rows": 321,
       "curated": false
     },
     "images": {
-      "rows": 173,
+      "rows": 0,
       "curated": false
     },
     "sources": {

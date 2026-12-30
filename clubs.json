@@ -550,26 +550,6 @@
     "externalRef": "usarchery:bass lake park archery club|2401 grigsby ave holly springs north carolina united states of america 27540"
   },
   {
-    "name": "Bay City Bowmen",
-    "address": "2245 8 Mile Road, Kawkawlin, Michigan, United States of America, 48631",
-    "phone": "+1 989 415 0054",
-    "email": "eckerd990@charter.net",
-    "website": "",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:bay city bowmen|2245 8 mile road kawkawlin michigan united states of america 48631"
-  },
-  {
-    "name": "Bay Path Archers Inc.",
-    "address": "243 Guelphwood Road, Southbridge, Massachusetts, United States of America, 01550",
-    "phone": "508-765-9505",
-    "email": "baypatharchersinc@yahoo.com",
-    "website": "",
-    "programs": "Junior Olympic Archery Development (JOAD), 3D Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:bay path archers inc|243 guelphwood road southbridge massachusetts united states of america 01550"
-  },
-  {
     "name": "Bayou Bowmen",
     "address": "4900 South Lewis Street, 5020 W. Old Spanish Trail, New Iberia, Louisiana, 70560-7217",
     "phone": "+13373800082",
@@ -1131,13 +1111,13 @@
   },
   {
     "name": "Bullseye Jim's Archery",
-    "address": "517 Columbia Tpke, East Greenbush, New York, 12061-1601",
+    "address": "517 Columbia Tpke, East Greenbush, New York, 12061",
     "phone": "+15187032451",
     "email": "Tbird09@nycap.rr.com",
     "website": "",
-    "programs": "",
+    "programs": "indoor range",
     "reviewStatus": "approved",
-    "externalRef": "nfaa:bullseye jim s archery|517 columbia tpke east greenbush new york 12061 1601"
+    "externalRef": "nfaa:bullseye jim s archery|517 columbia tpke east greenbush new york 12061"
   },
   {
     "name": "Bushwackers Archery Club",
@@ -3565,7 +3545,7 @@
     "phone": "+18317690200",
     "email": "jim@jimcoxarcheryshop.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "indoor range, indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:jim cox adventures|28 quail run circle suite d salinas california 93907"
   },
@@ -5132,7 +5112,7 @@
   {
     "name": "Oakland County Sportsmen's Club",
     "address": "Oakland County Sportsmen's Club, 4770 Waterford Rd., Clarkston, Michigan, United States of America, 48346",
-    "phone": "(586) 946-8014",
+    "phone": "+15869468014",
     "email": "coach.ron59@gmail.com",
     "website": "http://ocsc-archery.org",
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery",
