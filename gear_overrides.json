@@ -230,6 +230,15 @@
       },
       "octobermountainproducts|blackberrystringsilencer||sight|": {
         "priceUsd": 10.99
+      },
+      "spothogg|boonie||sight|": {
+        "priceUsd": 479.99
+      },
+      "spothogg|fasteddie||sight|": {
+        "priceUsd": 309.99
+      },
+      "spothogg|grinder||sight|": {
+        "priceUsd": 224.99
       }
     },
     "arrows": {
@@ -334,6 +343,9 @@
       },
       "trophyridge|reacttriopro|||": {
         "weightOz": 13
+      },
+      "iq|definepro7pin|||": {
+        "weightOz": 13.8
       }
     },
     "targets": {
@@ -572,6 +584,44 @@
       "rinehart|greyhowlingwolf|||": {
         "lengthIn": 39,
         "heightIn": 46
+      },
+      "rinehart|snarlingwolf|||": {
+        "lengthIn": 53,
+        "heightIn": 29
+      },
+      "rinehart|wolverine|||": {
+        "heightIn": 15
+      },
+      "rinehart|grouse|||": {
+        "lengthIn": 20,
+        "heightIn": 16.5
+      },
+      "rinehart|raven|||": {
+        "lengthIn": 17,
+        "heightIn": 19
+      },
+      "rinehart|carp|||": {
+        "lengthIn": 34,
+        "heightIn": 13
+      },
+      "rinehart|greenfrog|||": {
+        "lengthIn": 18,
+        "heightIn": 18
+      },
+      "rinehart|blackcobra|||": {
+        "heightIn": 36
+      },
+      "rinehart|jackalope|||": {
+        "lengthIn": 22,
+        "heightIn": 32
+      },
+      "rinehart|stegosaurus|||": {
+        "lengthIn": 35,
+        "heightIn": 15
+      },
+      "srt|blackbearcub|||": {
+        "lengthIn": 40.945,
+        "heightIn": 22.441
       }
     }
   },
@@ -810,6 +860,15 @@
       },
       "octobermountainproducts|blackberrystringsilencer||sight|": {
         "priceUsd": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/blackberry-string-silencer"
+      },
+      "spothogg|boonie||sight|": {
+        "priceUsd": "https://spot-hogg.com/boonie-hm-triple-stack/"
+      },
+      "spothogg|fasteddie||sight|": {
+        "priceUsd": "https://spot-hogg.com/fast-eddie-wrapped-double-pin/"
+      },
+      "spothogg|grinder||sight|": {
+        "priceUsd": "https://www.sportsmans.com/hunting-gear-supplies/archery-gear-equipment-supplies/archery-accessories/sights-pins/spot-hogg-grinder-mrt-5-pin-bow-sight-right-hand/p/1784877"
       }
     },
     "arrows": {
@@ -916,6 +975,9 @@
       },
       "trophyridge|reacttriopro|||": {
         "weightOz": "https://www.beararchery.com/products/trophy-ridge-digital-react-trio-pro"
+      },
+      "iq|definepro7pin|||": {
+        "weightOz": "https://huntgearsupply.com/product/iq-define-pro-range-finding-sight-7-pin-with-retina-lock-magnesium-right-hand/"
       }
     },
     "targets": {
@@ -1154,6 +1216,44 @@
       "rinehart|greyhowlingwolf|||": {
         "lengthIn": "https://www.rinehart3d.com/shop/grey-howling-wolf/",
         "heightIn": "https://www.rinehart3d.com/shop/grey-howling-wolf/"
+      },
+      "rinehart|snarlingwolf|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/snarling-wolf/",
+        "heightIn": "https://www.rinehart3d.com/shop/snarling-wolf/"
+      },
+      "rinehart|wolverine|||": {
+        "heightIn": "https://www.rinehart3d.com/shop/wolverine/"
+      },
+      "rinehart|grouse|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/grouse/",
+        "heightIn": "https://www.rinehart3d.com/shop/grouse/"
+      },
+      "rinehart|raven|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/raven-3/",
+        "heightIn": "https://www.rinehart3d.com/shop/raven-3/"
+      },
+      "rinehart|carp|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/carp-target/",
+        "heightIn": "https://www.rinehart3d.com/shop/carp-target/"
+      },
+      "rinehart|greenfrog|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/green-frog/",
+        "heightIn": "https://www.rinehart3d.com/shop/green-frog/"
+      },
+      "rinehart|blackcobra|||": {
+        "heightIn": "https://www.rinehart3d.com/shop/black-cobra/"
+      },
+      "rinehart|jackalope|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/jackalope/",
+        "heightIn": "https://www.rinehart3d.com/shop/jackalope/"
+      },
+      "rinehart|stegosaurus|||": {
+        "lengthIn": "https://www.rinehart3d.com/shop/stegosaurus/",
+        "heightIn": "https://www.rinehart3d.com/shop/stegosaurus/"
+      },
+      "srt|blackbearcub|||": {
+        "lengthIn": "https://shop.bigarchery.it/en/3d-targets_1305_276_BM4/4185-srt-3d-target-black-bear-cub",
+        "heightIn": "https://shop.bigarchery.it/en/3d-targets_1305_276_BM4/4185-srt-3d-target-black-bear-cub"
       }
     }
   },
@@ -1166,6 +1266,45 @@
         "url"
       ],
       "hoyt|carbonrx8|2024||": [
+        "url"
+      ],
+      "hoyt|vtm34|2023||": [
+        "msrpUsd"
+      ],
+      "hoyt|carbonrx7|2022||": [
+        "url"
+      ],
+      "hoyt|eclipse|2024||": [
+        "url"
+      ],
+      "hoyt|highline|2022||": [
+        "url"
+      ],
+      "hoyt|torrexxt|2020||": [
+        "url"
+      ],
+      "hoyt|torrex|2020||": [
+        "url"
+      ],
+      "mathews|phase433|2023||": [
+        "url"
+      ],
+      "mathews|image|2023||": [
+        "url"
+      ],
+      "mathews|trx40|2022||": [
+        "msrpUsd"
+      ],
+      "pse|fortis|2025||": [
+        "url"
+      ],
+      "pse|dominatorduo35m2|2023||": [
+        "url"
+      ],
+      "pse|drivenxt|2023||": [
+        "url"
+      ],
+      "pse|levitate|2023||": [
         "url"
       ]
     },
