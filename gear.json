@@ -62,50 +62,6 @@
   },
   {
     "category": "peep",
-    "brand": "October Mountain Products",
-    "model": "Peep",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/ultraview-peep",
-    "priceUsd": 6.49,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/37652.jpg"
-  },
-  {
-    "category": "peep",
-    "brand": "October Mountain Products",
-    "model": "Peep Aligner Clip",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/peep-aligner-clip",
-    "priceUsd": 3.21,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/37653.jpg"
-  },
-  {
-    "category": "peep",
-    "brand": "October Mountain Products",
-    "model": "TriView Peep",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/triview-peep",
-    "priceUsd": 5.99,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/45391.jpg"
-  },
-  {
-    "category": "peep",
-    "brand": "October Mountain Products",
-    "model": "TruTurn Peep",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/truturn-peep",
-    "priceUsd": 6.69,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/31338.jpg"
-  },
-  {
-    "category": "peep",
     "brand": "Radical Archery Designs",
     "model": "Super Deuce 38",
     "url": "https://www.radicalarcherydesigns.com",
@@ -368,26 +324,6 @@
     "url": "https://www.kwikee.com",
     "priceUsd": 64.99,
     "verified": false,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "quiver",
-    "brand": "October Mountain Products",
-    "model": "3 Tube Hip Quiver",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/3-tube-hip-quiver-2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "quiver",
-    "brand": "October Mountain Products",
-    "model": "No Spill Hip & Back Quiver",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/no-spill-hip-back-quiver-black",
-    "priceUsd": null,
-    "verified": true,
     "tapeWidthIn": null,
     "weightG": null
   },
@@ -1524,16 +1460,6 @@
   },
   {
     "category": "rest",
-    "brand": "October Mountain Products",
-    "model": "Horse Hair Recurve/Longbow Rest",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/horse-hair-recurve-longbow-rest-2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "rest",
     "brand": "QAD",
     "model": "Integrate MX",
     "url": "https://www.qadinc.com",
@@ -2381,116 +2307,6 @@
   },
   {
     "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "2 Hole Rest",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/2-hole-rest",
-    "priceUsd": 4.39,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/2144.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Adventure Recurve Sight",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/adventure-recurve-sight",
-    "priceUsd": 21.99,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/61144.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Blackberry String Silencer",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/blackberry-string-silencer",
-    "priceUsd": 10.99,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2023/01/1601386.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Hunter Rest",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/hunter-rest",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2019/01/81467.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "In-Line Peep Sight",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/in-line-peep",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/37646.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Recurve Rug Rest",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/recurve-rug-rest",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/10112.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Remedy Vibration Reducer",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/remedy-vibration-reducer",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/10216.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "Retna Peep Sight",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/retna-peep-sight",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2023/01/1601407.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "String Silencer",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/string-silencer",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/31330.jpg"
-  },
-  {
-    "category": "sight",
-    "brand": "October Mountain Products",
-    "model": "VIBE Silencers",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/rests-vibration-reducers-sights/vibe-silencers",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/60968.jpg"
-  },
-  {
-    "category": "sight",
     "brand": "Saunders",
     "model": "Pipper Sight",
     "url": "https://sausa.com/product/pipper-fiber-optic-slingshot-sight/",
@@ -2948,17 +2764,6 @@
   {
     "category": "string",
     "brand": "GAS Bowstrings",
-    "model": "Centerpoint Sniper 370",
-    "url": "https://gasbowstrings.com/product/centerpoint-sniper-370-all-black-string-only/",
-    "priceUsd": 50.0,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://gasbowstrings.com/wp-content/uploads/2025/10/IMG_7335-2-scaled.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "GAS Bowstrings",
     "model": "Custom Teardrop",
     "url": "https://gasbowstrings.com/product/custom-teardrop-flo-pink-string-only/",
     "priceUsd": 50.0,
@@ -3149,157 +2954,6 @@
     "verified": false,
     "tapeWidthIn": null,
     "weightG": null
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "B-50 Recurve String",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/traditional-accessories/recurve-longbow-strings/b-50-recurve-string",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2015/08/B50RecurveStrings.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "C-Clips 100 pk.",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/c-clips-100-pk",
-    "priceUsd": 23.99,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/60906.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Fall Away Pad w/Arrow Holder",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/fall-away-pad-warrow-holder",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/45400.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Flemish Twist String",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/flemish-twist-string-2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Football Clip",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/football-clip",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/29337.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "No Cable Available",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/no-cable-available-2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Nock Sets",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/nock-sets",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/31352.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Pin Point Kisser Button",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/pin-point-kisser-button",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/37655.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Premium Loop Rope",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/premium-loop-rope",
-    "priceUsd": 49.99,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/45366.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Quick Crimp Kisser Button",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/quick-crimp-kisser-button",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2021/01/1601157.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Slotted Kisser",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/slotted-kisser",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/1836.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Speed Slide S2",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/speed-slide-s2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/13197.jpg"
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "String Love 2.0 Kisser Button",
-    "url": "https://www.octobermountainproducts.com/shop/uncategorized/string-love-2-0-kisser-button-2",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null
-  },
-  {
-    "category": "string",
-    "brand": "October Mountain Products",
-    "model": "Turbo Button 2.0",
-    "url": "https://www.octobermountainproducts.com/shop/accessories/archery-accessories/string-accessories/turbo-button-2-0",
-    "priceUsd": null,
-    "verified": true,
-    "tapeWidthIn": null,
-    "weightG": null,
-    "image": "https://www.octobermountainproducts.com/wp-content/uploads/2016/03/45415.jpg"
   },
   {
     "category": "string",

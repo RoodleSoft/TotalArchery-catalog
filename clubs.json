@@ -740,16 +740,6 @@
     "externalRef": "usarchery:big foot archers inc|n960 hillside lake geneva wisconsin united states of america 53147"
   },
   {
-    "name": "Big Sioux JOAD",
-    "address": "2810 22nd Avenue South, Brookings, South Dakota, United States of America, 57006",
-    "phone": "(605) 690-6537",
-    "email": "feuchtfamily5@gmail.com",
-    "website": "http://bcoac.org/",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:big sioux joad|2810 22nd avenue south brookings south dakota united states of america 57006"
-  },
-  {
     "name": "Big Woods Archery Academy",
     "address": "350 Ronnel Road, Canton, Georgia, United States of America, 30115",
     "phone": "(678) 880-0493",
@@ -2240,6 +2230,16 @@
     "externalRef": "nfaa:east river archery club|650 east river falcons way room 638 orlando florida 32833"
   },
   {
+    "name": "Eastern Kentucky University Archery",
+    "address": "217 Park Drive, Richmond, Kentucky, United States of America, 40475",
+    "phone": "+15132239811",
+    "email": "ekuclubarchery@gmail.com",
+    "website": "",
+    "programs": "",
+    "reviewStatus": "approved",
+    "externalRef": "usarchery:eastern kentucky university archery|217 park drive richmond kentucky united states of america 40475"
+  },
+  {
     "name": "Eastern Sierra Archers",
     "address": "220 Sawmill Rd, Bishop, California, 93514",
     "phone": "",
@@ -3545,7 +3545,7 @@
     "phone": "+18317690200",
     "email": "jim@jimcoxarcheryshop.com",
     "website": "",
-    "programs": "indoor range, indoor range",
+    "programs": "indoor range",
     "reviewStatus": "approved",
     "externalRef": "nfaa:jim cox adventures|28 quail run circle suite d salinas california 93907"
   },
@@ -4541,13 +4541,13 @@
   },
   {
     "name": "Midwest Mavericks Archery",
-    "address": "551 West County Road 1100 North, Farmersburg, Indiana, 47850",
-    "phone": "+18122499368",
-    "email": "midwestmavericksarchery@gmail.com",
+    "address": "551 W County Road 1100 North, Farmersburg, Indiana, United States of America, 47850",
+    "phone": "+1 8122499368",
+    "email": "jasonelambert2012@gmail.com",
     "website": "",
-    "programs": "indoor range",
+    "programs": "Junior Olympic Archery Development (JOAD)",
     "reviewStatus": "approved",
-    "externalRef": "nfaa:midwest mavericks archery|551 west county road 1100 north farmersburg indiana 47850"
+    "externalRef": "usarchery:midwest mavericks archery|551 w county road 1100 north farmersburg indiana united states of america 47850"
   },
   {
     "name": "Milbank Valley Archers",
@@ -4658,16 +4658,6 @@
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
     "externalRef": "usarchery:monument beach sportsmans club|199 macarthur blvd monument beach massachusetts united states of america 02553"
-  },
-  {
-    "name": "Muddy Bayou Archery Inc.",
-    "address": "502 C Steam Plant RD, Gallatin, Tennessee, United States of America, 37066",
-    "phone": "+1 615-878-0555",
-    "email": "muddybayou510@gmail.com",
-    "website": "http://muddybayouarchery.com",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:muddy bayou archery inc|502 c steam plant rd gallatin tennessee united states of america 37066"
   },
   {
     "name": "Multi-Lakes Conservation Association",
