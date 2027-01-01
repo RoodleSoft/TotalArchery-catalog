@@ -1560,16 +1560,6 @@
     "externalRef": "nfaa:chicago bow hunters inc|320 charlestown dr bolingbrook illinois 60440"
   },
   {
-    "name": "Chieftain Archers Joad",
-    "address": "4711 Leechburg Rd, New Kensington, Pennsylvania, United States of America, 15068",
-    "phone": "+1 724 335 7135",
-    "email": "chieftain.joad@gmail.com",
-    "website": "http://www.chieftainarchery.org",
-    "programs": "Junior Olympic Archery Development (JOAD)",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:chieftain archers joad|4711 leechburg rd new kensington pennsylvania united states of america 15068"
-  },
-  {
     "name": "Chinook Archers",
     "address": "18821 NE Fourth Plain Rd, Vancouver, Washington, 98682",
     "phone": "",
@@ -2332,7 +2322,7 @@
   {
     "name": "Enduring Freedom Co.",
     "address": "4700 Timco W, Suite 117, San Antonio, Texas, United States of America, 78238",
-    "phone": "+1 830 469 5021",
+    "phone": "+18304695021",
     "email": "LPerales152@gmail.com",
     "website": "http://Enduringfreedomco.org",
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, 3D Archery, Field Archery",
@@ -3802,8 +3792,8 @@
   {
     "name": "LHYA-Arch City Archers",
     "address": ", United States of America",
-    "phone": "+16363590771",
-    "email": "coachjess@lhyarchery.com",
+    "phone": "+16365780314",
+    "email": "coachjustin@lhyarchery.com",
     "website": "http://www.lhyarchery.com",
     "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program",
     "reviewStatus": "approved",
@@ -7070,16 +7060,6 @@
     "externalRef": "usarchery:tap archery club 3d|united states of america"
   },
   {
-    "name": "Tahoma Archery Guild",
-    "address": "Skookum Archers, 11209 Shaw Rd E, Puyallup, Washington, United States of America, 98374",
-    "phone": "(206) 375-8227",
-    "email": "tahomaarcheryguild@gmail.com",
-    "website": "https://tagteam.usarchery.org/",
-    "programs": "Junior Olympic Archery Development (JOAD), Adult Archery Program, Field Archery",
-    "reviewStatus": "approved",
-    "externalRef": "usarchery:tahoma archery guild|skookum archers 11209 shaw rd e puyallup washington united states of america 98374"
-  },
-  {
     "name": "Tall Tine Bowstrings & Pro Shop",
     "address": "46324 184th Street, Castlewood, South Dakota, 57223",
     "phone": "+15075308712",
@@ -8022,10 +8002,10 @@
   {
     "name": "Virgin Islands Archery Federation",
     "address": ", United States of America",
-    "phone": "+16099024370",
+    "phone": "+13403446047",
     "email": "eloi@bygeorgegroup.com",
     "website": "",
-    "programs": "Adult Archery Program",
+    "programs": "Adult Archery Program, 3D Archery, Field Archery, Olympic Archery in the Schools",
     "reviewStatus": "approved",
     "externalRef": "usarchery:virgin islands archery federation|united states of america"
   },
