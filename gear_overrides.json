@@ -239,6 +239,9 @@
       },
       "spothogg|grinder||sight|": {
         "priceUsd": 224.99
+      },
+      "gasbowstrings|highoctanestringcableset||string|": {
+        "priceUsd": 160.0
       }
     },
     "arrows": {
@@ -346,6 +349,9 @@
       },
       "iq|definepro7pin|||": {
         "weightOz": 13.8
+      },
+      "trophyridge|gem|||": {
+        "weightOz": 4
       }
     },
     "targets": {
@@ -622,6 +628,10 @@
       "srt|blackbearcub|||": {
         "lengthIn": 40.945,
         "heightIn": 22.441
+      },
+      "srt|capybara|||": {
+        "lengthIn": 23.622,
+        "heightIn": 21.26
       }
     }
   },
@@ -869,6 +879,9 @@
       },
       "spothogg|grinder||sight|": {
         "priceUsd": "https://www.sportsmans.com/hunting-gear-supplies/archery-gear-equipment-supplies/archery-accessories/sights-pins/spot-hogg-grinder-mrt-5-pin-bow-sight-right-hand/p/1784877"
+      },
+      "gasbowstrings|highoctanestringcableset||string|": {
+        "priceUsd": "https://www.podiumarcher.com/products/gas-custom-bowstrings-choose-string-serving-color-and-material-62xs-or-powergrip"
       }
     },
     "arrows": {
@@ -978,6 +991,9 @@
       },
       "iq|definepro7pin|||": {
         "weightOz": "https://huntgearsupply.com/product/iq-define-pro-range-finding-sight-7-pin-with-retina-lock-magnesium-right-hand/"
+      },
+      "trophyridge|gem|||": {
+        "weightOz": "https://www.3riversarchery.com/trophy-ridge-gem-3-point-bow-sight.html"
       }
     },
     "targets": {
@@ -1254,6 +1270,10 @@
       "srt|blackbearcub|||": {
         "lengthIn": "https://shop.bigarchery.it/en/3d-targets_1305_276_BM4/4185-srt-3d-target-black-bear-cub",
         "heightIn": "https://shop.bigarchery.it/en/3d-targets_1305_276_BM4/4185-srt-3d-target-black-bear-cub"
+      },
+      "srt|capybara|||": {
+        "lengthIn": "https://jvd-archery.com/webshop/targets-target-faces-range-equipment/targets-target-parts-accessories/3d-targets/srt-3d-target-capybara",
+        "heightIn": "https://jvd-archery.com/webshop/targets-target-faces-range-equipment/targets-target-parts-accessories/3d-targets/srt-3d-target-capybara"
       }
     }
   },
@@ -1305,6 +1325,36 @@
         "url"
       ],
       "pse|levitate|2023||": [
+        "url"
+      ],
+      "pse|mach34|2023||": [
+        "url"
+      ],
+      "pse|nockoncarbonlevitate|2022||": [
+        "url"
+      ],
+      "bowtech|carbonrose|2025||": [
+        "url"
+      ],
+      "bowtech|coress|2024||": [
+        "url"
+      ],
+      "bowtech|solution|2022||": [
+        "url"
+      ],
+      "bowtech|solutionsd|2022||": [
+        "url"
+      ],
+      "elite|ethos|2024||": [
+        "url"
+      ],
+      "prime|divide31|2026||": [
+        "msrpUsd"
+      ],
+      "prime|divide33|2026||": [
+        "msrpUsd"
+      ],
+      "prime|rvx32|2024||": [
         "url"
       ]
     },
