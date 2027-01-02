@@ -771,7 +771,7 @@
     "model": "Large Alert Deer",
     "animal": "deer",
     "sizeClass": "Pro Series",
-    "lengthIn": null,
+    "lengthIn": 56,
     "heightIn": 36,
     "asaRings": true,
     "iboRings": true,
