@@ -242,6 +242,12 @@
       },
       "gasbowstrings|highoctanestringcableset||string|": {
         "priceUsd": 160.0
+      },
+      "cbe|rheostatlight||sight|": {
+        "priceUsd": 22.95
+      },
+      "specialtyarchery|pxstargetpeepaperture132in||sight|": {
+        "priceUsd": 8.49
       }
     },
     "arrows": {
@@ -388,7 +394,8 @@
         "heightIn": 32
       },
       "deltamckenzie|largealertdeer|||": {
-        "heightIn": 36
+        "heightIn": 36,
+        "lengthIn": 56
       },
       "deltamckenzie|bloodlinebuckbackyard|||": {
         "lengthIn": 43,
@@ -882,6 +889,12 @@
       },
       "gasbowstrings|highoctanestringcableset||string|": {
         "priceUsd": "https://www.podiumarcher.com/products/gas-custom-bowstrings-choose-string-serving-color-and-material-62xs-or-powergrip"
+      },
+      "cbe|rheostatlight||sight|": {
+        "priceUsd": "https://www.pyramydair.com/product/cbe-rechargeable-rheostat-sight-light?a=40197"
+      },
+      "specialtyarchery|pxstargetpeepaperture132in||sight|": {
+        "priceUsd": "https://www.budsgunshop.com/products/archery-supplies/specialty-archery-pxs-target-peep-aperture-1-32-in-723029496"
       }
     },
     "arrows": {
@@ -1030,7 +1043,8 @@
         "heightIn": "https://dmtargets.com/products/chamois-3d-archery-target"
       },
       "deltamckenzie|largealertdeer|||": {
-        "heightIn": "https://dmtargets.com/products/large-alert-deer-3d-archery-target"
+        "heightIn": "https://dmtargets.com/products/large-alert-deer-3d-archery-target",
+        "lengthIn": "https://www.3riversarchery.com/delta-mckenzie-large-alert-deer-target.html"
       },
       "deltamckenzie|bloodlinebuckbackyard|||": {
         "lengthIn": "https://dmtargets.com/products/bloodline-buck-3d-archery-target",
@@ -1355,6 +1369,36 @@
         "msrpUsd"
       ],
       "prime|rvx32|2024||": [
+        "url"
+      ],
+      "prime|rvx36|2024||": [
+        "msrpUsd"
+      ],
+      "prime|revex2|2023||": [
+        "url"
+      ],
+      "bear|alaskanpro|2026||": [
+        "massWeightOz"
+      ],
+      "bear|legend30|2025||": [
+        "massWeightOz"
+      ],
+      "bear|persist|2024||": [
+        "massWeightOz"
+      ],
+      "bear|legendxr|2023||": [
+        "massWeightOz"
+      ],
+      "darton|preludee32|2026||": [
+        "url"
+      ],
+      "darton|veracity35|2023||": [
+        "url"
+      ],
+      "darton|sequel31|2022||": [
+        "url"
+      ],
+      "darton|sequel33|2022||": [
         "url"
       ]
     },
